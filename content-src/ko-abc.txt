@@ -1,0 +1,56 @@
+T El hangul es un alfabeto: sus letras se juntan en bloques de una sílaba. ㅎ + ㅏ + ㄴ = 한 (han). Se lee de izquierda a derecha y de arriba abajo.
+# Vocales básicas
+ㅏ|a|Como la «a».|아기 (agi): bebé
+ㅓ|eo|Entre «o» y «a», con la boca abierta.|어머니 (eomeoni): madre
+ㅗ|o|Como la «o», con los labios redondos.|오늘 (oneul): hoy
+ㅜ|u|Como la «u».|우유 (uyu): leche
+ㅡ|eu|Una «u» con los labios estirados, como sonriendo.|으 (eu): solo el sonido
+ㅣ|i|Como la «i».|이 (i): dos, este
+# Primeras consonantes
+ㄱ|g/k|Entre «g» y «k».|가방 (gabang): bolso
+ㄴ|n|Como la «n».|나무 (namu): árbol
+ㄷ|d/t|Entre «d» y «t».|다리 (dari): pierna, puente
+ㄹ|r/l|«r» suave entre vocales y «l» al final.|라면 (ramyeon): fideos
+ㅁ|m|Como la «m».|물 (mul): agua
+ㅂ|b/p|Entre «b» y «p».|밥 (bap): arroz
+# Más consonantes
+ㅅ|s|Como la «s». Ante «i», suena «sh».|사과 (sagwa): manzana
+ㅇ|ng|Delante de una vocal no suena. Al final es «ng».|강 (gang): río
+ㅈ|j|Como la «j» inglesa de «jeans».|집 (jip): casa
+ㅎ|h|Una «h» soplada.|하나 (hana): uno
+# Consonantes con soplo
+ㅋ|k|Una «k» con aire.|커피 (keopi): café
+ㅌ|t|Una «t» con aire.|토요일 (toyoil): sábado
+ㅍ|p|Una «p» con aire.|포도 (podo): uva
+ㅊ|ch|Una «ch» con aire.|친구 (chingu): amigo
+# Consonantes dobles
+ㄲ|kk|Una «k» tensa, sin aire.|꽃 (kkot): flor
+ㄸ|tt|Una «t» tensa, sin aire.|딸 (ttal): hija
+ㅃ|pp|Una «p» tensa, sin aire.|빵 (ppang): pan
+ㅆ|ss|Una «s» tensa.|싸다 (ssada): barato
+ㅉ|jj|Una «ch» tensa, sin aire.|짜다 (jjada): salado
+# Vocales con «y»
+ㅑ|ya|La rayita doble añade una «y».|야구 (yagu): béisbol
+ㅕ|yeo|«y» + ㅓ.|여자 (yeoja): mujer
+ㅛ|yo|«y» + ㅗ.|요일 (yoil): día de la semana
+ㅠ|yu|«y» + ㅜ.|유로 (yuro): euro
+# Vocales «e»
+ㅐ|ae/e|Suena «e», algo abierta.|개 (gae): perro
+ㅔ|e/ae|Hoy suena igual que ㅐ.|네 (ne): sí
+ㅒ|yae/ye|«y» + ㅐ. Es poco frecuente.|얘기 (yaegi): charla
+ㅖ|ye/yae|«y» + ㅔ.|예 (ye): sí, formal
+# Vocales combinadas
+ㅘ|wa|ㅗ + ㅏ, como «ua».|과일 (gwail): fruta
+ㅝ|wo|ㅜ + ㅓ, como «uo».|원 (won): moneda coreana
+ㅟ|wi|ㅜ + ㅣ, como «ui».|귀 (gwi): oreja
+ㅢ|ui|ㅡ + ㅣ, dichas seguidas.|의사 (uisa): médico
+ㅚ|oe/we|Se escribe ㅗ + ㅣ y suena «ue».|회사 (hoesa): empresa
+ㅙ|wae/we|Suena «ue».|왜 (wae): por qué
+ㅞ|we/wae|Suena «ue».|웨이터 (weiteo): camarero
+# Tus primeras sílabas
+가|ga|ㄱ + ㅏ.|가다 (gada): ir
+나|na|ㄴ + ㅏ.|나라 (nara): país
+소|so|ㅅ + ㅗ. La vocal horizontal va debajo.|소금 (sogeum): sal
+무|mu|ㅁ + ㅜ.|무료 (muryo): gratis
+한|han|ㅎ + ㅏ + ㄴ. La consonante final va abajo.|한국 (hanguk): Corea
+글|geul|ㄱ + ㅡ + ㄹ.|한글 (hangeul): alfabeto coreano

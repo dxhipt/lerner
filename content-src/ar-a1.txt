@@ -1,0 +1,861 @@
+# 1
+T Se escribe de derecha a izquierda. En presente no existe «ser»: أنا آنا = yo (soy) Ana. Aquí aprendes árabe estándar.
+1 مرحبا/أهلا/السلام عليكم <marḥaban>|مرحبا يا آنا <marḥaban yā Ānā>|«Yā» se usa para llamar a alguien por su nombre.
+2 مع السلامة/وداعا/إلى اللقاء <maʿa s-salāma>|مع السلامة يا ليو <maʿa s-salāma yā Liyū>
+3 نعم/أجل <naʿam>|نعم، شكرا <naʿam, shukran>
+4 لا/كلا <lā>|لا، شكرا <lā, shukran>
+5 شكرا <shukran>|شكرا جزيلا <shukran jazīlan>
+6 من فضلك/لو سمحت <min faḍlik>|قهوة، من فضلك <qahwa, min faḍlik>
+7 عفوا/آسف/معذرة <ʿafwan>|عفوا، لا أفهم <ʿafwan, lā afham>|También significa «de nada».
+8 أنا <anā>|أنا آنا <anā Ānā>
+9 أنت <anta>|و[أنت]؟ <wa-anta?>|A un hombre, «anta»; a una mujer, «anti». Se escriben igual.
+10 هو <huwa>|هو ليو <huwa Liyū>
+11 هي <hiya>|هي آنا <hiya Ānā>
+12 كان/يكون <kāna>|[أنا] من إسبانيا <anā min Isbāniyā>|En presente «ser» no se dice. «Kāna» es «era, fue».
+13 الاسم/اسم <al-ism>|[اسمي] ليو <ismī Liyū>|«Mi» es una -ī pegada al final: ismī.
+14 بخير/جيدا <bi-khayr>|أنا بخير <anā bi-khayr>
+15 سيئ/لست بخير <sayyiʾ>|حالي [سيئ] <ḥālī sayyiʾ>
+16 جدا <jiddan>|جيد جدا، شكرا <jayyid jiddan, shukran>|Va detrás de la palabra.
+17 و <wa>|آنا [و]ليو <Ānā wa-Liyū>|Se escribe pegada a la palabra siguiente.
+18 السيد/سيد <as-sayyid>|صباح الخير، سيد لوبيز <ṣabāḥ al-khayr, sayyid Lūbīz>
+19 السيدة/سيدة <as-sayyida>|صباح الخير، سيدة لوبيز <ṣabāḥ al-khayr, sayyida Lūbīz>
+20 الصديق/صديق <aṣ-ṣadīq>|ليو [صديقي] <Liyū ṣadīqī>
+21 ـي/لي <-ī>|[صديقي] من إسبانيا <ṣadīqī min Isbāniyā>|Se pega al final: ṣadīq → ṣadīqī, mi amigo.
+22 من <min>|أنا من مدريد <anā min Madrīd>
+23 هنا <hunā>|أنا هنا <anā hunā>
+24 اليوم <al-yawm>|اليوم أنا بخير <al-yawm anā bi-khayr>
+25 صباح الخير <ṣabāḥ al-khayr>
+26 مساء الخير <masāʾ al-khayr>
+27 تصبح على خير/ليلة سعيدة/تصبحين على خير <tuṣbiḥ ʿalā khayr>
+28 كيف حالك؟ <kayfa ḥāluk?>
+29 ما اسمك؟ <mā smuk?>
+30 تشرفنا/سررت بلقائك/تشرفت بمعرفتك <tasharrafnā>
+S صديقان <ṣadīqān>
+s مرحبا، أنا آنا. <marḥaban, anā Ānā.>
+s أنا من إسبانيا. <anā min Isbāniyā.>
+s هو ليو. <huwa Liyū.>
+s ليو صديقي. <Liyū ṣadīqī.>
+s اليوم نحن بخير جدا. <al-yawm naḥnu bi-khayr jiddan.>
+# 2
+T El femenino suele acabar en ة (-a): صغير (pequeño), صغيرة (pequeña). El adjetivo va siempre detrás del nombre.
+1 نحن <naḥnu>|نحن أصدقاء <naḥnu aṣdiqāʾ>
+2 هم <hum>|هم من هنا <hum min hunā>
+3 الرجل <ar-rajul>|الرجل طويل <ar-rajul ṭawīl>
+4 المرأة <al-marʾa>|المرأة شابة <al-marʾa shābba>
+5 الولد/الصبي <al-walad>|الولد صغير <al-walad ṣaghīr>
+6 البنت/الفتاة <al-bint>|البنت صغيرة <al-bint ṣaghīra>
+7 الشخص/شخص <ash-shakhṣ>|هي [شخص] طيب <hiya shakhṣ ṭayyib>
+8 يسكن/يعيش <yaskun>|[أسكن] في مدريد <askun fī Madrīd>|El verbo se cita con «él»: yaskun. «Yo» empieza por a-: askun.
+9 في <fī>|أنا في مدريد <anā fī Madrīd>
+10 يتكلم/يتحدث <yatakallam>|[أتكلم] الإسبانية <atakallam al-isbāniyya>
+11 اللغة/لغة <al-lugha>|هي [لغة] سهلة <hiya lugha sahla>
+12 قليلا <qalīlan>|أتكلم قليلا <atakallam qalīlan>
+13 البلد/بلد <al-balad>|هو [بلد] كبير <huwa balad kabīr>
+14 المدينة/مدينة <al-madīna>|هي [مدينة] جميلة <hiya madīna jamīla>
+15 كبير <kabīr>|المدينة [كبيرة] <al-madīna kabīra>
+16 صغير <ṣaghīr>|البلد صغير <al-balad ṣaghīr>
+17 جديد <jadīd>|صديقي جديد هنا <ṣadīqī jadīd hunā>
+18 أيضا/كذلك <ayḍan>|أنا أيضا <anā ayḍan>
+19 لكن/ولكن <lākin>|صغير، لكن جميل <ṣaghīr, lākin jamīl>
+20 شاب <shābb>|صديقي شاب <ṣadīqī shābb>
+21 عجوز/كبير في السن <ʿajūz>|الرجل عجوز <ar-rajul ʿajūz>|Para personas. Las cosas viejas son قديم (qadīm).
+22 ـك <-ka>|هل هو [صديقك]؟ <hal huwa ṣadīquka?>|Se pega al final: ṣadīquka, tu amigo.
+23 جميل <jamīl>|مدريد [جميلة] <Madrīd jamīla>|Las ciudades son femeninas.
+24 الطالب/طالب <aṭ-ṭālib>|أنا [طالب] <anā ṭālib>|Mujer: طالبة (ṭāliba).
+25 من أين أنت؟ <min ayna anta?>
+26 أنا من إسبانيا <anā min Isbāniyā>
+27 هل تتكلم الإسبانية؟/هل تتحدث الإسبانية؟/هل تتكلمين الإسبانية؟ <hal tatakallam al-isbāniyya?>
+28 لا أفهم <lā afham>
+29 أين تسكن؟/أين تعيش؟/أين تسكنين؟ <ayna taskun?>
+30 أنا أتعلم/أتعلم <anā ataʿallam>
+S الطالبة الجديدة <aṭ-ṭāliba al-jadīda>
+s آنا طالبة جديدة. <Ānā ṭāliba jadīda.>
+s تسكن في مدينة كبيرة. <taskun fī madīna kabīra.>
+s تتكلم الإسبانية وقليلا من [الإنجليزية=inglés]. <tatakallam al-isbāniyya wa-qalīlan min al-injlīziyya.>
+s المدينة قديمة، لكن جميلة. <al-madīna qadīma, lākin jamīla.>
+s ليو يسكن هنا أيضا. <Liyū yaskun hunā ayḍan.>
+# 3
+T «Tengo» se dice «en mí»: عندي (ʿindī). «Tienes» es عندك y «tiene», عنده (él) o عندها (ella).
+1 واحد <wāḥid>|واحد، من فضلك <wāḥid, min faḍlik>
+2 اثنان/اثنين <ithnān>|واحد، اثنان، ثلاثة <wāḥid, ithnān, thalātha>|Para dos cosas basta la terminación -ān: qahwatān, dos cafés.|Uno, dos, tres
+3 ثلاثة <thalātha>|عندي ثلاثة أصدقاء <ʿindī thalāthat aṣdiqāʾ>
+4 أربعة <arbaʿa>|نحن أربعة أشخاص <naḥnu arbaʿat ashkhāṣ>
+5 خمسة <khamsa>|عندي خمسة يوروهات <ʿindī khamsat yūrūhāt>
+6 ستة <sitta>|عمر الولد [ست] سنوات <ʿumr al-walad sitt sanawāt>|Con nombres femeninos, el número pierde la -a: sitt sanawāt.
+7 سبعة <sabʿa>|سبعة أيام <sabʿat ayyām>
+8 ثمانية <thamāniya>|عمر البنت [ثماني] سنوات <ʿumr al-bint thamānī sanawāt>
+9 تسعة <tisʿa>|تسعة أشخاص هنا <tisʿat ashkhāṣ hunā>
+10 عشرة <ʿashara>|عندي عشرة يوروهات <ʿindī ʿasharat yūrūhāt>
+11 أحد عشر <aḥada ʿashar>|أحد عشر طالبا <aḥada ʿashar ṭāliban>
+12 اثنا عشر <ithnā ʿashar>|اثنا عشر شهرا <ithnā ʿashar shahran>
+13 عشرون/عشرين <ʿishrūn>|عمري عشرون سنة <ʿumrī ʿishrūn sana>
+14 مئة/مائة <miʾa>|مئة شخص يسكنون هنا <miʾat shakhṣ yaskunūn hunā>
+15 ألف <alf>|ألف شكر <alf shukr>
+16 عند/لدى <ʿinda>|[عندي] صديقان <ʿindī ṣadīqān>|«Tengo» = ʿindī, «en mí».
+17 السنة/سنة/عام <as-sana>|أسكن هنا منذ [سنة] <askun hunā mundhu sana>||Vivo aquí desde hace un año
+18 الرقم/رقم/العدد <ar-raqm>|هو [رقم] كبير <huwa raqm kabīr>
+19 الهاتف/هاتف/التلفون <al-hātif>|عندي [هاتف] جديد <ʿindī hātif jadīd>
+20 كم <kam>|كم شخصا هنا؟ <kam shakhṣan hunā?>
+21 أكثر/آخر <akthar>|أريد [أكثر]، من فضلك <urīd akthar, min faḍlik>||Quiero más, por favor
+22 ناقص <nāqiṣ>|خمسة ناقص اثنان <khamsa nāqiṣ ithnān>
+23 يوجد/هناك <yūjad>|يوجد ولدان هنا <yūjad waladān hunā>
+24 صفر <ṣifr>|عندي صفر يورو <ʿindī ṣifr yūrū>
+25 كم عمرك؟ <kam ʿumruk?>
+26 عمري ثلاثون سنة/عمري ثلاثون عاما <ʿumrī thalāthūn sana>
+27 ما رقم هاتفك؟/ما هو رقم هاتفك؟ <mā raqm hātifik?>
+28 كم الحساب؟/بكم؟/كم الثمن؟ <kam al-ḥisāb?>
+29 ببطء أكثر، من فضلك/أبطأ، من فضلك/ببطء، من فضلك <bi-buṭʾ akthar, min faḍlik>
+30 هل يمكنك أن تكرر؟/هل يمكنك أن تعيد؟/هل تستطيع أن تعيد؟ <hal yumkinuka an tukarrir?>
+S الهاتف <al-hātif>
+s ليو عنده هاتف جديد. <Liyū ʿindahu hātif jadīd.>
+s عمره عشرون سنة. <ʿumruhu ʿishrūn sana.>
+s آنا عندها ثلاثة أصدقاء هنا. <Ānā ʿindahā thalāthat aṣdiqāʾ hunā.>
+s اليوم يوجد أربعة أشخاص. <al-yawm yūjad arbaʿat ashkhāṣ.>
+s واحد آخر ونصبح خمسة. <wāḥid ākhar wa-nuṣbiḥ khamsa.>
+# 4
+T Los posesivos van pegados al final: بيتي mi casa, بيتك tu casa, بيته su casa (de él), بيتها su casa (de ella), بيتنا nuestra casa.
+1 العائلة/الأسرة <al-ʿāʾila>|[عائلتي] كبيرة <ʿāʾilatī kabīra>
+2 الأم/الوالدة <al-umm>|[أمي] من هنا <ummī min hunā>
+3 الأب/الوالد <al-ab>|[أبي] طويل <abī ṭawīl>
+4 الأخ/أخ <al-akh>|عندي [أخ] <ʿindī akh>
+5 الأخت/أخت <al-ukht>|[أختي] شابة <ukhtī shābba>
+6 الابن/ابن <al-ibn>|عندهم [ابن] <ʿindahum ibn>
+7 الابنة/البنت/ابنة <al-ibna>|عمر [ابنتي] ثلاث سنوات <ʿumr ibnatī thalāth sanawāt>
+8 الوالدان/الوالدين <al-wālidān>|[والداي] يسكنان في مدريد <wālidāya yaskunān fī Madrīd>
+9 الجد <al-jadd>|[جدي] عجوز <jaddī ʿajūz>
+10 الجدة <al-jadda>|[جدتي] تسكن هنا <jaddatī taskun hunā>
+11 الزوج <az-zawj>|[زوجها] من إيطاليا <zawjuhā min Īṭāliyā>
+12 الزوجة <az-zawja>|[زوجتي] تتكلم الإنجليزية <zawjatī tatakallam al-injlīziyya>
+13 الرضيع/الطفل <ar-raḍīʿ>|الرضيع صغير <ar-raḍīʿ ṣaghīr>
+14 الكلب/كلب <al-kalb>|عندنا [كلب] <ʿindanā kalb>
+15 القط/القطة <al-qiṭṭ>|القط صغير <al-qiṭṭ ṣaghīr>
+16 البيت/المنزل <al-bayt>|البيت كبير <al-bayt kabīr>
+17 ـنا <-nā>|[بيتنا] صغير <baytunā ṣaghīr>|Se pega al final: baytunā, nuestra casa.
+18 ـه <-hu>|[أخوه] طويل <akhūhu ṭawīl>|Se pega al final: akhūhu, su hermano (de él).
+19 ـها <-hā>|[أمها] شابة <ummuhā shābba>|Se pega al final: ummuhā, su madre (de ella).
+20 مع <maʿa>|أسكن مع عائلتي <askun maʿa ʿāʾilatī>
+21 طويل <ṭawīl>|أخي طويل <akhī ṭawīl>|Para personas es «alto»; para cosas, «largo».
+22 يحب <yuḥibb>|[أحب] عائلتي <uḥibb ʿāʾilatī>
+23 من <man>|من هو؟ <man huwa?>|Se escribe igual que من (min, «de»).
+24 هذا <hādhā>|هذا الكلب عجوز <hādhā l-kalb ʿajūz>|Femenino: هذه (hādhihi).
+25 هل عندك إخوة؟/هل لديك إخوة؟ <hal ʿindaka ikhwa?>
+26 هذه عائلتي/هذه أسرتي <hādhihi ʿāʾilatī>
+27 أنا متزوج/أنا متزوجة <anā mutazawwij>
+28 ليس عندي أطفال/ليس لدي أطفال/ليس عندي أولاد <laysa ʿindī aṭfāl>
+29 من هذا؟/من هو؟/من؟ <man hādhā?>
+30 أحبك/أنا أحبك <uḥibbuk>
+S عائلتي <ʿāʾilatī>
+s هذه عائلتي. <hādhihi ʿāʾilatī.>
+s أمي وأبي يسكنان في بيت كبير. <ummī wa-abī yaskunān fī bayt kabīr.>
+s عندي أخ وأخت. <ʿindī akh wa-ukht.>
+s كلبنا عجوز. <kalbunā ʿajūz.>
+s القط صغير جدا. <al-qiṭṭ ṣaghīr jiddan.>
+# 5
+T «El/la» es الـ (al-), pegado a la palabra. Ante algunas letras la «l» no suena: السكر se dice as-sukkar.
+1 الماء/ماء <al-māʾ>|[ماء]، من فضلك <māʾ, min faḍlik>
+2 الخبز <al-khubz>|الخبز جيد <al-khubz jayyid>
+3 القهوة <al-qahwa>|أشرب القهوة <ashrab al-qahwa>
+4 الشاي <ash-shāy>|الشاي ساخن <ash-shāy sākhin>
+5 الحليب/اللبن <al-ḥalīb>|قهوة مع الحليب <qahwa maʿa l-ḥalīb>
+6 التفاحة/تفاحة <at-tuffāḥa>|آكل [تفاحة] <ākul tuffāḥa>
+7 الجبن/الجبنة <al-jubn>|خبز مع الجبن <khubz maʿa l-jubn>
+8 البيضة/بيضة/البيض <al-bayḍa>|آكل [بيضتين] <ākul bayḍatayn>|-ayn o -ān al final indica «dos»: bayḍatayn, dos huevos.
+9 اللحم <al-laḥm>|لا آكل اللحم <lā ākul al-laḥm>
+10 السمك <as-samak>|السمك لذيذ <as-samak ladhīdh>
+11 الأرز/الرز <al-aruzz>|الأرز مع الدجاج <al-aruzz maʿa d-dajāj>
+12 الفاكهة/الفواكه <al-fākiha>|آكل الكثير من [الفاكهة] <ākul al-kathīr min al-fākiha>
+13 الخضار/الخضروات <al-khuḍār>|الخضار جيدة <al-khuḍār jayyida>
+14 الدجاج <ad-dajāj>|الدجاج ساخن <ad-dajāj sākhin>
+15 البيرة/بيرة <al-bīra>|[بيرة]، من فضلك <bīra, min faḍlik>
+16 النبيذ <an-nabīdh>|النبيذ من إيطاليا <an-nabīdh min Īṭāliyā>
+17 يأكل <yaʾkul>|[نأكل] الخبز <naʾkul al-khubz>
+18 يشرب <yashrab>|[أشرب] الماء <ashrab al-māʾ>
+19 جيد/لذيذ/طيب <jayyid>|القهوة [جيدة] <al-qahwa jayyida>
+20 ساخن/حار <sākhin>|الماء ساخن <al-māʾ sākhin>
+21 بارد <bārid>|الشاي بارد <ash-shāy bārid>
+22 السكر/سكر <as-sukkar>|قهوة بدون [سكر] <qahwa bidūn sukkar>
+23 بدون/من دون <bidūn>|ماء بدون غاز <māʾ bidūn ghāz>
+24 كثير/الكثير <kathīr>|آكل [الكثير] من الخبز <ākul al-kathīr min al-khubz>
+25 أنا جائع/أنا جوعان/أنا جائعة <anā jāʾiʿ>
+26 أنا عطشان/أنا عطشانة <anā ʿaṭshān>
+27 أحب القهوة/أنا أحب القهوة <uḥibb al-qahwa>
+28 لا أحب اللحم/أنا لا أحب اللحم <lā uḥibb al-laḥm>
+29 لذيذ جدا!/إنه لذيذ جدا! <ladhīdh jiddan!>
+30 هل تريد قهوة؟/هل تريدين قهوة؟ <hal turīd qahwa?>
+S الفطور <al-faṭūr>
+s آنا جائعة. <Ānā jāʾiʿa.>
+s تأكل الخبز مع الجبن وتفاحة. <taʾkul al-khubz maʿa l-jubn wa-tuffāḥa.>
+s تشرب قهوة مع الحليب، بدون سكر. <tashrab qahwa maʿa l-ḥalīb, bidūn sukkar.>
+s ليو لا يشرب القهوة. <Liyū lā yashrab al-qahwa.>
+s يشرب الشاي، لكن الشاي بارد. <yashrab ash-shāy, lākin ash-shāy bārid.>
+# 6
+T «Quiero» es أريد (urīd). Más educado: أود (awadd), me gustaría. Añade من فضلك (min faḍlik).
+1 المطعم/مطعم <al-maṭʿam>|المطعم جديد <al-maṭʿam jadīd>
+2 الطاولة/طاولة <aṭ-ṭāwila>|[طاولة] لشخصين <ṭāwila li-shakhṣayn>
+3 القائمة/قائمة الطعام/المنيو <al-qāʾima>|القائمة، من فضلك <al-qāʾima, min faḍlik>
+4 الحساب/الفاتورة <al-ḥisāb>|الحساب، من فضلك <al-ḥisāb, min faḍlik>
+5 النادل/الجرسون <an-nādil>|النادل لطيف <an-nādil laṭīf>
+6 يريد <yurīd>|[أريد] قهوة <urīd qahwa>
+7 يطلب <yaṭlub>|[نطلب] قهوتين <naṭlub qahwatayn>
+8 يدفع <yadfaʿ>|أنا [أدفع] <anā adfaʿ>
+9 الفطور/الإفطار <al-faṭūr>|الفطور لذيذ <al-faṭūr ladhīdh>
+10 الغداء <al-ghadāʾ>|الغداء ساخن <al-ghadāʾ sākhin>
+11 العشاء <al-ʿashāʾ>|العشاء على الطاولة <al-ʿashāʾ ʿalā ṭ-ṭāwila>
+12 الحساء/الشوربة <al-ḥasāʾ>|الحساء ساخن <al-ḥasāʾ sākhin>
+13 السلطة/سلطة <as-salaṭa>|أريد [سلطة] <urīd salaṭa>
+14 الحلوى/التحلية/الحلويات <al-ḥalwā>|أريد الحلوى <urīd al-ḥalwā>
+15 المثلجات/الآيس كريم/البوظة <al-muthallajāt>|المثلجات باردة <al-muthallajāt bārida>
+16 الكأس/كأس/الكوب <al-kaʾs>|[كأس] ماء <kaʾs māʾ>
+17 الزجاجة/زجاجة/القنينة <az-zujāja>|[زجاجة] نبيذ <zujājat nabīdh>
+18 الطبق/الصحن <aṭ-ṭabaq>|الطبق ساخن <aṭ-ṭabaq sākhin>
+19 الشوكة/شوكة <ash-shawka>|أحتاج [شوكة] <aḥtāj shawka>
+20 السكين <as-sikkīn>|السكين كبير <as-sikkīn kabīr>
+21 الملح <al-milḥ>|الملح، من فضلك <al-milḥ, min faḍlik>
+22 لـ/من أجل <li->|القهوة [لي] <al-qahwa lī>|Se pega a la palabra: lī, para mí.
+23 أو/أم <aw>|شاي أو قهوة؟ <shāy aw qahwa?>
+24 البطاطس/البطاطا <al-baṭāṭis>|السمك مع البطاطس <as-samak maʿa l-baṭāṭis>
+25 طاولة لشخصين، من فضلك <ṭāwila li-shakhṣayn, min faḍlik>
+26 بماذا تنصح؟/بماذا تنصحني؟/ماذا تقترح؟ <bi-mādhā tanṣaḥ?>
+27 أود سلطة/أريد سلطة/أود أن آكل سلطة <awadd salaṭa>
+28 الحساب، من فضلك/الفاتورة، من فضلك <al-ḥisāb, min faḍlik>
+29 أنا نباتي/أنا نباتية <anā nabātī>
+30 شهية طيبة!/بالهناء والشفاء!/صحتين! <shahiyya ṭayyiba!>
+S العشاء <al-ʿashāʾ>
+s آنا وليو في مطعم. <Ānā wa-Liyū fī maṭʿam.>
+s النادل عنده القائمة. <an-nādil ʿindahu l-qāʾima.>
+s آنا تريد سلطة وماء. <Ānā turīd salaṭa wa-māʾ.>
+s ليو يطلب السمك مع البطاطس. <Liyū yaṭlub as-samak maʿa l-baṭāṭis.>
+s الحلوى مثلجات لشخصين. <al-ḥalwā muthallajāt li-shakhṣayn.>
+# 7
+T Para negar: لا delante del verbo (لا أريد, no quiero) y ليس para «no hay» o «no es» (ليس عندي مال, no tengo dinero).
+1 المتجر/المحل/الدكان <al-matjar>|المتجر صغير <al-matjar ṣaghīr>
+2 المال/مال/النقود <al-māl>|ليس عندي [مال] <laysa ʿindī māl>
+3 السعر/الثمن <as-siʿr>|السعر جيد <as-siʿr jayyid>
+4 يشتري <yashtarī>|[أشتري] الخبز <ashtarī l-khubz>
+5 يبيع <yabīʿ>|[يبيعون] الفاكهة هنا <yabīʿūn al-fākiha hunā>
+6 غال/غالي <ghālin>|هذا [غال] جدا <hādhā ghālin jiddan>
+7 رخيص <rakhīṣ>|الخبز رخيص <al-khubz rakhīṣ>
+8 يكلف <yukallif>|[يكلف] عشرة يوروهات <yukallif ʿasharat yūrūhāt>
+9 مفتوح <maftūḥ>|المتجر مفتوح <al-matjar maftūḥ>
+10 مغلق <mughlaq>|المطعم مغلق <al-maṭʿam mughlaq>
+11 السوق <as-sūq>|السوق كبير <as-sūq kabīr>
+12 السوبرماركت/السوبر ماركت <as-sūbarmārkit>|السوبرماركت مفتوح <as-sūbarmārkit maftūḥ>
+13 الكيس/كيس <al-kīs>|أحتاج [كيسا] <aḥtāj kīsan>
+14 البطاقة <al-biṭāqa>|أدفع [بالبطاقة] <adfaʿ bi-l-biṭāqa>|«Con» es bi-, pegado: bi-l-biṭāqa.
+15 النقد/نقدا/الكاش <an-naqd>|ليس عندي [نقد] <laysa ʿindī naqd>
+16 يحتاج <yaḥtāj>|[أحتاج] مساعدة <aḥtāj musāʿada>
+17 يبحث عن <yabḥath ʿan>|[أبحث عن] سوبرماركت <abḥath ʿan sūbarmārkit>
+18 الشيء/شيء <ash-shayʾ>|أشتري [أشياء] كثيرة <ashtarī ashyāʾ kathīra>
+19 شيء ما/شيء <shayʾ mā>|أريد [شيئا] باردا <urīd shayʾan bāridan>
+20 لا شيء <lā shayʾ>|لا أريد [شيئا] <lā urīd shayʾan>
+21 كل شيء <kull shayʾ>|كل شيء رخيص هنا <kull shayʾ rakhīṣ hunā>
+22 آخر/أخرى <ākhar>|أريد قهوة [أخرى] <urīd qahwa ukhrā>|Masculino ākhar, femenino ukhrā.
+23 أكثر من اللازم/جدا <akthar min al-lāzim>|هذا غال أكثر من اللازم <hādhā ghālin akthar min al-lāzim>
+24 الكتاب/كتاب <al-kitāb>|أشتري [كتابا] <ashtarī kitāban>
+25 بكم هذا؟/كم سعر هذا؟/كم يكلف؟/كم يكلف هذا؟ <bi-kam hādhā?>
+26 هذا غال جدا/هذا غالي جدا/غال جدا <hādhā ghālin jiddan>
+27 أنا أنظر فقط/أنظر فقط/أتفرج فقط <anā anẓur faqaṭ>
+28 سآخذه/سآخذ هذا/سآخذها <sa-ākhudhuhu>
+29 هل يمكنني الدفع بالبطاقة؟/هل أستطيع الدفع بالبطاقة؟ <hal yumkinunī d-dafʿ bi-l-biṭāqa?>
+30 هل عندك شيء أرخص؟/هل لديك شيء أرخص؟ <hal ʿindaka shayʾ arkhaṣ?>
+S في السوق <fī s-sūq>
+s اليوم آنا تشتري في السوق. <al-yawm Ānā tashtarī fī s-sūq.>
+s تحتاج الفاكهة والجبن. <taḥtāj al-fākiha wa-l-jubn.>
+s الجبن غال، لكن لذيذ جدا. <al-jubn ghālin, lākin ladhīdh jiddan.>
+s تدفع بالبطاقة. <tadfaʿ bi-l-biṭāqa.>
+s ليو يبحث عن كتاب رخيص. <Liyū yabḥath ʿan kitāb rakhīṣ.>
+# 8
+T Para preguntar sí o no, pon هل (hal) al principio: هل هو بعيد؟ = ¿está lejos?
+1 الشارع <ash-shāriʿ>|الشارع طويل <ash-shāriʿ ṭawīl>
+2 اليسار/يسار <al-yasār>|الفندق على اليسار <al-funduq ʿalā l-yasār>
+3 اليمين/يمين <al-yamīn>|المتجر على اليمين <al-matjar ʿalā l-yamīn>
+4 مباشرة/على طول/إلى الأمام <mubāsharatan>|اذهب مباشرة <idhhab mubāsharatan>
+5 قريب <qarīb>|البنك قريب <al-bank qarīb>
+6 بعيد <baʿīd>|السوق بعيد <as-sūq baʿīd>
+7 أين <ayna>|أين الفندق؟ <ayna l-funduq?>
+8 هناك <hunāk>|المطعم هناك <al-maṭʿam hunāk>
+9 البنك/المصرف <al-bank>|البنك مغلق <al-bank mughlaq>
+10 المستشفى <al-mustashfā>|المستشفى بعيد <al-mustashfā baʿīd>
+11 المدرسة <al-madrasa>|المدرسة قريبة <al-madrasa qarība>
+12 الحديقة العامة/الحديقة <al-ḥadīqa al-ʿāmma>|الحديقة العامة جميلة <al-ḥadīqa al-ʿāmma jamīla>
+13 الساحة/الميدان <as-sāḥa>|الساحة قديمة <as-sāḥa qadīma>
+14 الكنيسة <al-kanīsa>|الكنيسة قديمة جدا <al-kanīsa qadīma jiddan>
+15 المتحف <al-matḥaf>|المتحف مفتوح <al-matḥaf maftūḥ>
+16 الحمام/دورة المياه/المرحاض <al-ḥammām>|أين الحمام؟ <ayna l-ḥammām?>
+17 الخريطة/خريطة <al-kharīṭa>|أحتاج [خريطة] <aḥtāj kharīṭa>
+18 يذهب <yadhhab>|[أذهب] إلى الحديقة <adhhab ilā l-ḥadīqa>
+19 يأتي <yaʾtī>|[تأتي] من المدرسة <taʾtī min al-madrasa>
+20 بين <bayna>|هو بين البنك والمتجر <huwa bayna l-bank wa-l-matjar>
+21 أمام <amāma>|أنا أمام الكنيسة <anā amāma l-kanīsa>
+22 خلف/وراء <khalfa>|الحديقة خلف المتحف <al-ḥadīqa khalfa l-matḥaf>
+23 طويل <ṭawīl>|هو شارع طويل <huwa shāriʿ ṭawīl>
+24 الجسر <al-jisr>|الجسر طويل <al-jisr ṭawīl>
+25 أين الحمام؟/أين دورة المياه؟ <ayna l-ḥammām?>
+26 أنا تائه/أنا تائهة/لقد ضعت <anā tāʾih>
+27 هل هو بعيد؟/هل هي بعيدة؟/هل هذا بعيد؟ <hal huwa baʿīd?>
+28 هو على اليمين/على اليمين/هي على اليمين <huwa ʿalā l-yamīn>
+29 كيف أصل إلى المتحف؟/كيف أذهب إلى المتحف؟ <kayfa aṣil ilā l-matḥaf?>
+30 هل يمكنك مساعدتي؟/هل يمكنك أن تساعدني؟/هل تستطيع مساعدتي؟ <hal yumkinuka musāʿadatī?>
+S أين المتحف؟ <ayna l-matḥaf?>
+s ليو يبحث عن المتحف. <Liyū yabḥath ʿan al-matḥaf.>
+s عنده خريطة، لكنه تائه. <ʿindahu kharīṭa, lākinnahu tāʾih.>
+s امرأة تتكلم معه. <imraʾa tatakallam maʿahu.>
+s المتحف قريب، خلف الكنيسة. <al-matḥaf qarīb, khalfa l-kanīsa.>
+s اليوم المتحف مغلق. <al-yawm al-matḥaf mughlaq.>
+# 9
+T El transporte lleva بـ (bi-): بالقطار (bi-l-qiṭār) en tren, بالسيارة (bi-s-sayyāra) en coche.
+1 القطار <al-qiṭār>|القطار سريع <al-qiṭār sarīʿ>
+2 الحافلة/الباص/الأتوبيس <al-ḥāfila>|الحافلة هنا <al-ḥāfila hunā>
+3 السيارة/سيارة <as-sayyāra>|عندي [سيارة] قديمة <ʿindī sayyāra qadīma>
+4 الطائرة <aṭ-ṭāʾira>|الطائرة كبيرة <aṭ-ṭāʾira kabīra>
+5 الدراجة <ad-darrāja>|أذهب [بالدراجة] <adhhab bi-d-darrāja>
+6 التاكسي/تاكسي/سيارة أجرة <at-tāksī>|أحتاج [تاكسي] <aḥtāj tāksī>
+7 المترو <al-mitrū>|المترو قريب <al-mitrū qarīb>
+8 السفينة/القارب <as-safīna>|السفينة بطيئة <as-safīna baṭīʾa>
+9 المحطة <al-maḥaṭṭa>|المحطة بعيدة <al-maḥaṭṭa baʿīda>
+10 المطار <al-maṭār>|أذهب إلى المطار <adhhab ilā l-maṭār>
+11 التذكرة/تذكرة <at-tadhkara>|أشتري [تذكرة] <ashtarī tadhkara>
+12 الموقف/محطة الحافلات <al-mawqif>|الموقف قريب <al-mawqif qarīb>
+13 سريع <sarīʿ>|السيارة [سريعة] <as-sayyāra sarīʿa>
+14 بطيء <baṭīʾ>|الحافلة [بطيئة] <al-ḥāfila baṭīʾa>
+15 الرحلة/السفر <ar-riḥla>|الرحلة طويلة <ar-riḥla ṭawīla>
+16 يسافر <yusāfir>|[أسافر] مع عائلتي <usāfir maʿa ʿāʾilatī>
+17 الحقيبة/الشنطة <al-ḥaqība>|[حقيبتي] صغيرة <ḥaqībatī ṣaghīra>
+18 جواز السفر <jawāz as-safar>|أحتاج [جواز سفري] <aḥtāj jawāz safarī>
+19 يركب/يأخذ <yarkab>|[أركب] الحافلة <arkab al-ḥāfila>
+20 ينتظر <yantaẓir>|[أنتظر] القطار <antaẓir al-qiṭār>
+21 يصل <yaṣil>|القطار يصل اليوم <al-qiṭār yaṣil al-yawm>
+22 يغادر/ينطلق <yughādir>|القطار يغادر الآن <al-qiṭār yughādir al-ān>
+23 الآن <al-ān>|الآن أنا في المحطة <al-ān anā fī l-maḥaṭṭa>
+24 متأخر/متأخرا <mutaʾakhkhir>|القطار يصل [متأخرا] <al-qiṭār yaṣil mutaʾakhkhiran>
+25 تذكرة واحدة، من فضلك/تذكرة، من فضلك <tadhkara wāḥida, min faḍlik>
+26 متى يغادر القطار؟/في أي ساعة يغادر القطار؟ <matā yughādir al-qiṭār?>
+27 إلى المطار، من فضلك <ilā l-maṭār, min faḍlik>
+28 أين الموقف؟/أين موقف الحافلات؟/أين المحطة؟ <ayna l-mawqif?>
+29 توقف هنا، من فضلك/قف هنا، من فضلك <tawaqqaf hunā, min faḍlik>
+30 رحلة سعيدة! <riḥla saʿīda!>
+S قطار ليو <qiṭār Liyū>
+s ليو يسافر اليوم. <Liyū yusāfir al-yawm.>
+s عنده حقيبة صغيرة وجواز سفره. <ʿindahu ḥaqība ṣaghīra wa-jawāz safarihi.>
+s ينتظر القطار في المحطة. <yantaẓir al-qiṭār fī l-maḥaṭṭa.>
+s القطار يصل متأخرا. <al-qiṭār yaṣil mutaʾakhkhiran.>
+s الآن ليو يركب تاكسي. <al-ān Liyū yarkab tāksī.>
+# 10
+T Los días de domingo a jueves vienen de los números: الأحد (1), الاثنين (2), الثلاثاء (3), الأربعاء (4), الخميس (5).
+1 اليوم/يوم <al-yawm>|هو [يوم] جيد <huwa yawm jayyid>
+2 الليل/الليلة <al-layl>|الليل طويل <al-layl ṭawīl>
+3 الصباح <aṣ-ṣabāḥ>|أشرب القهوة في الصباح <ashrab al-qahwa fī ṣ-ṣabāḥ>
+4 المساء/بعد الظهر <al-masāʾ>|في المساء أذهب إلى الحديقة <fī l-masāʾ adhhab ilā l-ḥadīqa>
+5 الساعة/ساعة <as-sāʿa>|أنتظر [ساعة] <antaẓir sāʿa>
+6 الدقيقة/دقيقة <ad-daqīqa>|خمس [دقائق] أخرى <khams daqāʾiq ukhrā>
+7 الأسبوع <al-usbūʿ>|في الأسبوع سبعة أيام <fī l-usbūʿ sabʿat ayyām>
+8 الشهر/شهر <ash-shahr>|أسكن هنا منذ [شهر] <askun hunā mundhu shahr>||Vivo aquí desde hace un mes
+9 غدا <ghadan>|غدا أذهب إلى المدرسة <ghadan adhhab ilā l-madrasa>
+10 أمس/البارحة <ams>|أمس كان الاثنين <ams kāna l-ithnayn>
+11 الاثنين/يوم الاثنين <al-ithnayn>|اليوم الاثنين <al-yawm al-ithnayn>
+12 الثلاثاء/يوم الثلاثاء <ath-thulāthāʾ>|غدا الثلاثاء <ghadan ath-thulāthāʾ>
+13 الأربعاء/يوم الأربعاء <al-arbiʿāʾ>|يوم الأربعاء أذهب إلى السوق <yawm al-arbiʿāʾ adhhab ilā s-sūq>
+14 الخميس/يوم الخميس <al-khamīs>|يوم الخميس مغلق <yawm al-khamīs mughlaq>
+15 الجمعة/يوم الجمعة <al-jumʿa>|اليوم الجمعة <al-yawm al-jumʿa>
+16 السبت/يوم السبت <as-sabt>|يوم السبت نسافر <yawm as-sabt nusāfir>
+17 الأحد/يوم الأحد <al-aḥad>|يوم الأحد مغلق <yawm al-aḥad mughlaq>
+18 متى <matā>|متى يصل القطار؟ <matā yaṣil al-qiṭār?>
+19 دائما <dāʾiman>|دائما أشرب القهوة <dāʾiman ashrab al-qahwa>
+20 أبدا <abadan>|لا أشرب النبيذ أبدا <lā ashrab an-nabīdh abadan>|Con el verbo en negativo.
+21 مبكر/مبكرا/باكر <mubakkir>|الوقت مبكر جدا <al-waqt mubakkir jiddan>
+22 بعد ذلك/ثم/بعدها <baʿda dhālik>|بعد ذلك أذهب إلى البيت <baʿda dhālik adhhab ilā l-bayt>
+23 من قبل/قبل ذلك/سابقا <min qabl>|كنت أسكن هنا من قبل <kuntu askun hunā min qabl>
+24 نهاية الأسبوع/عطلة نهاية الأسبوع <nihāyat al-usbūʿ>|في نهاية الأسبوع أذهب إلى الحديقة <fī nihāyat al-usbūʿ adhhab ilā l-ḥadīqa>
+25 كم الساعة؟/كم الساعة الآن؟ <kam as-sāʿa?>
+26 الساعة الثالثة/إنها الساعة الثالثة <as-sāʿa ath-thālitha>
+27 إلى الغد/أراك غدا <ilā l-ghad>
+28 إلى اللقاء/أراك لاحقا <ilā l-liqāʾ>
+29 ما اليوم؟/أي يوم اليوم؟/أي يوم هو اليوم؟ <mā l-yawm?>
+30 متى يفتح؟/في أي ساعة يفتح؟/متى تفتح؟ <matā yaftaḥ?>
+S نهاية الأسبوع <nihāyat al-usbūʿ>
+s اليوم الجمعة. <al-yawm al-jumʿa.>
+s غدا تذهب آنا إلى السوق مبكرا. <ghadan tadhhab Ānā ilā s-sūq mubakkiran.>
+s في المساء تذهب إلى الحديقة مع ليو. <fī l-masāʾ tadhhab ilā l-ḥadīqa maʿa Liyū.>
+s يوم الأحد المتاجر مغلقة. <yawm al-aḥad al-matājir mughlaqa.>
+s آنا دائما تأكل مع عائلتها. <Ānā dāʾiman taʾkul maʿa ʿāʾilatihā.>
+# 11
+T Un adjetivo con «el» forma parte del nombre: البيت الكبير (la casa grande). Sin «el» es una frase: البيت كبير (la casa es grande).
+1 الغرفة <al-ghurfa>|الغرفة كبيرة <al-ghurfa kabīra>
+2 المطبخ <al-maṭbakh>|أمي في المطبخ <ummī fī l-maṭbakh>
+3 غرفة النوم <ghurfat an-nawm>|غرفة النوم صغيرة <ghurfat an-nawm ṣaghīra>
+4 السرير <as-sarīr>|السرير جديد <as-sarīr jadīd>
+5 الكرسي <al-kursī>|الكرسي قديم <al-kursī qadīm>
+6 الباب <al-bāb>|الباب مفتوح <al-bāb maftūḥ>
+7 النافذة/الشباك <an-nāfidha>|النافذة مغلقة <an-nāfidha mughlaqa>
+8 المفتاح <al-miftāḥ>|أبحث عن [مفتاحي] <abḥath ʿan miftāḥī>
+9 الشقة/شقة <ash-shaqqa>|أسكن في [شقة] <askun fī shaqqa>
+10 الحديقة <al-ḥadīqa>|القط في الحديقة <al-qiṭṭ fī l-ḥadīqa>
+11 الدش/الاستحمام <ad-dush>|الدش بارد <ad-dush bārid>
+12 الضوء/النور <aḍ-ḍawʾ>|الضوء جيد هنا <aḍ-ḍawʾ jayyid hunā>
+13 الأرض/الأرضية <al-arḍ>|الكلب على الأرض <al-kalb ʿalā l-arḍ>
+14 الجدار/الحائط <al-jidār>|الجدار أبيض <al-jidār abyaḍ>
+15 التلفاز/التلفزيون <at-tilfāz>|التلفاز كبير <at-tilfāz kabīr>
+16 الحاسوب/الكمبيوتر <al-ḥāsūb>|[حاسوبي] جديد <ḥāsūbī jadīd>
+17 يفتح <yaftaḥ>|[أفتح] الباب <aftaḥ al-bāb>
+18 يغلق <yughliq>|[أغلق] النافذة <ughliq an-nāfidha>
+19 على/فوق <ʿalā>|الكتاب على الطاولة <al-kitāb ʿalā ṭ-ṭāwila>
+20 تحت <taḥta>|القط تحت السرير <al-qiṭṭ taḥta s-sarīr>
+21 نظيف <naẓīf>|المطبخ نظيف <al-maṭbakh naẓīf>
+22 وسخ/قذر/متسخ <wasikh>|الأرض [وسخة] <al-arḍ wasikha>
+23 الصورة/صورة <aṣ-ṣūra>|هذه [صورة] عائلتي <hādhihi ṣūrat ʿāʾilatī>
+24 الأريكة/الكنبة <al-arīka>|الكلب على الأريكة <al-kalb ʿalā l-arīka>
+25 أنا في البيت/أنا في المنزل <anā fī l-bayt>
+26 أين مفاتيحي؟ <ayna mafātīḥī?>
+27 افتح النافذة، من فضلك/افتحي النافذة، من فضلك/افتح الشباك، من فضلك <iftaḥ an-nāfidha, min faḍlik>
+28 تفضل بالدخول/تفضل/ادخل، من فضلك/تفضلي <tafaḍḍal bi-d-dukhūl>
+29 أسكن وحدي/أعيش وحدي <askun waḥdī>
+30 أهلا وسهلا!/مرحبا بك!/أهلا بك! <ahlan wa-sahlan!>
+S مفاتيح ليو <mafātīḥ Liyū>
+s ليو يبحث عن مفاتيحه. <Liyū yabḥath ʿan mafātīḥihi.>
+s ليست على الطاولة. <laysat ʿalā ṭ-ṭāwila.>
+s ليست في المطبخ. <laysat fī l-maṭbakh.>
+s القط تحت السرير. <al-qiṭṭ taḥta s-sarīr.>
+s المفاتيح هناك أيضا! <al-mafātīḥ hunāk ayḍan!>
+# 12
+T El presente se marca delante: أ yo (أكتب), ت tú o ella (تكتب), ي él (يكتب), ن nosotros (نكتب).
+1 يستيقظ <yastayqiẓ>|[أستيقظ] مبكرا <astayqiẓ mubakkiran>
+2 ينهض/يقوم <yanhaḍ>|[أنهض] الساعة السابعة <anhaḍ as-sāʿa as-sābiʿa>
+3 ينام <yanām>|الرضيع ينام <ar-raḍīʿ yanām>
+4 يعمل/يشتغل <yaʿmal>|[أعمل] في مستشفى <aʿmal fī mustashfā>
+5 يدرس <yadrus>|[أدرس] الإنجليزية <adrus al-injlīziyya>
+6 يفعل/يعمل <yafʿal>|ماذا [تفعل] اليوم؟ <mādhā tafʿal al-yawm?>
+7 يطبخ <yaṭbukh>|أبي يطبخ جيدا <abī yaṭbukh jayyidan>
+8 يقرأ <yaqraʾ>|[أقرأ] كتابا <aqraʾ kitāban>
+9 يكتب <yaktub>|[أكتب] رسالة <aktub risāla>
+10 يستمع إلى/يسمع <yastamiʿ ilā>|[أستمع إلى] الموسيقى <astamiʿ ilā l-mūsīqā>
+11 يشاهد/ينظر <yushāhid>|[أشاهد] التلفاز <ushāhid at-tilfāz>
+12 يغسل <yaghsil>|[أغسل] السيارة <aghsil as-sayyāra>
+13 يبدأ <yabdaʾ>|المدرسة [تبدأ] الساعة الثامنة <al-madrasa tabdaʾ as-sāʿa ath-thāmina>
+14 ينتهي <yantahī>|الفيلم ينتهي متأخرا <al-fīlm yantahī mutaʾakhkhiran>
+15 العمل/الشغل <al-ʿamal>|أذهب إلى العمل <adhhab ilā l-ʿamal>
+16 كل <kull>|أدرس كل يوم <adrus kull yawm>
+17 غالبا/كثيرا ما <ghāliban>|غالبا آكل السمك <ghāliban ākul as-samak>
+18 أحيانا <aḥyānan>|أحيانا أشرب النبيذ <aḥyānan ashrab an-nabīdh>
+19 متعب/تعبان <mutʿab>|اليوم أنا متعب <al-yawm anā mutʿab>
+20 الملابس/الثياب <al-malābis>|أغسل الملابس <aghsil al-malābis>
+21 الموسيقى <al-mūsīqā>|الموسيقى جيدة <al-mūsīqā jayyida>
+22 الرسالة/رسالة <ar-risāla>|الرسالة لك <ar-risāla laka>
+23 الفيلم/فيلم <al-fīlm>|الفيلم طويل <al-fīlm ṭawīl>
+24 عادة <ʿādatan>|عادة آكل في البيت <ʿādatan ākul fī l-bayt>
+25 أنهض الساعة السابعة/أنهض في الساعة السابعة/أقوم الساعة السابعة <anhaḍ as-sāʿa as-sābiʿa>
+26 ماذا تفعل اليوم؟/ماذا ستفعل اليوم؟/ماذا تفعلين اليوم؟ <mādhā tafʿal al-yawm?>
+27 أنا متعب/أنا متعبة/أنا تعبان <anā mutʿab>
+28 أذهب إلى العمل/أنا ذاهب إلى العمل <adhhab ilā l-ʿamal>
+29 يجب أن أذهب/علي أن أذهب <yajib an adhhab>
+30 نوما هنيئا/تصبح على خير/أحلام سعيدة <nawman hanīʾan>
+S يوم آنا <yawm Ānā>
+s آنا تنهض الساعة السابعة. <Ānā tanhaḍ as-sāʿa as-sābiʿa.>
+s تشرب القهوة وتقرأ قليلا. <tashrab al-qahwa wa-taqraʾ qalīlan.>
+s بعد ذلك تذهب إلى العمل بالدراجة. <baʿda dhālik tadhhab ilā l-ʿamal bi-d-darrāja.>
+s في المساء تدرس اللغات. <fī l-masāʾ tadrus al-lughāt.>
+s في الليل هي متعبة وتنام جيدا. <fī l-layl hiya mutʿaba wa-tanām jayyidan.>
+# 13
+T Los colores tienen dos formas: أحمر (aḥmar) para masculino y حمراء (ḥamrāʾ) para femenino.
+1 أحمر <aḥmar>|السيارة [حمراء] <as-sayyāra ḥamrāʾ>|Femenino: حمراء (ḥamrāʾ).
+2 أزرق <azraq>|الباب أزرق <al-bāb azraq>|Femenino: زرقاء (zarqāʾ).
+3 أخضر <akhḍar>|الحديقة [خضراء] <al-ḥadīqa khaḍrāʾ>|Femenino: خضراء (khaḍrāʾ).
+4 أصفر <aṣfar>|الحافلة [صفراء] <al-ḥāfila ṣafrāʾ>|Femenino: صفراء (ṣafrāʾ).
+5 أسود <aswad>|القط أسود <al-qiṭṭ aswad>|Femenino: سوداء (sawdāʾ).
+6 أبيض <abyaḍ>|البيت أبيض <al-bayt abyaḍ>|Femenino: بيضاء (bayḍāʾ).
+7 بني <bunnī>|الكلب بني <al-kalb bunnī>
+8 رمادي <ramādī>|الجدار رمادي <al-jidār ramādī>
+9 اللون/لون <al-lawn>|هو [لون] جميل <huwa lawn jamīl>
+10 القميص <al-qamīṣ>|القميص أبيض <al-qamīṣ abyaḍ>
+11 التيشيرت/تيشيرت/تي شيرت <at-tīshīrt>|التيشيرت رخيص <at-tīshīrt rakhīṣ>
+12 البنطلون/السروال <al-banṭalūn>|البنطلون طويل <al-banṭalūn ṭawīl>
+13 الحذاء <al-ḥidhāʾ>|الحذاء أسود <al-ḥidhāʾ aswad>
+14 الفستان/فستان <al-fustān>|الفستان أحمر <al-fustān aḥmar>
+15 التنورة <at-tannūra>|التنورة خضراء <at-tannūra khaḍrāʾ>
+16 المعطف <al-miʿṭaf>|المعطف غال <al-miʿṭaf ghālin>
+17 القبعة <al-qubbaʿa>|القبعة قديمة <al-qubbaʿa qadīma>
+18 يلبس/يرتدي <yalbas>|هي [تلبس] فستانا أحمر <hiya talbas fustānan aḥmar>
+19 المقاس/الحجم <al-maqās>|ما المقاس؟ <mā l-maqās?>
+20 قصير <qaṣīr>|التنورة [قصيرة] <at-tannūra qaṣīra>
+21 النظارات/النظارة <an-naẓẓārāt>|أبحث عن [نظاراتي] <abḥath ʿan naẓẓārātī>
+22 الساعة <as-sāʿa>|الساعة [غالية] <as-sāʿa ghāliya>|«Sāʿa» es hora y también reloj.
+23 حقيبة اليد/الحقيبة <ḥaqībat al-yad>|حقيبة اليد بنية <ḥaqībat al-yad bunniyya>
+24 ما/ماذا <mā>|ما هذا؟ <mā hādhā?>|«Mā» ante nombres; «mādhā» ante verbos.
+25 هل يمكنني أن أجربه؟/هل يمكنني تجربته؟/هل أستطيع أن أجربه؟ <hal yumkinunī an ujarribahu?>
+26 هل عندك هذا بالأسود؟/هل لديك هذا بالأسود؟/هل يوجد بالأسود؟ <hal ʿindaka hādhā bi-l-aswad?>
+27 هذا كبير جدا/كبير جدا/إنه كبير جدا <hādhā kabīr jiddan>
+28 ما لونه؟/ما هو لونه؟/ما لونها؟ <mā lawnuhu?>
+29 هذا يناسبك/يناسبك/يبدو جميلا عليك <hādhā yunāsibuk>
+30 لوني المفضل هو الأزرق/لوني المفضل الأزرق <lawnī l-mufaḍḍal huwa l-azraq>
+S الفستان <al-fustān>
+s آنا تبحث عن فستان. <Ānā tabḥath ʿan fustān.>
+s الفستان الأحمر جميل، لكن غال جدا. <al-fustān al-aḥmar jamīl, lākin ghālin jiddan.>
+s الفستان الأخضر قصير أكثر من اللازم. <al-fustān al-akhḍar qaṣīr akthar min al-lāzim.>
+s الأزرق رخيص وجميل. <al-azraq rakhīṣ wa-jamīl.>
+s آنا تشتري الفستان الأزرق. <Ānā tashtarī l-fustān al-azraq.>
+# 14
+T El tiempo se dice con الجو (al-jaww, el ambiente): الجو حار hace calor, الجو بارد hace frío.
+1 الشمس <ash-shams>|الشمس [ساخنة] <ash-shams sākhina>
+2 المطر <al-maṭar>|المطر بارد <al-maṭar bārid>
+3 الثلج <ath-thalj>|الثلج أبيض <ath-thalj abyaḍ>
+4 الريح/الرياح <ar-rīḥ>|الريح قوية <ar-rīḥ qawiyya>
+5 السحابة/الغيمة <as-saḥāba>|السحابة رمادية <as-saḥāba ramādiyya>
+6 السماء <as-samāʾ>|السماء زرقاء <as-samāʾ zarqāʾ>
+7 الصيف <aṣ-ṣayf>|الصيف حار <aṣ-ṣayf ḥārr>
+8 الشتاء <ash-shitāʾ>|الشتاء بارد <ash-shitāʾ bārid>
+9 الربيع <ar-rabīʿ>|الربيع جميل <ar-rabīʿ jamīl>
+10 الخريف <al-kharīf>|الخريف يأتي قريبا <al-kharīf yaʾtī qarīban>
+11 المظلة/مظلة/الشمسية <al-miẓalla>|أحتاج [مظلة] <aḥtāj miẓalla>
+12 قوي/شديد <qawī>|المطر قوي <al-maṭar qawī>
+13 البحر <al-baḥr>|البحر أزرق <al-baḥr azraq>
+14 الشاطئ <ash-shāṭiʾ>|الشاطئ قريب <ash-shāṭiʾ qarīb>
+15 الجبل <al-jabal>|الجبل عال <al-jabal ʿālin>
+16 النهر <an-nahr>|النهر طويل <an-nahr ṭawīl>
+17 الشجرة <ash-shajara>|الشجرة قديمة <ash-shajara qadīma>
+18 الزهرة/الوردة <az-zahra>|الزهرة صفراء <az-zahra ṣafrāʾ>
+19 قريبا <qarīban>|القطار يصل قريبا <al-qiṭār yaṣil qarīban>
+20 ربما/ممكن <rubbamā>|ربما غدا <rubbamā ghadan>
+21 عندما/حين/لما <ʿindamā>|أقرأ عندما يكون عندي وقت <aqraʾ ʿindamā yakūn ʿindī waqt>
+22 الوقت/وقت <al-waqt>|ليس عندي [وقت] <laysa ʿindī waqt>
+23 لأن <liʾanna>|أشرب الماء [لأنني] عطشان <ashrab al-māʾ liʾannanī ʿaṭshān>|Lleva pegada la persona: liʾannanī, porque yo.
+24 الحيوان/حيوان <al-ḥayawān>|القط [حيوان] <al-qiṭṭ ḥayawān>
+25 الجو حار اليوم/اليوم الجو حار/الطقس حار اليوم <al-jaww ḥārr al-yawm>
+26 الجو بارد/الطقس بارد <al-jaww bārid>
+27 إنها تمطر/السماء تمطر/تمطر <innahā tumṭir>
+28 كيف الجو؟/كيف الطقس؟/كيف حال الطقس؟ <kayfa l-jaww?>
+29 الجو جميل/الطقس جميل/الجو جيد <al-jaww jamīl>
+30 أشعر بالبرد/أنا بردان/أنا أشعر بالبرد <ashʿur bi-l-bard>
+S على الشاطئ <ʿalā sh-shāṭiʾ>
+s نحن في الصيف والجو حار. <naḥnu fī ṣ-ṣayf wa-l-jaww ḥārr.>
+s آنا وليو يذهبان إلى الشاطئ. <Ānā wa-Liyū yadhhabān ilā sh-shāṭiʾ.>
+s البحر أزرق والسماء أيضا. <al-baḥr azraq wa-s-samāʾ ayḍan.>
+s في المساء تأتي سحابة رمادية. <fī l-masāʾ taʾtī saḥāba ramādiyya.>
+s آنا عندها مظلة، لكن ليو لا. <Ānā ʿindahā miẓalla, lākin Liyū lā.>
+# 15
+T Con «me gusta», «quiero» o «puedo» + verbo se usa أن (an): أحب أن أسافر = me gusta viajar.
+1 اللعبة <al-luʿba>|اللعبة سهلة <al-luʿba sahla>
+2 يلعب <yalʿab>|الأطفال [يلعبون] في الحديقة <al-aṭfāl yalʿabūn fī l-ḥadīqa>
+3 كرة القدم <kurat al-qadam>|ألعب كرة القدم <alʿab kurat al-qadam>
+4 الرياضة/رياضة <ar-riyāḍa>|كرة القدم [رياضة] <kurat al-qadam riyāḍa>
+5 يسبح <yasbaḥ>|[أسبح] في البحر <asbaḥ fī l-baḥr>
+6 يركض/يجري <yarkuḍ>|[أركض] كل صباح <arkuḍ kull ṣabāḥ>
+7 يمشي <yamshī>|[نمشي] في الحديقة <namshī fī l-ḥadīqa>
+8 يرقص <yarquṣ>|هي [ترقص] جيدا <hiya tarquṣ jayyidan>
+9 يغني <yughannī>|أختي [تغني] <ukhtī tughannī>
+10 السينما <as-sīnamā>|نذهب إلى السينما <nadhhab ilā s-sīnamā>
+11 الحفلة/الحفل <al-ḥafla>|الحفلة اليوم <al-ḥafla al-yawm>
+12 ممتع/مسل <mumtiʿ>|اللعبة [ممتعة] <al-luʿba mumtiʿa>
+13 ممل <mumill>|الفيلم ممل <al-fīlm mumill>
+14 مثير للاهتمام/شيق <muthīr li-l-ihtimām>|الكتاب مثير للاهتمام <al-kitāb muthīr li-l-ihtimām>
+15 يعجب/يحب <yuʿjib>|[تعجبني] الموسيقى <tuʿjibunī l-mūsīqā>|Funciona como «gustar»: tuʿjibunī, me gusta.
+16 يفضل <yufaḍḍil>|[أفضل] الشاي <ufaḍḍil ash-shāy>
+17 يستطيع/يمكن <yastaṭīʿ>|[أستطيع] أن أسبح <astaṭīʿ an asbaḥ>
+18 الجيتار/القيثارة <al-jītār>|الجيتار قديم <al-jītār qadīm>
+19 الأغنية <al-ughniya>|الأغنية جميلة <al-ughniya jamīla>
+20 معا/سويا <maʿan>|نأكل معا <naʾkul maʿan>
+21 وحيد/وحدي <waḥīd>|أسافر [وحدي] <usāfir waḥdī>|«Waḥdī» es «yo solo»; «waḥdaka», «tú solo».
+22 سهل <sahl>|اللعبة [سهلة] <al-luʿba sahla>
+23 صعب <ṣaʿb>|الكتاب صعب <al-kitāb ṣaʿb>
+24 سعيد <saʿīd>|الولد سعيد <al-walad saʿīd>
+25 ماذا تحب أن تفعل؟/ماذا تحبين أن تفعلي؟ <mādhā tuḥibb an tafʿal?>
+26 أحب السفر/أحب أن أسافر <uḥibb as-safar>
+27 هل تريد أن تذهب إلى السينما؟/هل تريد الذهاب إلى السينما؟ <hal turīd an tadhhab ilā s-sīnamā?>
+28 فكرة جيدة!/يا لها من فكرة جيدة!/فكرة رائعة! <fikra jayyida!>
+29 هيا بنا!/هيا!/لنذهب! <hayyā binā!>
+30 آسف، لا أستطيع/آسفة، لا أستطيع/أنا آسف، لا أستطيع <āsif, lā astaṭīʿ>
+S الحفلة <al-ḥafla>
+s اليوم توجد حفلة في بيت ليو. <al-yawm tūjad ḥafla fī bayt Liyū.>
+s الموسيقى جيدة وآنا ترقص. <al-mūsīqā jayyida wa-Ānā tarquṣ.>
+s ليو يفضل أن يغني. <Liyū yufaḍḍil an yughannī.>
+s يغني أغنية قديمة وممتعة. <yughannī ughniya qadīma wa-mumtiʿa.>
+s الجميع سعداء. <al-jamīʿ suʿadāʾ.>
+# 16
+T El dual: para «dos» cosas se añade -ān o -ayn y sobra el número: ليلة una noche, ليلتين dos noches.
+1 الفندق <al-funduq>|الفندق قريب <al-funduq qarīb>
+2 الحجز/حجز <al-ḥajz>|عندي [حجز] <ʿindī ḥajz>
+3 الاستقبال <al-istiqbāl>|الاستقبال مفتوح <al-istiqbāl maftūḥ>
+4 الضيف/النزيل <aḍ-ḍayf>|الضيف متعب <aḍ-ḍayf mutʿab>
+5 المصعد <al-miṣʿad>|المصعد بطيء <al-miṣʿad baṭīʾ>
+6 الدرج/السلم <ad-daraj>|الدرج طويل <ad-daraj ṭawīl>
+7 الطابق/الدور <aṭ-ṭābiq>|الغرفة في الطابق الثاني <al-ghurfa fī ṭ-ṭābiq ath-thānī>
+8 المنشفة/منشفة/الفوطة <al-minshafa>|أحتاج [منشفة] <aḥtāj minshafa>
+9 الصابون/صابون <aṣ-ṣābūn>|لا يوجد [صابون] <lā yūjad ṣābūn>
+10 البطانية <al-baṭṭāniyya>|البطانية نظيفة <al-baṭṭāniyya naẓīfa>
+11 كلمة المرور/كلمة السر <kalimat al-murūr>|كلمة المرور طويلة <kalimat al-murūr ṭawīla>
+12 المشكلة/مشكلة <al-mushkila>|عندي [مشكلة] <ʿindī mushkila>
+13 يعمل/يشتغل <yaʿmal>|الدش لا يعمل <ad-dush lā yaʿmal>|«Yaʿmal» es trabajar y también funcionar.
+14 يبقى/يقيم <yabqā>|[أبقى] ثلاث ليال <abqā thalāth layālin>
+15 يترك <yatruk>|[أترك] الحقيبة هنا <atruk al-ḥaqība hunā>
+16 الأول/أول <al-awwal>|هو اليوم الأول <huwa l-yawm al-awwal>
+17 الثاني/ثاني <ath-thānī>|هو اليوم الثاني <huwa l-yawm ath-thānī>
+18 الأخير/آخر <al-akhīr>|هو القطار الأخير <huwa l-qiṭār al-akhīr>
+19 هادئ <hādiʾ>|الغرفة [هادئة] <al-ghurfa hādiʾa>
+20 صاخب/مزعج <ṣākhib>|الشارع صاخب <ash-shāriʿ ṣākhib>
+21 مجاني/مجانا <majjānī>|الفطور مجاني <al-faṭūr majjānī>
+22 مشمول/متضمن <mashmūl>|الفطور مشمول <al-faṭūr mashmūl>
+23 المنظر/الإطلالة <al-manẓar>|المنظر جميل <al-manẓar jamīl>
+24 معطل/مكسور <muʿaṭṭal>|المصعد معطل <al-miṣʿad muʿaṭṭal>|«Muʿaṭṭal» averiado; «maksūr» roto en pedazos.
+25 عندي حجز/لدي حجز <ʿindī ḥajz>
+26 هل عندكم غرفة شاغرة؟/هل لديكم غرفة شاغرة؟/هل عندكم غرفة فارغة؟ <hal ʿindakum ghurfa shāghira?>
+27 لليلتين/لمدة ليلتين <li-laylatayn>
+28 هل الفطور مشمول؟/هل الإفطار مشمول؟ <hal al-faṭūr mashmūl?>
+29 ما كلمة مرور الواي فاي؟/ما هي كلمة مرور الواي فاي؟/ما كلمة سر الواي فاي؟ <mā kalimat murūr al-wāy fāy?>
+30 الدش لا يعمل/الدش معطل <ad-dush lā yaʿmal>
+S فندق هادئ <funduq hādiʾ>
+s آنا تصل إلى الفندق في الليل. <Ānā taṣil ilā l-funduq fī l-layl.>
+s عندها حجز لليلتين. <ʿindahā ḥajz li-laylatayn.>
+s المصعد معطل والحقيبة كبيرة. <al-miṣʿad muʿaṭṭal wa-l-ḥaqība kabīra.>
+s الغرفة صغيرة، لكن هادئة. <al-ghurfa ṣaghīra, lākin hādiʾa.>
+s المنظر جميل جدا. <al-manẓar jamīl jiddan.>
+# 17
+T Las partes del cuerpo que van en pareja (manos, ojos, pies) son femeninas: يدي باردة = mi mano está fría.
+1 الجسم/الجسد <al-jism>|الجسم يحتاج الماء <al-jism yaḥtāj al-māʾ>
+2 الرأس <ar-raʾs>|[رأسه] كبير <raʾsuhu kabīr>
+3 العين/عين <al-ʿayn>|القط عنده [عين] زرقاء <al-qiṭṭ ʿindahu ʿayn zarqāʾ>
+4 الأذن/أذن <al-udhun>|الكلب عنده [أذن] بيضاء <al-kalb ʿindahu udhun bayḍāʾ>
+5 الأنف <al-anf>|[أنفها] صغير <anfuhā ṣaghīr>
+6 الفم <al-fam>|افتح [فمك] <iftaḥ famak>
+7 السن/سن/الأسنان <as-sinn>|الرضيع عنده [سن] <ar-raḍīʿ ʿindahu sinn>
+8 اليد/يد <al-yad>|[يدي] باردة <yadī bārida>
+9 القدم <al-qadam>|[قدمه] كبيرة <qadamuhu kabīra>
+10 الساق/الرجل <as-sāq>|[ساقي] متعبة <sāqī mutʿaba>
+11 الذراع <adh-dhirāʿ>|[ذراعه] قوية <dhirāʿuhu qawiyya>
+12 الظهر <aẓ-ẓahr>|[ظهره] قوي <ẓahruhu qawī>
+13 المعدة/البطن <al-maʿida>|[معدتي] تؤلمني <maʿidatī tuʾlimunī>||Me duele el estómago
+14 القلب/قلب <al-qalb>|عندها [قلب] طيب <ʿindahā qalb ṭayyib>
+15 الشعر <ash-shaʿr>|[شعرها] طويل <shaʿruhā ṭawīl>
+16 الطبيب/طبيب/الدكتور <aṭ-ṭabīb>|أحتاج [طبيبا] <aḥtāj ṭabīban>
+17 الصيدلية <aṣ-ṣaydaliyya>|الصيدلية مفتوحة <aṣ-ṣaydaliyya maftūḥa>
+18 الدواء <ad-dawāʾ>|الدواء غال <ad-dawāʾ ghālin>
+19 مريض <marīḍ>|الولد مريض <al-walad marīḍ>
+20 الألم/الوجع <al-alam>|الألم قوي <al-alam qawī>
+21 الحمى/حمى/الحرارة <al-ḥummā>|عندي [حمى] <ʿindī ḥummā>
+22 المساعدة/مساعدة <al-musāʿada>|أحتاج [مساعدة] <aḥtāj musāʿada>
+23 صحي/سليم <ṣiḥḥī>|الفاكهة [صحية] <al-fākiha ṣiḥḥiyya>
+24 يتناول/يأخذ <yatanāwal>|[أتناول] الدواء كل يوم <atanāwal ad-dawāʾ kull yawm>
+25 رأسي يؤلمني/عندي صداع/أشعر بالصداع <raʾsī yuʾlimunī>
+26 لا أشعر أنني بخير/لست بخير/لا أشعر بأنني بخير/أنا لست بخير <lā ashʿur annanī bi-khayr>
+27 أحتاج طبيبا/أحتاج إلى طبيب <aḥtāj ṭabīban>
+28 أين توجد صيدلية؟/أين الصيدلية؟/أين يوجد صيدلية؟ <ayna tūjad ṣaydaliyya?>
+29 عندي حساسية من البيض/لدي حساسية من البيض <ʿindī ḥassāsiyya min al-bayḍ>
+30 أتمنى لك الشفاء!/سلامتك!/بالشفاء العاجل! <atamannā laka sh-shifāʾ!>
+S ليو مريض <Liyū marīḍ>
+s اليوم ليو لا يذهب إلى العمل. <al-yawm Liyū lā yadhhab ilā l-ʿamal.>
+s هو مريض وعنده حمى. <huwa marīḍ wa-ʿindahu ḥummā.>
+s آنا تذهب إلى الصيدلية. <Ānā tadhhab ilā ṣ-ṣaydaliyya.>
+s تشتري الدواء وتطبخ حساء ساخنا. <tashtarī d-dawāʾ wa-taṭbukh ḥasāʾan sākhinan.>
+s في الليل ليو أفضل. <fī l-layl Liyū afḍal.>
+# 18
+T Muchas palabras comparten raíz: ك ت ب (escribir) da كتاب libro, كاتب escritor, مكتب oficina y مكتبة biblioteca.
+1 المعلم/الأستاذ/المدرس <al-muʿallim>|المعلم لطيف <al-muʿallim laṭīf>
+2 الدرس/الصف/الحصة <ad-dars>|الدرس يبدأ الآن <ad-dars yabdaʾ al-ān>
+3 المكتب <al-maktab>|المكتب قريب <al-maktab qarīb>
+4 الشركة <ash-sharika>|الشركة كبيرة <ash-sharika kabīra>
+5 المدير/الرئيس <al-mudīr>|[مديري] شاب <mudīrī shābb>
+6 زميل العمل/الزميل <zamīl al-ʿamal>|[زميلي في العمل] لطيف <zamīlī fī l-ʿamal laṭīf>
+7 الاجتماع <al-ijtimāʿ>|الاجتماع طويل <al-ijtimāʿ ṭawīl>
+8 السؤال/سؤال <as-suʾāl>|عندي [سؤال] <ʿindī suʾāl>
+9 الجواب/الإجابة <al-jawāb>|الجواب سهل <al-jawāb sahl>
+10 الكلمة/كلمة <al-kalima>|هي [كلمة] صعبة <hiya kalima ṣaʿba>
+11 الجملة <al-jumla>|الجملة قصيرة <al-jumla qaṣīra>
+12 الورق/الورقة <al-waraq>|الورق أبيض <al-waraq abyaḍ>
+13 القلم/قلم <al-qalam>|أحتاج [قلما] <aḥtāj qalaman>
+14 الامتحان/الاختبار <al-imtiḥān>|الامتحان غدا <al-imtiḥān ghadan>
+15 يتعلم <yataʿallam>|[أتعلم] لغة <ataʿallam lugha>
+16 يفهم <yafham>|[أفهم] السؤال <afham as-suʾāl>
+17 يعرف <yaʿrif>|لا [أعرف] <lā aʿrif>
+18 يسأل <yasʾal>|[أسأل] المعلم <asʾal al-muʿallim>
+19 يجيب/يرد <yujīb>|هي [تجيب] بسرعة <hiya tujīb bi-surʿa>
+20 يساعد <yusāʿid>|[أساعد] أمي <usāʿid ummī>
+21 لطيف <laṭīf>|مديري لطيف <mudīrī laṭīf>
+22 مهم/هام <muhimm>|الاجتماع مهم <al-ijtimāʿ muhimm>
+23 مشغول <mashghūl>|اليوم أنا مشغول <al-yawm anā mashghūl>
+24 الخطأ/خطأ/الغلط <al-khaṭaʾ>|يوجد [خطأ] هنا <yūjad khaṭaʾ hunā>
+25 ماذا تعمل؟/ما عملك؟/ما هو عملك؟/ما مهنتك؟ <mādhā taʿmal?>
+26 أنا معلم/أنا معلمة/أنا مدرس/أنا أستاذ <anā muʿallim>
+27 عندي سؤال/لدي سؤال <ʿindī suʾāl>
+28 ما معنى هذه الكلمة؟/ماذا تعني هذه الكلمة؟ <mā maʿnā hādhihi l-kalima?>
+29 كيف نقول «شكرا»؟/كيف تقول «شكرا»؟/كيف أقول «شكرا»؟ <kayfa naqūl «shukran»?>
+30 لا أعرف/أنا لا أعرف/لا أدري <lā aʿrif>
+S الامتحان <al-imtiḥān>
+s غدا عند آنا امتحان مهم. <ghadan ʿinda Ānā imtiḥān muhimm.>
+s تدرس في البيت وهي متعبة. <tadrus fī l-bayt wa-hiya mutʿaba.>
+s لا تفهم كلمة. <lā tafham kalima.>
+s تسأل ليو، لكنه لا يعرف. <tasʾal Liyū, lākinnahu lā yaʿrif.>
+s المعلم لطيف ويساعد آنا. <al-muʿallim laṭīf wa-yusāʿid Ānā.>
+# 19
+T El plural de muchas palabras cambia por dentro: صديق → أصدقاء (amigos), كتاب → كتب (libros). Apréndelo con la palabra.
+1 الناس <an-nās>|الناس لطفاء هنا <an-nās luṭafāʾ hunā>
+2 الجار <al-jār>|[جاري] مزعج <jārī muzʿij>
+3 وسيم <wasīm>|أخوك وسيم <akhūka wasīm>|Para hombres. Para mujeres: جميلة (jamīla).
+4 قبيح/بشع <qabīḥ>|الكلب قبيح، لكن لطيف <al-kalb qabīḥ, lākin laṭīf>
+5 نحيف/رفيع <naḥīf>|القط نحيف <al-qiṭṭ naḥīf>
+6 حزين <ḥazīn>|البنت [حزينة] <al-bint ḥazīna>
+7 غاضب/زعلان <ghāḍib>|مديري غاضب <mudīrī ghāḍib>
+8 ودود/طيب <wadūd>|الجارة [ودودة] <al-jāra wadūda>
+9 ذكي <dhakī>|هي بنت [ذكية] <hiya bint dhakiyya>
+10 خجول <khajūl>|الولد خجول <al-walad khajūl>
+11 غني <ghanī>|الرجل غني <ar-rajul ghanī>
+12 فقير <faqīr>|العائلة [فقيرة] <al-ʿāʾila faqīra>
+13 نفس/ذات <nafs>|نسكن في نفس الشارع <naskun fī nafs ash-shāriʿ>
+14 مختلف <mukhtalif>|أخي مختلف <akhī mukhtalif>
+15 يعرف <yaʿrif>|[أعرف] أختك <aʿrif ukhtak>
+16 يلتقي بـ/يقابل <yaltaqī bi->|[ألتقي] بأصدقائي اليوم <altaqī bi-aṣdiqāʾī al-yawm>
+17 يضحك <yaḍḥak>|الرضيع يضحك <ar-raḍīʿ yaḍḥak>
+18 يبكي <yabkī>|الولد يبكي <al-walad yabkī>
+19 يفكر <yufakkir>|[أفكر] فيك <ufakkir fīk>
+20 يصدق/يؤمن <yuṣaddiq>|[أصدق] صديقي <uṣaddiq ṣadīqī>
+21 الحياة <al-ḥayāh>|الحياة جميلة <al-ḥayāh jamīla>
+22 العمر <al-ʿumr>|لنا نفس العمر <lanā nafs al-ʿumr>
+23 كثيرون/كثير من/العديد من <kathīrūn>|عندي أصدقاء [كثيرون] <ʿindī aṣdiqāʾ kathīrūn>
+24 بعض <baʿḍ>|بعض المتاجر مفتوحة <baʿḍ al-matājir maftūḥa>
+25 كيف هو؟/كيف شخصيته؟ <kayfa huwa?>
+26 هو لطيف جدا/إنه لطيف جدا/هي لطيفة جدا <huwa laṭīf jiddan>
+27 هل أنت بخير؟ <hal anta bi-khayr?>
+28 لا تقلق/لا تقلقي <lā taqlaq>
+29 تهانينا!/مبروك!/مبارك! <tahānīnā!>
+30 عيد ميلاد سعيد!/كل عام وأنت بخير! <ʿīd mīlād saʿīd!>
+S الجار الجديد <al-jār al-jadīd>
+s آنا عندها جار جديد. <Ānā ʿindahā jār jadīd.>
+s هو طويل وشاب وخجول قليلا. <huwa ṭawīl wa-shābb wa-khajūl qalīlan.>
+s عنده كلب قبيح، لكن لطيف جدا. <ʿindahu kalb qabīḥ, lākin laṭīf jiddan.>
+s اليوم آنا تتكلم معه. <al-yawm Ānā tatakallam maʿahu.>
+s لهما نفس العمر ويضحكان كثيرا. <lahumā nafs al-ʿumr wa-yaḍḥakān kathīran.>
+# 20
+T El futuro es muy fácil: سـ (sa-) delante del presente: أذهب voy, سأذهب iré.
+1 الخطة/خطة <al-khuṭṭa>|عندي [خطة] <ʿindī khuṭṭa>
+2 الفكرة/فكرة <al-fikra>|هي [فكرة] جيدة <hiya fikra jayyida>
+3 يتصل بـ/يكلم <yattaṣil bi->|[أتصل] بأمي <attaṣil bi-ummī>
+4 الرسالة/رسالة <ar-risāla>|أكتب [رسالة] <aktub risāla>
+5 يدعو <yadʿū>|[أدعو] أصدقائي <adʿū aṣdiqāʾī>
+6 يزور <yazūr>|[نزور] المتحف <nazūr al-matḥaf>
+7 يحضر/يجلب <yuḥḍir>|[أحضر] الحلوى <uḥḍir al-ḥalwā>
+8 يعطي <yuʿṭī>|[أعطيه] كتابا <uʿṭīhi kitāban>
+9 يستلم/يتلقى <yastalim>|[أستلم] رسالة <astalim risāla>
+10 الهدية/هدية <al-hadiyya>|الهدية لك <al-hadiyya laka>
+11 عيد الميلاد <ʿīd al-mīlād>|اليوم [عيد ميلادي] <al-yawm ʿīd mīlādī>
+12 متفرغ/غير مشغول <mutafarrigh>|غدا أنا متفرغ <ghadan anā mutafarrigh>
+13 جاهز/مستعد <jāhiz>|العشاء جاهز <al-ʿashāʾ jāhiz>
+14 يجب أن/لازم <yajib an>|يجب أن أدرس اليوم <yajib an adrus al-yawm>
+15 ينسى <yansā>|غالبا [أنسى] مفاتيحي <ghāliban ansā mafātīḥī>
+16 يتذكر <yatadhakkar>|[أتذكر] اسمك <atadhakkar ismak>
+17 الحفلة الموسيقية/الحفل الموسيقي <al-ḥafla al-mūsīqiyya>|الحفلة الموسيقية تبدأ الساعة الثامنة <al-ḥafla al-mūsīqiyya tabdaʾ as-sāʿa ath-thāmina>
+18 التذكرة/تذكرة <at-tadhkara>|عندي [تذكرتان] <ʿindī tadhkaratān>
+19 الأسبوع القادم/الأسبوع المقبل <al-usbūʿ al-qādim>|الأسبوع القادم أسافر <al-usbūʿ al-qādim usāfir>
+20 هذه الليلة/الليلة <hādhihi l-layla>|هذه الليلة نذهب إلى السينما <hādhihi l-layla nadhhab ilā s-sīnamā>
+21 الآن/قد <al-ān>|أنا هنا الآن <anā hunā l-ān>||Ya estoy aquí, ahora
+22 ما زال/لا يزال <mā zāla>|[ما زلت] في البيت <mā ziltu fī l-bayt>|Cambia con la persona: mā ziltu, yo todavía.
+23 فقط <faqaṭ>|عندي خمس دقائق فقط <ʿindī khams daqāʾiq faqaṭ>
+24 تقريبا <taqrīban>|أنا جاهز تقريبا <anā jāhiz taqrīban>
+25 هل أنت متفرغ غدا؟/هل أنت متفرغة غدا؟/هل عندك وقت غدا؟ <hal anta mutafarrigh ghadan?>
+26 متى نلتقي؟/في أي ساعة نلتقي؟ <matā naltaqī?>
+27 اتصل بي/اتصلي بي <ittaṣil bī>
+28 أراك الساعة الثامنة/نلتقي الساعة الثامنة/أراك في الساعة الثامنة <arāka s-sāʿa ath-thāmina>
+29 سأزور والدي/سأزور أبي وأمي <sa-azūr wālidayya>
+30 أنا متأخر، آسف/آسف، أنا متأخر/سأتأخر، آسف/أنا متأخرة، آسفة <anā mutaʾakhkhir, āsif>
+S عيد ميلاد ليو <ʿīd mīlād Liyū>
+s غدا عيد ميلاد ليو. <ghadan ʿīd mīlād Liyū.>
+s آنا عندها خطة وتتصل بأصدقائه. <Ānā ʿindahā khuṭṭa wa-tattaṣil bi-aṣdiqāʾihi.>
+s عندها تذكرتان لحفلة موسيقية. <ʿindahā tadhkaratān li-ḥafla mūsīqiyya.>
+s ليو يستلم الهدية وهو سعيد جدا. <Liyū yastalim al-hadiyya wa-huwa saʿīd jiddan.>
+s الحفلة تبدأ الساعة الثامنة، لكن ليو يصل متأخرا. <al-ḥafla tabdaʾ as-sāʿa ath-thāmina, lākin Liyū yaṣil mutaʾakhkhiran.>
+# S
+1 مرحبا/السلام عليكم/أهلا <marḥaban>
+2 مع السلامة/إلى اللقاء/وداعا <maʿa s-salāma>
+3 نعم/أجل <naʿam>
+4 لا <lā>
+5 من فضلك/لو سمحت <min faḍlik>
+6 شكرا/شكرا لك <shukran>
+7 عفوا/على الرحب والسعة <ʿafwan>
+8 عفوا/آسف/المعذرة/لو سمحت <ʿafwan>
+9 لا أتكلم هذه اللغة جيدا/لا أتحدث هذه اللغة جيدا <lā atakallam hādhihi l-lugha jayyidan>
+10 هل تتكلم الإنجليزية؟/هل تتحدث الإنجليزية؟ <hal tatakallam al-injlīziyya?>
+11 هل تتكلم الإسبانية؟/هل تتحدث الإسبانية؟ <hal tatakallam al-isbāniyya?>
+12 لا أفهم شيئا/لا أفهم أي شيء <lā afham shayʾan>
+13 هل يمكنك التكلم ببطء أكثر؟/هل يمكنك أن تتكلم ببطء؟/تكلم ببطء، من فضلك <hal yumkinuka t-takallum bi-buṭʾ akthar?>
+14 هل يمكنك كتابته؟/هل يمكنك أن تكتبه؟/هل يمكنك كتابة ذلك؟ <hal yumkinuka kitābatuhu?>
+15 هل يمكنك تكراره، من فضلك؟/هل يمكنك أن تعيد، من فضلك؟/هل يمكنك أن تكرر، من فضلك؟ <hal yumkinuka takrāruhu, min faḍlik?>
+16 ما هذا؟ <mā hādhā?>
+17 حسنا/لا بأس/تمام <ḥasanan>
+18 لا مشكلة/ليست هناك مشكلة/لا توجد مشكلة <lā mushkila>
+19 أين المحطة؟ <ayna l-maḥaṭṭa?>
+20 أين الفندق؟ <ayna l-funduq?>
+21 أين المطار؟ <ayna l-maṭār?>
+22 أين يوجد صراف آلي؟/أين الصراف الآلي؟ <ayna yūjad ṣarrāf ālī?>
+23 هل يمكنك أن تريني على الخريطة؟/أرني على الخريطة، من فضلك <hal yumkinuka an turiyanī ʿalā l-kharīṭa?>
+24 إلى اليسار/على اليسار/يسارا <ilā l-yasār>
+25 إلى اليمين/على اليمين/يمينا <ilā l-yamīn>
+26 إلى الأمام مباشرة/مباشرة/على طول <ilā l-amām mubāsharatan>
+27 هل هو قريب؟/هل هي قريبة؟ <hal huwa qarīb?>
+28 هل يمكنني الذهاب مشيا؟/هل أستطيع الذهاب مشيا؟/هل يمكنني أن أذهب مشيا؟ <hal yumkinunī dh-dhahāb mashyan?>
+29 لقد ضعت/أنا تائه/أنا تائهة/ضعت <laqad ḍiʿtu>
+30 هل يذهب هذا القطار إلى المركز؟/هل يذهب هذا القطار إلى وسط المدينة؟ <hal yadhhab hādhā l-qiṭār ilā l-markaz?>
+31 بكم التذكرة؟/كم سعر التذكرة؟/كم ثمن التذكرة؟ <bi-kam at-tadhkara?>
+32 تذكرة ذهاب وإياب/تذكرة ذهابا وإيابا <tadhkarat dhahāb wa-iyāb>
+33 من أي رصيف يغادر؟/من أي رصيف ينطلق؟ <min ayy raṣīf yughādir?>
+34 ما المحطة القادمة؟/ما هي المحطة القادمة؟/ما المحطة التالية؟ <mā l-maḥaṭṭa al-qādima?>
+35 خذني إلى هذا العنوان/إلى هذا العنوان، من فضلك <khudhnī ilā hādhā l-ʿunwān>
+36 هل يمكنك طلب تاكسي؟/هل يمكنك أن تطلب تاكسي؟/هل يمكنك طلب سيارة أجرة؟ <hal yumkinuka ṭalab tāksī?>
+37 أريد أن أستأجر سيارة/أريد استئجار سيارة <urīd an astaʾjir sayyāra>
+38 فاتني القطار/لقد فاتني القطار <fātanī l-qiṭār>
+39 طاولة لشخصين <ṭāwila li-shakhṣayn>
+40 هل عندكم قائمة بالإنجليزية؟/هل لديكم قائمة بالإنجليزية؟ <hal ʿindakum qāʾima bi-l-injlīziyya?>
+41 أريد هذا <urīd hādhā>
+42 ماء، من فضلك <māʾ, min faḍlik>
+43 بيرة، من فضلك <bīra, min faḍlik>
+44 قهوة بالحليب، من فضلك/قهوة مع الحليب، من فضلك <qahwa bi-l-ḥalīb, min faḍlik>
+45 بدون لحم، من فضلك/من دون لحم، من فضلك <bidūn laḥm, min faḍlik>
+46 هل فيه مكسرات؟/هل يحتوي على مكسرات؟ <hal fīhi mukassarāt?>
+47 عندي حساسية/لدي حساسية <ʿindī ḥassāsiyya>
+48 هل هو حار؟/هل هذا حار؟ <hal huwa ḥārr?>
+49 إنه لذيذ/هذا لذيذ/لذيذ جدا <innahu ladhīdh>
+50 أين يمكنني أن آكل جيدا؟/أين أجد مطعما جيدا؟ <ayna yumkinunī an ākul jayyidan?>
+51 الحساب/الفاتورة <al-ḥisāb>
+52 للأخذ/سفري/تيك أواي <li-l-akhdh>
+53 ما السعر؟/ما سعره؟/كم سعره؟ <mā s-siʿr?>
+54 هل تقبلون البطاقة؟/هل تقبلون البطاقات؟ <hal taqbalūn al-biṭāqa?>
+55 عندي نقد فقط/معي نقد فقط/لدي نقد فقط <ʿindī naqd faqaṭ>
+56 هذا غال جدا/غال جدا/هذا غالي جدا <hādhā ghālin jiddan>
+57 هل عندك مقاس أكبر؟/هل لديك مقاس أكبر؟ <hal ʿindaka maqās akbar?>
+58 هل عندك مقاس أصغر؟/هل لديك مقاس أصغر؟ <hal ʿindaka maqās aṣghar?>
+59 أريد أن أشتري هذا/أريد شراء هذا <urīd an ashtarī hādhā>
+60 هل يمكنك أن تعطيني إيصالا؟/هل يمكنني الحصول على إيصال؟/أريد إيصالا، من فضلك <hal yumkinuka an tuʿṭiyanī īṣālan?>
+61 متى تغلقون؟/في أي ساعة تغلقون؟ <matā tughliqūn?>
+62 هل هو مفتوح اليوم؟/هل أنتم مفتوحون اليوم؟ <hal huwa maftūḥ al-yawm?>
+63 أريد أن أرجع هذا/أريد إرجاع هذا <urīd an urjiʿ hādhā>
+64 أنا أنظر فقط، شكرا/أنظر فقط، شكرا/أتفرج فقط، شكرا <anā anẓur faqaṭ, shukran>
+65 لقد حجزت غرفة/حجزت غرفة <laqad ḥajaztu ghurfa>
+66 هل عندكم غرف شاغرة؟/هل لديكم غرف شاغرة؟ <hal ʿindakum ghuraf shāghira?>
+67 كم سعر الليلة؟/بكم الليلة؟ <kam siʿr al-layla?>
+68 متى الفطور؟/في أي ساعة الفطور؟/متى الإفطار؟ <matā l-faṭūr?>
+69 هل يوجد واي فاي؟/هل عندكم واي فاي؟ <hal yūjad wāy fāy?>
+70 هل يمكنني ترك حقيبتي هنا؟/هل يمكنني أن أترك حقيبتي هنا؟ <hal yumkinunī tark ḥaqībatī hunā?>
+71 الغرفة وسخة/الغرفة قذرة/الغرفة متسخة <al-ghurfa wasikha>
+72 لا يوجد ماء ساخن <lā yūjad māʾ sākhin>
+73 المكيف لا يعمل/التكييف لا يعمل <al-mukayyif lā yaʿmal>
+74 لقد أضعت المفتاح/أضعت المفتاح/فقدت المفتاح <laqad aḍaʿtu l-miftāḥ>
+75 متى يجب مغادرة الغرفة؟/متى يجب أن أغادر الغرفة؟ <matā yajib mughādarat al-ghurfa?>
+76 النجدة!/ساعدوني! <an-najda!>
+77 اتصل بالشرطة!/اتصلوا بالشرطة! <ittaṣil bi-sh-shurṭa!>
+78 اتصل بالإسعاف!/اتصلوا بالإسعاف!/اطلب سيارة إسعاف! <ittaṣil bi-l-isʿāf!>
+79 إنها حالة طارئة/هذه حالة طارئة/حالة طارئة <innahā ḥāla ṭāriʾa>
+80 لقد سرقوني/سرقوني/لقد تعرضت للسرقة/تعرضت للسرقة <laqad saraqūnī>
+81 لقد أضعت جواز سفري/أضعت جواز سفري/فقدت جواز سفري <laqad aḍaʿtu jawāz safarī>
+82 لقد أضعت هاتفي/أضعت هاتفي/فقدت هاتفي <laqad aḍaʿtu hātifī>
+83 أنا مريض/أنا مريضة <anā marīḍ>
+84 أشعر بألم هنا/يؤلمني هنا/عندي ألم هنا <ashʿur bi-alam hunā>
+85 أحتاج إلى مستشفى/أحتاج مستشفى <aḥtāj ilā mustashfā>
+86 أحتاج هذا الدواء/أحتاج إلى هذا الدواء <aḥtāj hādhā d-dawāʾ>
+87 انتبه!/احذر!/انتبهي! <intabih!>
+88 اتركني وشأني!/اتركني!/دعني وشأني! <utruknī wa-shaʾnī!>
+89 أين السفارة؟ <ayna s-sifāra?>
+90 ما اسم حضرتك؟/ما اسمك؟ <mā sm ḥaḍratik?>
+91 اسمي آنا/أنا اسمي آنا <ismī Ānā>
+92 تشرفت بمعرفتك/سررت بلقائك/تشرفنا <tasharraftu bi-maʿrifatik>
+93 أنا هنا في إجازة/أنا هنا في عطلة <anā hunā fī ijāza>
+94 هذه أول مرة لي هنا/هذه زيارتي الأولى/هذه المرة الأولى لي هنا <hādhihi awwal marra lī hunā>
+95 يعجبني هذا البلد كثيرا/أحب هذا البلد كثيرا/أحب هذا البلد جدا <yuʿjibunī hādhā l-balad kathīran>
+96 هل يمكنك أن تصورني؟/هل يمكنك أن تلتقط لي صورة؟/هل يمكنك تصويري؟ <hal yumkinuka an tuṣawwiranī?>
+97 ماذا تنصحني أن أزور؟/بماذا تنصحني أن أزور؟ <mādhā tanṣaḥunī an azūr?>
+98 في صحتك!/نخبك!/بصحتك! <fī ṣiḥḥatik!>
+99 حظا سعيدا/بالتوفيق <ḥaẓẓan saʿīdan>
+100 أراك قريبا!/إلى اللقاء قريبا! <arāka qarīban!>

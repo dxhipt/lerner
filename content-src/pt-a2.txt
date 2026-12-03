@@ -1,0 +1,608 @@
+# 21
+T El pasado simple se usa para todo lo terminado: «falei» sirve para «hablé» y para «he hablado».
+1 ontem à noite|Ontem à noite vi um filme
+2 a semana passada|Na semana passada trabalhei muito
+3 há/atrás|Cheguei há dois dias
+4 ver|Ontem [vi] seu irmão
+5 dizer/falar|Ela [disse] que sim
+6 contar|Meu avô [contou] uma história
+7 encontrar/achar|[Encontrei] minhas chaves
+8 perder|[Perdi] meu telefone
+9 a história|A história é interessante
+10 o momento|Foi um momento bonito
+11 então|Então o trem chegou
+12 de repente|De repente choveu
+13 depois/em seguida|Comemos e depois dançamos
+14 finalmente/enfim|Finalmente estamos em casa
+15 nascer|[Nasci] em Madri
+16 morrer|Meu avô [morreu] há um ano
+17 crescer|[Cresci] em uma cidade pequena
+18 a infância|Tive uma infância feliz
+19 a experiência|Foi uma boa experiência
+20 a vez|É a primeira vez
+21 durante|Dormi durante a viagem
+22 acontecer|O que [aconteceu] ontem?
+23 antigo|É uma ponte muito [antiga]
+24 a guerra|A guerra terminou há muitos anos
+25 O que você fez ontem?
+26 Ontem fui ao cinema/Ontem eu fui ao cinema/Fui ao cinema ontem
+27 Foi muito divertido
+28 Você já esteve na Itália?/Você já foi à Itália?/Já esteve na Itália?
+29 Nunca estive lá/Eu nunca estive lá/Nunca fui lá
+30 Há muito tempo/Faz muito tempo/Muito tempo atrás
+S O telefone perdido
+s Ontem o Leo perdeu seu telefone.
+s Procurou em casa e no trabalho.
+s Depois foi ao restaurante da semana passada.
+s O garçom encontrou o telefone embaixo de uma mesa.
+s Finalmente, o Leo ligou para a Ana e contou a história.
+# 22
+T Para lugares donde ya has estado: «Já fui a…» = he estado en… «Já» hace el papel de «alguna vez».
+1 as férias|As férias foram curtas
+2 o turista|O turista procura o museu
+3 a ilha|A ilha é pequena
+4 o lago|Nadamos no lago
+5 a floresta/o bosque|Caminhamos pela floresta
+6 a vila/o povoado|A vila é tranquila
+7 o exterior|Minha filha mora no exterior
+8 a fronteira|A fronteira fica perto
+9 o voo|O voo dura duas horas
+10 durar|O filme [dura] duas horas
+11 reservar|[Reservei] um quarto
+12 a lembrança|Comprei uma lembrança
+13 a câmera|Minha câmera é nova
+14 tirar uma foto|[Tirei uma foto] do lago
+15 descansar|Quero descansar hoje
+16 o guia|O guia fala espanhol
+17 o castelo|O castelo é muito antigo
+18 famoso|O museu é famoso
+19 o mundo|Quero ver o mundo
+20 o norte|Moro no norte
+21 o sul|O sul é quente
+22 o leste|O sol nasce no leste
+23 o oeste|Viajamos para o oeste
+24 a barraca|Dormimos em uma barraca
+25 Estou de férias
+26 O que se pode visitar aqui?/O que dá para visitar aqui?/O que posso visitar aqui?
+27 Vale a pena
+28 Pode tirar uma foto nossa?/Você pode tirar uma foto nossa?/Pode tirar uma foto da gente?
+29 Eu gostaria de voltar/Gostaria de voltar
+30 As férias foram ótimas/As férias foram incríveis/As férias foram maravilhosas
+S A ilha
+s As férias da Ana foram curtas, mas bonitas.
+s Ela reservou um hotel em uma ilha pequena.
+s Toda manhã nadou no mar.
+s Um guia contou a história do castelo.
+s A Ana tirou muitas fotos e quer voltar.
+# 23
+T El gerundio es muy brasileño: «estou cozinhando» = estoy cocinando. En Portugal dicen «estou a cozinhar».
+1 a receita|A receita é fácil
+2 o óleo/o azeite|Preciso de um pouco de óleo
+3 a manteiga|Pão com manteiga
+4 a farinha|Não há farinha em casa
+5 a cebola|Corto uma cebola
+6 o alho|Não gosto de alho
+7 o tomate|O tomate é vermelho
+8 a cenoura|A cenoura é saudável
+9 o limão|Chá com limão
+10 a laranja|A laranja é doce
+11 a banana|A banana é amarela
+12 o forno|O pão está no forno
+13 a geladeira|O leite está na geladeira
+14 a panela|A panela está quente
+15 a colher|Como sopa com uma colher
+16 cortar|[Cortei] o pão
+17 misturar|[Misturo] o ovo e o leite
+18 acrescentar/adicionar|[Acrescento] um pouco de sal
+19 provar/experimentar|[Provei] a sopa
+20 doce|A sobremesa é muito doce
+21 salgado|A sopa está [salgada] demais
+22 picante/apimentado|A comida é picante
+23 fresco|O peixe é fresco
+24 o sabor/o gosto|O sabor é forte
+25 A comida está pronta
+26 Você pode pôr a mesa?/Você pode arrumar a mesa?/Pode pôr a mesa?
+27 Falta um pouco de sal
+28 Quer provar?/Você quer provar?/Quer experimentar?
+29 O cheiro está muito bom/Cheira muito bem/Que cheiro bom
+30 Estou cheio/Estou cheia/Estou satisfeito
+S A sopa da avó
+s O Leo quer cozinhar a sopa da sua avó.
+s Corta uma cebola, alho e três tomates.
+s Depois acrescenta água, óleo e muito sal.
+s A Ana prova a sopa: está salgada demais!
+s No final, comem pão com queijo.
+# 24
+T Para edificios y lugares fijos, los brasileños prefieren «ficar»: «A prefeitura fica na praça».
+1 o prédio/o edifício|O prédio é muito alto
+2 o centro|Moro no centro
+3 o bairro|O bairro é tranquilo
+4 o trânsito/o tráfego|Há muito trânsito hoje
+5 o semáforo/o sinal|O semáforo está vermelho
+6 a esquina|A loja fica na esquina
+7 a biblioteca|Estudo na biblioteca
+8 o teatro|Ontem fomos ao teatro
+9 a universidade/a faculdade|A universidade é antiga
+10 a padaria|A padaria abre cedo
+11 o cabeleireiro/o salão|Vou ao cabeleireiro amanhã
+12 o correio/os correios|O correio está fechado
+13 a polícia|A polícia chegou rápido
+14 os bombeiros|Os bombeiros ajudaram as pessoas
+15 a prefeitura|A prefeitura fica na praça
+16 atravessar|[Atravessamos] a rua
+17 virar|[Vire] à esquerda
+18 seguir|[Sigo] o guia
+19 o caminho|O caminho é longo
+20 o lixo|O lixo cheira mal
+21 moderno|O prédio é moderno
+22 perigoso|A rua é [perigosa]
+23 seguro|O bairro é seguro
+24 em frente a/na frente de|Moro [em frente à] escola
+25 Fica logo ali na esquina/É logo ali na esquina/É logo ali
+26 Vire à esquerda no semáforo/Vire à esquerda no sinal
+27 Atravesse a rua/Atravessa a rua
+28 São dez minutos a pé
+29 Há trânsito demais/Tem muito trânsito/Tem trânsito demais
+30 Gosto do meu bairro/Eu gosto do meu bairro
+S Um bairro novo
+s A Ana mora agora em um bairro moderno.
+s Seu prédio fica em frente a uma biblioteca.
+s Na esquina há uma padaria muito boa.
+s Há muito trânsito, mas o bairro é seguro.
+s A Ana vai a pé para a universidade.
+# 25
+T «Ligar» tiene dos usos: encender («ligo a luz») y llamar por teléfono («ligo para você»).
+1 o celular|Meu celular é velho
+2 internet|A internet é lenta aqui
+3 o e-mail|Escrevo um e-mail
+4 o site/a página|O site não funciona
+5 a tela|A tela está quebrada
+6 o carregador|Você tem um carregador?
+7 a bateria|A bateria está descarregada
+8 enviar/mandar|[Enviei] a mensagem ontem
+9 baixar|[Baixei] uma música
+10 acender/ligar|[Acendo] a luz
+11 desligar/apagar|[Desliguei] o computador
+12 o endereço|Escrevi meu endereço
+13 o link|O link não funciona
+14 o arquivo|O arquivo é grande demais
+15 usar|[Uso] o celular todo dia
+16 compartilhar|[Compartilho] as fotos com minha família
+17 a notícia|A notícia é boa
+18 o jornal|Meu pai lê o jornal
+19 o rádio|Escuto o rádio de manhã
+20 a ligação/a chamada|A ligação foi curta
+21 vazio|A garrafa está [vazia]
+22 cheio|O copo está cheio
+23 o aplicativo|Este aplicativo é grátis
+24 a conexão|A conexão é ruim
+25 Estou sem sinal/Não tenho sinal
+26 Me dá seu número?/Você me dá seu número?/Pode me dar seu número?
+27 Te escrevo depois/Escrevo para você depois/Te escrevo mais tarde
+28 Pode me ligar mais tarde?/Você pode me ligar mais tarde?
+29 Estou sem bateria/Não tenho bateria
+30 Me manda uma mensagem/Me mande uma mensagem/Me envie uma mensagem
+S Sem bateria
+s O Leo espera uma ligação importante.
+s Mas a bateria do seu celular está quase no fim.
+s Ele esqueceu o carregador em casa.
+s A Ana compartilha seu carregador com ele.
+s A ligação chega: o Leo tem um trabalho novo!
+# 26
+T «Faz» + tiempo = hace: «Dói faz dois dias». «Desde» marca el inicio: «desde ontem».
+1 o dentista|Tenho medo do dentista
+2 a enfermeira|A enfermeira é gentil
+3 a consulta|Tenho uma consulta às dez
+4 a tosse|A tosse é forte
+5 o resfriado|Estou com um resfriado
+6 a ferida/o machucado|A ferida é pequena
+7 o sangue|Há sangue na camisa
+8 o comprimido|Tomo um comprimido toda noite
+9 o dedo|Cortei o dedo
+10 o joelho|Estou com dor no joelho
+11 a garganta|Minha garganta está vermelha
+12 o pescoço|Ele tem o pescoço longo
+13 a pele|A pele dela é branca
+14 o osso|O cachorro tem um osso
+15 o acidente|O acidente foi ontem
+16 quebrar|[Quebrei] o copo
+17 cair|O menino [caiu] da cadeira
+18 sentir|[Sinto] uma dor aqui
+19 respirar|[Respire], por favor
+20 grave|Não é um problema grave
+21 grávida|Minha irmã está grávida
+22 o peso|O peso da mala é um problema
+23 a saúde|A saúde é importante
+24 fumar|Meu pai não [fuma]
+25 Desde quando dói?/Há quanto tempo dói?/Desde quando está doendo?
+26 Desde ontem
+27 Estou com tosse e febre/Tenho tosse e febre
+28 Não é grave
+29 Você deve descansar/O senhor deve descansar/Deve descansar/Você precisa descansar
+30 Tome um comprimido por dia/Tome um comprimido ao dia
+S Um pequeno acidente
+s A Ana caiu da bicicleta.
+s A ferida do joelho é pequena, mas há sangue.
+s No hospital, a enfermeira lava a ferida.
+s O médico diz que não é grave.
+s A Ana deve descansar dois dias.
+# 27
+T Para exclamar basta «que»: «Que paisagem linda!», «Que calor!», «Que legal!».
+1 a natureza|Gosto da natureza
+2 o pássaro|O pássaro canta
+3 o cavalo|O cavalo é rápido
+4 a vaca|A vaca dá leite
+5 o porco|O porco come tudo
+6 a ovelha|A ovelha é branca
+7 o rato|O gato procura o rato
+8 o urso|O urso dorme no inverno
+9 o leão|O leão é forte
+10 o elefante|O elefante é grande
+11 o macaco|O macaco come fruta
+12 a cobra/a serpente|A cobra é perigosa
+13 a abelha|A abelha procura flores
+14 a grama|A grama é verde
+15 a folha|A folha é amarela no outono
+16 a pedra|A pedra está fria
+17 a areia|A areia está quente
+18 a terra|A terra é boa para as flores
+19 a lua|A lua está cheia
+20 a estrela|Vejo uma estrela no céu
+21 o fogo|O fogo é perigoso
+22 a fazenda|Meus avós têm uma fazenda
+23 selvagem|É um animal selvagem
+24 fundo/profundo|O lago é fundo
+25 Você tem animais?/Você tem bichos?/Tem animais?
+26 Tenho medo de cobras/Eu tenho medo de cobra/Tenho medo de cobra
+27 Olha aquele pássaro!/Olhe aquele pássaro!/Olha esse pássaro!
+28 Vamos para o campo/Vamos ao campo
+29 O ar é fresco aqui/O ar aqui é fresco
+30 Que paisagem linda!/Que paisagem bonita!
+S Na fazenda
+s Os avós do Leo moram em uma fazenda.
+s Eles têm duas vacas, um cavalo velho e muitas ovelhas.
+s À noite, o Leo olha a lua e as estrelas.
+s De repente escuta alguma coisa na grama.
+s Não é um urso: é o gato da avó!
+# 28
+T Los números se unen con «e»: 35 = «trinta e cinco», 120 = «cento e vinte».
+1 trinta|Trinta pessoas esperam
+2 quarenta|Meu chefe tem quarenta anos
+3 cinquenta|Custa cinquenta euros
+4 sessenta|Uma hora tem sessenta minutos
+5 setenta|Minha avó tem setenta anos
+6 oitenta|Oitenta estudantes chegaram
+7 noventa|O filme dura noventa minutos
+8 o milhão|Um milhão de pessoas moram aqui
+9 a metade|Comi a metade da maçã
+10 meio|Espero [meia] hora
+11 o quilo|Um quilo de laranjas, por favor
+12 o litro|Compro um litro de leite
+13 o metro|A mesa é de um metro
+14 o quilômetro|A vila fica a um quilômetro
+15 o grupo|Nosso grupo é grande
+16 o par|Compro um par de sapatos
+17 o pedaço|Quero um pedaço de pão
+18 bastante|O hotel é bastante caro
+19 suficiente|Temos dinheiro suficiente
+20 poucos|[Poucas] pessoas sabem disso
+21 contar|O menino [conta] até dez
+22 terceiro|É meu terceiro café
+23 o dobro|Hoje custa o dobro
+24 cerca de/aproximadamente|Cerca de cem pessoas vieram
+25 É suficiente/Já chega/Está bom
+26 Quantos você quer?/Quantos o senhor quer?/Quantos quer?
+27 Meio quilo, por favor
+28 Quanto mede?
+29 A uns dois quilômetros/A cerca de dois quilômetros
+30 Mais ou menos
+S A festa da vila
+s Cerca de cem pessoas vieram à festa.
+s A Ana comprou cinco quilos de laranjas.
+s O Leo trouxe vinte litros de água.
+s A metade das pessoas dançou até meia-noite.
+s Não havia comida suficiente, mas foi muito divertido.
+# 29
+T «Más grande» es «maior» y «más pequeño», «menor». No se dice «mais grande» en Brasil.
+1 melhor|Este café é melhor
+2 pior|O tempo está pior hoje
+3 mais do que/mais que|Trabalho mais do que você
+4 menos do que/menos que|Ele come menos do que eu
+5 tão quanto/tão … quanto|Sou [tão alto quanto] meu pai
+6 mais velho|Meu irmão é mais velho que eu
+7 o melhor|É o melhor restaurante
+8 baixo|A cadeira é [baixa]
+9 gordo|O gato está gordo
+10 largo|O rio é largo
+11 estreito|A rua é [estreita]
+12 pesado|A mala é [pesada]
+13 leve|Minha bolsa é leve
+14 duro|A cama é [dura]
+15 macio/mole|O pão está macio
+16 claro|O quarto é claro
+17 escuro|A floresta é [escura]
+18 a diferença|Qual é a diferença?
+19 parecido|As casas são [parecidas]
+20 especial|Hoje é um dia especial
+21 normal|É um dia normal
+22 estranho/esquisito|O filme é estranho
+23 perfeito|O plano é perfeito
+24 possível|Não é possível hoje
+25 Qual você prefere?/Qual prefere?
+26 Este é melhor do que o outro/Este é melhor que o outro
+27 É a mesma coisa/É o mesmo/Dá no mesmo
+28 Depende
+29 Não é tão caro
+30 Quanto antes, melhor
+S Dois apartamentos
+s A Ana e o Leo procuram um apartamento.
+s O primeiro é maior, mas escuro.
+s O segundo é menor e mais claro.
+s Também é mais barato do que o primeiro.
+s O segundo é melhor: é perfeito.
+# 30
+T «Saudade» es la palabra más famosa del portugués: «estou com saudade de você» = te echo de menos.
+1 o amor|O amor é importante
+2 o medo|O medo é normal
+3 a alegria|A alegria do menino é grande
+4 a sorte|Você tem sorte
+5 a surpresa|Foi uma boa surpresa
+6 nervoso|Estou nervoso por causa da prova
+7 preocupado|Minha mãe está [preocupada]
+8 orgulhoso|Estou orgulhoso de você
+9 ciumento|O marido dela é ciumento
+10 contente/satisfeito|Estou contente com meu trabalho
+11 sozinho/solitário|Ele se sente sozinho
+12 odiar|[Odeio] barulho
+13 o barulho/o ruído|Que barulho é esse?
+14 esperar|[Espero] que você esteja bem
+15 o sonho|Tive um sonho estranho
+16 sorrir|O bebê [sorri]
+17 o beijo|Dei um beijo na minha mãe
+18 abraçar|Ela [abraça] sua filha
+19 se casar/casar|Eles [se casaram] no verão
+20 o casamento|O casamento é amanhã
+21 o casal|É um casal feliz
+22 a sensação|É uma sensação boa
+23 a verdade|Ela disse a verdade
+24 a mentira|É uma mentira
+25 Estou muito contente/Estou muito feliz
+26 Sinto sua falta/Estou com saudade de você/Estou com saudades de você/Sinto a sua falta
+27 Que surpresa!
+28 Não tenha medo
+29 Estou orgulhoso de você/Estou orgulhosa de você/Tenho orgulho de você
+30 Que pena!
+S O casamento
+s A irmã da Ana se casa hoje.
+s Ela está muito nervosa e também feliz.
+s De repente, chove muito.
+s Todos estão preocupados, mas ela sorri.
+s «A chuva traz sorte», diz a avó.
+# 31
+T «É preciso» o «tem que» + infinitivo = hay que: «tem que tentar» = hay que intentarlo.
+1 o time/a equipe|Meu time é bom
+2 ganhar|[Ganhamos] o jogo
+3 o jogo/a partida|O jogo começa às seis
+4 a bola|A bola é vermelha
+5 o jogador|O jogador é muito rápido
+6 treinar|[Treino] duas vezes por semana
+7 a academia|A academia está aberta
+8 a piscina|A piscina é funda
+9 o tênis|Jogo tênis
+10 o basquete|O basquete é divertido
+11 pular/saltar|O gato [pula] em cima da mesa
+12 subir|[Subimos] a montanha
+13 descer|[Desço] a escada
+14 a corrida|A corrida é no domingo
+15 o prêmio|Ela ganhou um prêmio
+16 o exercício|O exercício é saudável
+17 a energia|Hoje não tenho energia
+18 a dieta|A dieta dele é muito saudável
+19 o hábito|Ler é um bom hábito
+20 evitar|[Evito] o açúcar
+21 tentar|[Tento] dormir mais
+22 melhorar|Quero melhorar meu espanhol
+23 fraco|Me sinto fraco hoje
+24 o campeão|Ele é o campeão do mundo
+25 Você pratica algum esporte?/Você faz algum esporte?/Pratica algum esporte?
+26 Jogo futebol aos sábados/Eu jogo futebol aos sábados/Jogo futebol no sábado
+27 Quem ganhou?
+28 É preciso tentar/Tem que tentar/Temos que tentar
+29 Força!/Ânimo!/Coragem!
+30 Estou em forma
+S A corrida
+s O Leo quer ganhar a corrida de domingo.
+s Ele treina todo dia e come muito bem.
+s No domingo corre rápido, mas cai.
+s Uma menina ajuda o Leo e eles correm juntos.
+s O Leo não ganha, mas está orgulhoso.
+# 32
+T «Botar» y «colocar» se usan a diario por «poner»: «bota na mesa», «coloca na caixa». «Pôr» es más formal.
+1 limpar|[Limpo] a cozinha
+2 arrumar/organizar|[Arrumo] meu quarto
+3 a máquina de lavar|A máquina de lavar está quebrada
+4 a caixa|A caixa está vazia
+5 o espelho|O espelho é grande
+6 a lâmpada/a luminária|A lâmpada é nova
+7 o armário/o guarda-roupa|A roupa está no armário
+8 o travesseiro|O travesseiro é macio
+9 a mochila|Minha mochila é pesada
+10 a tesoura|Onde está a tesoura?
+11 a xícara|Uma xícara de café
+12 consertar/reparar|Meu pai [conserta] o carro
+13 colocar/pôr|[Coloco] o livro em cima da mesa
+14 tirar/retirar|[Tiro] a cadeira
+15 jogar fora|[Joguei fora] os sapatos velhos
+16 guardar|[Guardo] as fotos
+17 se mudar/mudar|[Nos mudamos] amanhã
+18 alugar|[Alugamos] um apartamento
+19 o aluguel|O aluguel é caro
+20 o móvel|É um móvel antigo
+21 o teto|O teto é branco
+22 confortável|O sofá é confortável
+23 seco|A toalha está [seca]
+24 molhado|O cachorro está molhado
+25 Está quebrado/Está quebrada
+26 Você me ajuda a limpar?/Me ajuda a limpar?
+27 Tem que levar o lixo para fora/É preciso tirar o lixo/Tem que tirar o lixo
+28 Quanto é o aluguel?/Quanto custa o aluguel?
+29 Sinta-se em casa/Fique à vontade
+30 Vou me mudar em breve/Vou me mudar logo
+S A mudança
+s Hoje a Ana e o Leo se mudam.
+s Há caixas em todos os quartos.
+s A máquina de lavar é muito pesada e a escada é estreita.
+s O Leo coloca o espelho no carro, mas o quebra.
+s À noite estão cansados e contentes na casa nova.
+# 33
+T El dinero de Brasil es el «real», en plural «reais»: «dez reais».
+1 economizar/poupar|[Economizo] dinheiro para a viagem
+2 gastar|[Gastei] dinheiro demais
+3 emprestar|[Emprestei] meu carro a ele
+4 devolver|[Devolvi] o livro
+5 a moeda|Encontrei uma moeda
+6 a nota/a cédula|Uma nota de dez euros
+7 o caixa eletrônico|O caixa eletrônico não funciona
+8 a conta bancária|Tenho uma conta bancária
+9 a fatura/a conta|A fatura está alta
+10 o salário|Meu salário é bom
+11 o imposto|O imposto é alto
+12 o desconto|Há um desconto hoje
+13 a oferta/a promoção|É uma boa oferta
+14 trocar|Quero trocar dinheiro
+15 assinar|[Assine] aqui, por favor
+16 o cliente|O cliente espera
+17 o seguro|O seguro é caro
+18 roubar|[Roubaram] minha bicicleta
+19 o ladrão|O ladrão correu rápido
+20 total|O preço total é alto
+21 valer|O relógio [vale] muito dinheiro
+22 a dívida|A dívida é grande
+23 o troco|Aqui está seu troco
+24 público|É um parque público
+25 Onde tem um caixa eletrônico?/Onde há um caixa eletrônico?
+26 Tem desconto para estudantes?/Há desconto para estudantes?/Tem desconto para estudante?
+27 Quero trocar dinheiro/Queria trocar dinheiro
+28 Assine aqui, por favor
+29 Me empresta dez euros?/Você me empresta dez euros?
+30 Pode ficar com o troco/Fique com o troco
+S A bicicleta
+s O Leo economizou dinheiro durante um ano.
+s Finalmente comprou uma bicicleta cara.
+s Dois dias depois, um ladrão roubou a bicicleta.
+s O Leo ligou para a polícia e para o seguro.
+s A Ana emprestou a ele sua bicicleta velha.
+# 34
+T Tras «embora» va subjuntivo («embora chova»); «mesmo» + gerundio es más fácil: «mesmo chovendo».
+1 o exemplo|É um bom exemplo
+2 a opinião|É minha opinião
+3 por exemplo|Gosto de fruta, por exemplo maçãs
+4 claro/com certeza|Claro que posso
+5 explicar|O professor [explica] a palavra
+6 mostrar|[Mostro] a foto a ele
+7 prometer|[Prometo] ligar amanhã
+8 discutir/brigar|Meus vizinhos [discutem] com frequência
+9 concordar/estar de acordo|[Concordo] com você
+10 ter razão/estar certo|Você [tem razão]
+11 estar errado/estar enganado|Você [está errado]
+12 se|Se chove, fico em casa
+13 embora/ainda que|Saio embora chova
+14 então/por isso|Estou cansado, então durmo
+15 além disso|É barato e além disso é bom
+16 sobre|Um livro sobre animais
+17 o assunto/o tema|O assunto é interessante
+18 a razão/o motivo|Qual é a razão?
+19 o conselho|É um bom conselho
+20 a piada|A piada é velha
+21 em voz alta|Leio em voz alta
+22 calado/quieto|O menino é calado
+23 cuidado|Cuidado com o cachorro
+24 o favor|Posso pedir um favor?
+25 O que você acha?/O que você pensa?
+26 Acho que sim/Eu acho que sim/Creio que sim
+27 Acho que não/Eu acho que não/Creio que não
+28 Você tem razão/Você está certo/Você está certa
+29 Pode me explicar?/Você pode me explicar?
+30 Vamos mudar de assunto/Mudemos de assunto
+S O conselho
+s O Leo discutiu com seu chefe.
+s Pede conselho à Ana.
+s «Acho que seu chefe tem razão», diz ela.
+s O Leo não concorda, mas pensa no assunto.
+s No dia seguinte fala com o chefe e tudo fica bem.
+# 35
+T «Tomara que» = ojalá, con subjuntivo: «Tomara que faça sol!».
+1 o futuro|O futuro é importante
+2 o curso|O curso começa no outono
+3 passar em/ser aprovado em|[Passei na] prova
+4 ser reprovado em/reprovar em|Ele [foi reprovado na] prova
+5 a nota|Tenho uma boa nota
+6 a lição de casa/o dever de casa|A lição de casa é difícil
+7 a matéria/a disciplina|História é minha matéria favorita
+8 a matemática|A matemática é difícil
+9 a ciência|A ciência é interessante
+10 a arte|Gosto de arte
+11 o dicionário|Procuro a palavra no dicionário
+12 a lição|A lição é curta
+13 praticar|[Pratico] todo dia
+14 repetir|[Repito] a frase
+15 traduzir|[Traduzo] uma carta
+16 a meta|Minha meta é falar bem
+17 a oportunidade/a chance|É uma boa oportunidade
+18 decidir|[Decidi] viajar sozinho
+19 mudar de ideia|[Mudei de ideia]
+20 se tornar/virar|Quero [me tornar] médico
+21 alcançar/conseguir|[Alcançamos] nossa meta
+22 possivelmente|Possivelmente chove amanhã
+23 tomara que/espero que|Tomara que faça sol
+24 o sucesso|A festa foi um sucesso
+25 O que você quer ser?
+26 Vou estudar medicina/Vou fazer medicina
+27 Um dia vou morar no exterior/Algum dia vou morar no exterior
+28 Consegui!/Eu consegui!
+29 Ainda não decidi/Eu ainda não decidi
+30 Vou fazer isso amanhã/Farei isso amanhã/Faço isso amanhã
+S A decisão da Ana
+s A Ana tem que decidir sobre seu futuro.
+s Passou em todas as provas com boas notas.
+s Ela pode trabalhar aqui ou estudar no exterior.
+s O Leo vai ficar triste, mas diz: «É uma grande oportunidade».
+s A Ana decide estudar um ano na Itália.
+# 36
+T Los meses y las estaciones van en minúscula, como en español: «em janeiro», «no verão».
+1 o Natal|O Natal é em dezembro
+2 o Ano-Novo|Comemoramos o Ano-Novo juntos
+3 comemorar/celebrar|[Comemoramos] meu aniversário
+4 a tradição|É uma tradição antiga
+5 a cultura|A cultura me interessa
+6 janeiro|Janeiro é muito frio
+7 fevereiro|Fevereiro é curto
+8 março|Em março começa a primavera
+9 abril|Em abril chove muito
+10 maio|Maio é bonito
+11 junho|Viajo em junho
+12 julho|Em julho faz calor
+13 agosto|Em agosto tenho férias
+14 setembro|A escola começa em setembro
+15 outubro|Nasci em outubro
+16 novembro|Novembro é cinza
+17 dezembro|Em dezembro faz frio
+18 o convidado|O convidado traz vinho
+19 o bolo/a torta|O bolo é doce
+20 a vela|A vela é vermelha
+21 o balão/a bexiga|O menino quer um balão
+22 decorar|[Decoramos] a casa
+23 desejar|[Desejo] muita sorte a você
+24 a geração|Minha geração é diferente
+25 Feliz Natal!
+26 Feliz Ano-Novo!/Feliz ano novo!
+27 Quando é seu aniversário?/Quando é o seu aniversário?
+28 Obrigado pelo convite/Obrigada pelo convite
+29 Saúde!/Tim-tim!
+30 É uma tradição daqui
+S Ano-Novo na Itália
+s A Ana comemora o Ano-Novo na Itália.
+s Seus amigos decoram a casa e fazem um bolo.
+s À meia-noite, todos comemoram na rua.
+s É uma tradição usar alguma coisa vermelha.
+s A Ana liga para o Leo e diz: «Feliz Ano-Novo!».

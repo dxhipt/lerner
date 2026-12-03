@@ -1,0 +1,861 @@
+# 1
+T En turco «ser» no es una palabra: es una terminación. «Ana'yım» = soy Ana; «iyiyim» = estoy bien.
+1 merhaba/selam|Merhaba, Ana
+2 hoşça kal/güle güle|Hoşça kal, Leo
+3 evet|Evet, teşekkürler
+4 hayır|Hayır, teşekkürler
+5 teşekkürler/teşekkür ederim|Çok [teşekkürler]
+6 lütfen|Bir kahve, lütfen
+7 pardon/affedersiniz/özür dilerim|Pardon, anlamıyorum
+8 ben|Ben Ana'yım
+9 sen|Ya sen?
+10 o|O Leo|«O» es él, ella y eso: el turco no distingue.
+11 o|O Ana|«O» es él, ella y eso: el turco no distingue.
+12 olmak|Burada olmak istiyorum|En presente «soy» va en la terminación: -ım, -im, -um, -üm.|Quiero estar aquí
+13 ad/isim|Benim [adım] Leo|«Adım» = mi nombre.
+14 iyi|Ben [iyiyim]
+15 kötü|Ben [kötüyüm]
+16 çok|Çok iyi, teşekkürler
+17 ve|Ana ve Leo
+18 bey|Günaydın, López Bey|Va detrás del nombre.
+19 hanım|Günaydın, López Hanım|Va detrás del nombre.
+20 arkadaş|Leo benim [arkadaşım]
+21 benim|Benim arkadaşım İspanya'dan|Además, el nombre lleva -m: «arkadaşım».
+22 -den/-dan|[Madrid'denim]|Se pega a la palabra: Madrid'den = de Madrid.
+23 burada|Ben [buradayım]
+24 bugün|Bugün iyiyim
+25 Günaydın
+26 Tünaydın/İyi günler
+27 İyi geceler
+28 Nasılsın?/Nasılsınız?
+29 Adın ne?/Adınız ne?/İsmin ne?
+30 Memnun oldum/Tanıştığımıza memnun oldum
+S İki arkadaş
+s Merhaba, ben Ana.
+s İspanya'danım.
+s O Leo.
+s Leo benim arkadaşım.
+s Bugün çok iyiyiz.
+# 2
+T Las terminaciones cambian de vocal para «rimar» con la palabra (armonía vocálica): «evde» en la casa, «parkta» en el parque.
+1 biz|Biz arkadaşız
+2 onlar|Onlar [buralı]|«Buralı» = de aquí.
+3 adam/erkek|Adam uzun boylu
+4 kadın|Kadın genç
+5 erkek çocuk/oğlan|Erkek çocuk küçük
+6 kız çocuk/kız|Kız çocuk küçük
+7 kişi/insan|O iyi bir [insan]
+8 yaşamak/oturmak|Madrid'de [yaşıyorum]
+9 -de/-da|[Madrid'deyim]|Se pega a la palabra: Madrid'de = en Madrid.
+10 konuşmak|İspanyolca [konuşuyorum]
+11 dil|Kolay bir dil
+12 biraz|Biraz konuşuyorum
+13 ülke|Büyük bir ülke
+14 şehir/kent|Güzel bir şehir
+15 büyük|Şehir büyük
+16 küçük|Ülke küçük
+17 yeni|Arkadaşım burada yeni
+18 de/da|Ben de|Se escribe separado y va detrás: «ben de» = yo también.
+19 ama/fakat|Küçük ama güzel
+20 genç|Arkadaşım genç
+21 yaşlı|Adam yaşlı|Para personas. Las cosas viejas son «eski».
+22 senin|O senin arkadaşın mı?
+23 güzel|Madrid güzel
+24 öğrenci|Ben [öğrenciyim]
+25 Nerelisin?/Nerelisiniz?
+26 İspanya'danım/Ben İspanya'danım/İspanyalıyım
+27 İspanyolca biliyor musun?/İspanyolca konuşuyor musun?/İspanyolca biliyor musunuz?
+28 Anlamıyorum/Anlamadım
+29 Nerede yaşıyorsun?/Nerede oturuyorsun?
+30 Öğreniyorum
+S Yeni öğrenci
+s Ana yeni bir öğrenci.
+s Büyük bir şehirde yaşıyor.
+s İspanyolca ve biraz [İngilizce=inglés] konuşuyor.
+s Şehir eski ama güzel.
+s Leo da burada yaşıyor.
+# 3
+T Tras un número no hay plural: «üç arkadaş» (tres amigo). «Tener» se dice «hay»: «arkadaşım var» = tengo un amigo.
+1 bir|Bir tane, lütfen
+2 iki|[İki] kahve, lütfen
+3 üç|Üç arkadaşım var
+4 dört|Dört kişiyiz
+5 beş|Beş avrom var
+6 altı|Erkek çocuk altı yaşında
+7 yedi|Yedi gün
+8 sekiz|Kız çocuk sekiz yaşında
+9 dokuz|Burada dokuz kişi var
+10 on|On avrom var
+11 on bir|On bir öğrenci
+12 on iki|On iki ay
+13 yirmi|[Yirmi] yaşındayım
+14 yüz|Burada yüz kişi yaşıyor
+15 bin|Bin teşekkür
+16 sahip olmak|İki [arkadaşım var]|Lo normal es decir «… var»: «arkadaşım var».
+17 yıl/sene|Bir [yıldır] burada yaşıyorum
+18 numara/sayı|Büyük bir [sayı]
+19 telefon|Yeni bir [telefonum] var
+20 kaç|Burada kaç kişi var?
+21 daha|Bir tane daha, lütfen
+22 eksi|Beş eksi iki
+23 var|Burada iki çocuk var
+24 sıfır|Sıfır avrom var
+25 Kaç yaşındasın?/Kaç yaşındasınız?
+26 Otuz yaşındayım/Ben otuz yaşındayım
+27 Telefon numaran ne?/Telefon numaran kaç?/Telefon numaranız nedir?
+28 Ne kadar?/Kaç para?
+29 Daha yavaş, lütfen/Daha yavaş lütfen
+30 Tekrar eder misin?/Tekrarlar mısın?/Tekrar eder misiniz?
+S Telefon
+s Leo'nun yeni bir telefonu var.
+s O yirmi yaşında.
+s Ana'nın burada üç arkadaşı var.
+s Bugün dört kişi var.
+s Bir kişi daha ve beş kişiyiz.
+# 4
+T «Mi, tu, su» van pegados al final: «annem» mi madre, «annen» tu madre, «annesi» su madre.
+1 aile|[Ailem] büyük
+2 anne|[Annem] buralı
+3 baba|[Babam] uzun boylu
+4 erkek kardeş|Bir [erkek kardeşim] var
+5 kız kardeş|[Kız kardeşim] genç
+6 oğul|Bir [oğulları] var
+7 kız evlat/kız|[Kızım] üç yaşında
+8 anne baba/ebeveyn|[Annem babam] Madrid'de yaşıyor
+9 büyükbaba/dede|[Büyükbabam] yaşlı
+10 büyükanne/anneanne/babaanne|[Büyükannem] burada yaşıyor
+11 koca/eş|[Kocası] İtalya'dan
+12 karı/eş|[Karım] İngilizce konuşuyor
+13 bebek|Bebek küçük
+14 köpek|Bir [köpeğimiz] var
+15 kedi|Kedi küçük
+16 ev|Ev büyük
+17 bizim|Bizim evimiz küçük
+18 onun|Onun erkek kardeşi uzun boylu
+19 onun|Onun annesi genç
+20 ile/birlikte|[Ailemle] yaşıyorum|«İle» suele pegarse: «ailemle» = con mi familia.
+21 uzun boylu/uzun|Erkek kardeşim uzun boylu
+22 sevmek|Ailemi [seviyorum]
+23 kim|O kim?
+24 bu|Bu köpek yaşlı
+25 Kardeşin var mı?/Kardeşiniz var mı?/Kardeşlerin var mı?
+26 Bu benim ailem/Bu ailem
+27 Evliyim/Ben evliyim
+28 Çocuğum yok/Çocuklarım yok
+29 Kim o?/O kim?
+30 Seni seviyorum
+S Ailem
+s Bu benim ailem.
+s Annem ve babam büyük bir evde yaşıyor.
+s Bir erkek kardeşim ve bir kız kardeşim var.
+s Köpeğimiz yaşlı.
+s Kedi çok küçük.
+# 5
+T El verbo va al final: «Ben kahve içiyorum» = yo café bebo. Para negar, «-mi-» dentro del verbo: «içmiyorum».
+1 su|Su, lütfen
+2 ekmek|Ekmek güzel
+3 kahve|Kahve içiyorum
+4 çay|Çay sıcak
+5 süt|[Sütlü] kahve|«Sütlü» = con leche.
+6 elma|Bir elma yiyorum
+7 peynir|[Peynirli] ekmek|«Peynirli» = con queso.
+8 yumurta|İki yumurta yiyorum
+9 et|Et yemiyorum
+10 balık|Balık güzel
+11 pirinç/pilav|[Tavuklu] pilav|«Pirinç» es el grano y «pilav», el arroz ya hecho.
+12 meyve|Çok meyve yiyorum
+13 sebze|Sebze iyidir
+14 tavuk|Tavuk sıcak
+15 bira|Bir bira, lütfen
+16 şarap|Şarap İtalya'dan
+17 yemek|Ekmek [yiyoruz]|«Yemek» también es «comida».
+18 içmek|Su [içiyorum]
+19 iyi/güzel|Kahve iyi
+20 sıcak|Su sıcak
+21 soğuk|Çay soğuk
+22 şeker|[Şekersiz] kahve|«Şekersiz» = sin azúcar.
+23 -siz/-sız|[Gazsız] su|Terminación: «gazsız» = sin gas.
+24 çok|Çok ekmek yiyorum
+25 Açım/Ben açım/Karnım aç
+26 Susadım/Ben susadım
+27 Kahveyi seviyorum/Kahve seviyorum/Kahve severim
+28 Eti sevmiyorum/Et sevmiyorum/Et sevmem
+29 Çok lezzetli!/Çok güzel!
+30 Kahve ister misin?/Bir kahve ister misin?/Kahve ister misiniz?
+S Kahvaltı
+s Ana aç.
+s Peynirli ekmek ve bir elma yiyor.
+s Sütlü, şekersiz bir kahve içiyor.
+s Leo kahve içmiyor.
+s O çay içiyor ama çay soğuk.
+# 6
+T «İstiyorum» es quiero. Más educado: «alabilir miyim?» (¿puedo tomar…?) o «… rica ediyorum».
+1 restoran/lokanta|Restoran yeni
+2 masa|İki kişilik bir masa
+3 menü|Menü, lütfen
+4 hesap|Hesap, lütfen
+5 garson|Garson cana yakın
+6 istemek|Bir kahve [istiyorum]
+7 sipariş etmek/sipariş vermek|İki kahve [sipariş ediyoruz]
+8 ödemek|Ben [ödüyorum]
+9 kahvaltı|Kahvaltı güzel
+10 öğle yemeği|Öğle yemeği sıcak
+11 akşam yemeği|Akşam yemeği masada
+12 çorba|Çorba sıcak
+13 salata|Bir salata istiyorum
+14 tatlı|Bir tatlı istiyorum
+15 dondurma|Dondurma soğuk
+16 bardak|Bir bardak su
+17 şişe|Bir şişe şarap
+18 tabak|Tabak sıcak
+19 çatal|Bir [çatala] ihtiyacım var
+20 bıçak|Bıçak büyük
+21 tuz|Tuz, lütfen
+22 için|Kahve benim için
+23 ya da/veya|Çay ya da kahve?
+24 patates|[Patatesli] balık
+25 İki kişilik bir masa, lütfen/İki kişilik masa, lütfen
+26 Ne önerirsiniz?/Ne tavsiye edersiniz?
+27 Bir salata rica ediyorum/Bir salata istiyorum/Bir salata alabilir miyim?
+28 Hesap, lütfen/Hesabı alabilir miyim?
+29 Vejetaryenim/Ben vejetaryenim
+30 Afiyet olsun!
+S Akşam yemeği
+s Ana ve Leo bir restoranda.
+s Menü garsonda.
+s Ana bir salata ve su istiyor.
+s Leo patatesli balık sipariş ediyor.
+s Tatlı, iki kişilik bir dondurma.
+# 7
+T «Necesito» se dice «tengo necesidad»: lo que necesitas + -a/-e + «ihtiyacım var»: «yardıma ihtiyacım var».
+1 dükkân/mağaza|Dükkân küçük
+2 para|[Param] yok
+3 fiyat|Fiyat iyi
+4 satın almak/almak|Ekmek [satın alıyorum]
+5 satmak|Burada meyve [satıyorlar]
+6 pahalı|Çok pahalı
+7 ucuz|Ekmek ucuz
+8 tutmak/fiyatı olmak|On avro [tutuyor]
+9 açık|Dükkân açık
+10 kapalı|Restoran kapalı
+11 pazar/çarşı|Pazar büyük
+12 süpermarket/market|Süpermarket açık
+13 poşet/torba|Bir [poşete] ihtiyacım var
+14 kart|[Kartla] ödüyorum
+15 nakit|[Nakit param] yok
+16 ihtiyacı olmak|Yardıma [ihtiyacım var]
+17 aramak|Bir süpermarket [arıyorum]
+18 şey|Çok şey satın alıyorum
+19 bir şey|Soğuk bir şey istiyorum
+20 hiçbir şey|Hiçbir şey istemiyorum
+21 her şey|Burada her şey ucuz
+22 başka|Başka bir kahve istiyorum
+23 fazla/çok fazla|Fazla pahalı
+24 kitap|Bir kitap satın alıyorum
+25 Ne kadar?/Bu ne kadar?/Kaç para?
+26 Çok pahalı/Fazla pahalı
+27 Sadece bakıyorum
+28 Bunu alıyorum/Alıyorum
+29 Kartla ödeyebilir miyim?/Kart ile ödeyebilir miyim?
+30 Daha ucuz bir şey var mı?/Daha ucuz bir şeyiniz var mı?
+S Pazarda
+s Bugün Ana pazarda alışveriş yapıyor.
+s Meyve ve peynire ihtiyacı var.
+s Peynir pahalı ama çok güzel.
+s Kartla ödüyor.
+s Leo ucuz bir kitap arıyor.
+# 8
+T Tres terminaciones de lugar: «-e/-a» hacia («parka»), «-de/-da» en («parkta»), «-den/-dan» desde («parktan»).
+1 sokak/cadde|Sokak uzun
+2 sol|Otel [solda]
+3 sağ|Dükkân [sağda]
+4 düz|Düz gidin
+5 yakın|Banka yakın
+6 uzak|Pazar uzak
+7 nerede|Otel nerede?
+8 orada|Restoran orada
+9 banka|Banka kapalı
+10 hastane|Hastane uzak
+11 okul|Okul yakın
+12 park|Park güzel
+13 meydan|Meydan eski
+14 kilise|Kilise çok eski
+15 müze|Müze açık
+16 tuvalet|Tuvalet nerede?
+17 harita|Bir [haritaya] ihtiyacım var
+18 gitmek|Parka [gidiyorum]
+19 gelmek|Okuldan [geliyor]
+20 arasında|Banka ile dükkân arasında
+21 önünde|Kilisenin [önündeyim]
+22 arkasında|Park müzenin arkasında
+23 uzun|Uzun bir sokak
+24 köprü|Köprü uzun
+25 Tuvalet nerede?
+26 Kayboldum/Yolumu kaybettim
+27 Uzak mı?
+28 Sağda/Sağ tarafta
+29 Müzeye nasıl giderim?/Müzeye nasıl gidebilirim?
+30 Bana yardım edebilir misiniz?/Yardım edebilir misiniz?/Bana yardım eder misiniz?
+S Müze nerede?
+s Leo müzeyi arıyor.
+s Haritası var ama kayboldu.
+s Bir kadın onunla konuşuyor.
+s Müze yakın, kilisenin arkasında.
+s Bugün müze kapalı.
+# 9
+T El medio de transporte lleva «-le/-la»: «trenle» en tren, «otobüsle» en autobús, «bisikletle» en bici.
+1 tren|Tren hızlı
+2 otobüs|Otobüs burada
+3 araba|Eski bir [arabam] var
+4 uçak|Uçak büyük
+5 bisiklet|[Bisikletle] gidiyorum
+6 taksi|Bir [taksiye] ihtiyacım var
+7 metro|Metro yakın
+8 gemi/vapur|Gemi yavaş
+9 istasyon/gar|[İstasyon] uzak
+10 havaalanı/havalimanı|[Havaalanına] gidiyorum
+11 bilet|Bir bilet satın alıyorum
+12 durak|Durak yakın
+13 hızlı|Araba hızlı
+14 yavaş|Otobüs yavaş
+15 yolculuk/seyahat|Yolculuk uzun
+16 seyahat etmek|Ailemle [seyahat ediyorum]
+17 bavul/valiz|[Bavulum] küçük
+18 pasaport|[Pasaportuma] ihtiyacım var
+19 binmek|Otobüse [biniyorum]|Pide «-e/-a»: «otobüse binmek».
+20 beklemek|Treni [bekliyorum]
+21 varmak/gelmek|Tren bugün [varıyor]
+22 kalkmak|Tren şimdi [kalkıyor]
+23 şimdi|Şimdi istasyondayım
+24 geç|Tren geç geliyor
+25 Bir bilet, lütfen
+26 Tren saat kaçta kalkıyor?/Tren ne zaman kalkıyor?
+27 Havaalanına, lütfen/Havalimanına, lütfen
+28 Durak nerede?
+29 Burada durun, lütfen/Burada durur musunuz?
+30 İyi yolculuklar!
+S Leo'nun treni
+s Leo bugün seyahat ediyor.
+s Küçük bir bavulu ve pasaportu var.
+s İstasyonda treni bekliyor.
+s Tren geç geliyor.
+s Şimdi Leo bir taksiye biniyor.
+# 10
+T La hora: «saat üç» son las tres; «saat üçte», a las tres; «üç buçuk», las tres y media.
+1 gün|İyi bir gün
+2 gece|Gece uzun
+3 sabah|Sabah kahve içiyorum
+4 öğleden sonra|Öğleden sonra parka gidiyorum
+5 saat|Bir saat bekliyorum
+6 dakika|Beş dakika daha
+7 hafta|[Haftada] yedi gün var
+8 ay|Bir [aydır] burada yaşıyorum
+9 yarın|Yarın okula gidiyorum
+10 dün|Dün pazartesiydi
+11 pazartesi|Bugün pazartesi
+12 salı|Yarın salı
+13 çarşamba|Çarşamba pazara gidiyorum
+14 perşembe|Perşembe günü kapalı
+15 cuma|Bugün cuma
+16 cumartesi|Cumartesi seyahat ediyoruz
+17 pazar|Pazar günü kapalı
+18 ne zaman|Tren ne zaman geliyor?
+19 her zaman/hep|Her zaman kahve içiyorum
+20 asla/hiç|Asla şarap içmem
+21 erken|Çok erken
+22 sonra/daha sonra|Sonra eve gidiyorum
+23 önce/eskiden|[Eskiden] burada yaşıyordum
+24 hafta sonu|Hafta sonu parka gidiyorum
+25 Saat kaç?
+26 Saat üç
+27 Yarın görüşürüz
+28 Sonra görüşürüz/Görüşürüz
+29 Bugün günlerden ne?/Bugün ne günü?
+30 Saat kaçta açılıyor?/Kaçta açılıyor?
+S Hafta sonu
+s Bugün cuma.
+s Yarın Ana erkenden pazara gidiyor.
+s Öğleden sonra Leo ile parka gidiyor.
+s Pazar günü dükkânlar kapalı.
+s Ana her zaman ailesiyle yemek yiyor.
+# 11
+T Lo concreto que abres, ves o buscas lleva «-i/-ı/-u/-ü»: «kapıyı açıyorum» = abro la puerta.
+1 oda|Oda büyük
+2 mutfak|Annem [mutfakta]
+3 yatak odası|Yatak odası küçük
+4 yatak|Yatak yeni
+5 sandalye|Sandalye eski
+6 kapı|Kapı açık
+7 pencere/cam|Pencere kapalı
+8 anahtar|[Anahtarımı] arıyorum
+9 daire/apartman dairesi|Bir [dairede] yaşıyorum
+10 bahçe|Kedi [bahçede]
+11 duş|Duş soğuk
+12 ışık|Burada ışık iyi
+13 yer/zemin|Köpek [yerde]
+14 duvar|Duvar beyaz
+15 televizyon|Televizyon büyük
+16 bilgisayar|[Bilgisayarım] yeni
+17 açmak|Kapıyı [açıyorum]
+18 kapatmak|Pencereyi [kapatıyorum]
+19 üstünde/üzerinde|Kitap masanın üstünde
+20 altında|Kedi yatağın altında
+21 temiz|Mutfak temiz
+22 kirli/pis|Yer kirli
+23 fotoğraf|Bu, ailemin [fotoğrafı]
+24 kanepe/koltuk|Köpek [kanepede]
+25 Evdeyim/Ben evdeyim
+26 Anahtarlarım nerede?
+27 Pencereyi aç, lütfen/Pencereyi açar mısın?/Lütfen pencereyi aç
+28 İçeri gir, lütfen/Buyurun/İçeri gel, lütfen/Buyur
+29 Yalnız yaşıyorum/Tek başıma yaşıyorum
+30 Hoş geldin!/Hoş geldiniz!
+S Leo'nun anahtarları
+s Leo anahtarlarını arıyor.
+s Masanın üstünde değiller.
+s Mutfakta değiller.
+s Kedi yatağın altında.
+s Anahtarlar da orada!
+# 12
+T El presente: raíz + «-iyor» + persona: «çalışıyorum» trabajo, «çalışıyorsun» trabajas, «çalışıyor» trabaja.
+1 uyanmak|Erken [uyanıyorum]
+2 kalkmak|Saat yedide [kalkıyorum]
+3 uyumak|Bebek [uyuyor]
+4 çalışmak|Bir hastanede [çalışıyorum]
+5 ders çalışmak/okumak|İngilizce [çalışıyorum]
+6 yapmak|Bugün ne [yapıyorsun]?
+7 yemek yapmak/pişirmek|Babam iyi [yemek yapıyor]
+8 okumak|Bir kitap [okuyorum]
+9 yazmak|Bir mektup [yazıyorum]
+10 dinlemek|Müzik [dinliyorum]
+11 izlemek/seyretmek/bakmak|Televizyon [izliyorum]
+12 yıkamak|Arabayı [yıkıyorum]
+13 başlamak|Okul saat sekizde [başlıyor]
+14 bitmek|Film geç [bitiyor]
+15 iş|[İşe] gidiyorum
+16 her|Her gün çalışıyorum
+17 sık sık|Sık sık balık yiyorum
+18 bazen|Bazen şarap içiyorum
+19 yorgun|Bugün [yorgunum]
+20 kıyafet/giysi/elbise|[Kıyafetleri] yıkıyorum
+21 müzik|Müzik güzel
+22 mektup|Mektup senin için
+23 film|Film uzun
+24 normalde/genellikle|Normalde evde yiyorum
+25 Saat yedide kalkıyorum/Yedide kalkıyorum
+26 Bugün ne yapıyorsun?
+27 Yorgunum/Ben yorgunum
+28 İşe gidiyorum/Çalışmaya gidiyorum
+29 Gitmem lazım/Gitmem gerek/Gitmeliyim
+30 İyi uykular/İyi uyu
+S Ana'nın bir günü
+s Ana saat yedide kalkıyor.
+s Kahve içiyor ve biraz kitap okuyor.
+s Sonra bisikletle işe gidiyor.
+s Öğleden sonra dil çalışıyor.
+s Gece yorgun oluyor ve iyi uyuyor.
+# 13
+T El adjetivo va delante y nunca cambia: «kırmızı araba», «kırmızı arabalar».
+1 kırmızı|Araba kırmızı
+2 mavi|Kapı mavi
+3 yeşil|Park yeşil
+4 sarı|Otobüs sarı
+5 siyah|Kedi siyah
+6 beyaz|Ev beyaz
+7 kahverengi|Köpek kahverengi
+8 gri|Duvar gri
+9 renk|Güzel bir renk
+10 gömlek|Gömlek beyaz
+11 tişört|Tişört ucuz
+12 pantolon|Pantolon uzun
+13 ayakkabı|Ayakkabı siyah
+14 elbise|Elbise kırmızı
+15 etek|Etek yeşil
+16 palto/mont|Palto pahalı
+17 şapka|Şapka eski
+18 giymek|O kırmızı bir elbise [giyiyor]
+19 beden|Bu kaç beden?
+20 kısa|Etek kısa
+21 gözlük|[Gözlüğümü] arıyorum
+22 saat|Saat pahalı|«Saat» es hora y también reloj.
+23 çanta/el çantası|Çanta kahverengi
+24 ne|Bu ne?
+25 Deneyebilir miyim?/Bunu deneyebilir miyim?
+26 Siyahı var mı?/Bunun siyahı var mı?
+27 Çok büyük/Fazla büyük
+28 Ne renk?/Hangi renk?
+29 Sana yakışıyor/Sana çok yakıştı/Sana yakıştı/Size yakıştı
+30 En sevdiğim renk mavi/Favori rengim mavi
+S Elbise
+s Ana bir elbise arıyor.
+s Kırmızı elbise güzel ama çok pahalı.
+s Yeşil elbise fazla kısa.
+s Mavi olan ucuz ve güzel.
+s Ana mavi elbiseyi satın alıyor.
+# 14
+T El tiempo se dice con «hava» (aire): «hava sıcak» hace calor, «hava soğuk» hace frío.
+1 güneş|Güneş sıcak
+2 yağmur|Yağmur soğuk
+3 kar|Kar beyaz
+4 rüzgâr|Rüzgâr güçlü
+5 bulut|Bulut gri
+6 gökyüzü|Gökyüzü mavi
+7 yaz|Yaz sıcak
+8 kış|Kış soğuk
+9 ilkbahar/bahar|[İlkbahar] güzel
+10 sonbahar/güz|Sonbahar yakında geliyor
+11 şemsiye|Bir [şemsiyeye] ihtiyacım var
+12 güçlü/şiddetli/kuvvetli|Yağmur [şiddetli]
+13 deniz|Deniz mavi
+14 plaj/sahil|Plaj yakın
+15 dağ|Dağ yüksek
+16 nehir/ırmak|Nehir uzun
+17 ağaç|Ağaç yaşlı
+18 çiçek|Çiçek sarı
+19 yakında/birazdan|Tren yakında geliyor
+20 belki|Belki yarın
+21 -ince/-diğinde/-ken|Zamanım [olunca] okuyorum|Se pega al verbo: «olunca» = cuando hay.
+22 zaman/vakit|[Zamanım] yok
+23 çünkü|Su içiyorum çünkü susadım
+24 hayvan|Kedi bir hayvan
+25 Bugün hava sıcak
+26 Hava soğuk
+27 Yağmur yağıyor
+28 Hava nasıl?
+29 Hava güzel
+30 Üşüyorum/Üşüdüm
+S Plajda
+s Mevsim yaz ve hava sıcak.
+s Ana ve Leo plaja gidiyor.
+s Deniz mavi, gökyüzü de.
+s Öğleden sonra gri bir bulut geliyor.
+s Ana'nın şemsiyesi var ama Leo'nun yok.
+# 15
+T «Poder» va dentro del verbo: «yüzmek» nadar, «yüzebiliyorum» puedo nadar.
+1 oyun|Oyun kolay
+2 oynamak|Çocuklar parkta [oynuyor]
+3 futbol|Futbol oynuyorum
+4 spor|Futbol bir [spordur]
+5 yüzmek|Denizde [yüzüyorum]
+6 koşmak|Her sabah [koşuyorum]
+7 yürümek|Parkta [yürüyoruz]
+8 dans etmek|O iyi [dans ediyor]
+9 şarkı söylemek|Kız kardeşim [şarkı söylüyor]
+10 sinema|[Sinemaya] gidiyoruz
+11 parti|Parti bugün
+12 eğlenceli|Oyun eğlenceli
+13 sıkıcı|Film sıkıcı
+14 ilginç|Kitap ilginç
+15 hoşlanmak/sevmek|Müzikten [hoşlanıyorum]|Pide «-den/-dan»: «müzikten hoşlanmak».
+16 tercih etmek|Çayı [tercih ediyorum]
+17 -ebilmek/-abilmek|[Yüzebiliyorum]|Va dentro del verbo: yüz-ebil-iyorum = puedo nadar.
+18 gitar|Gitar eski
+19 şarkı|Şarkı güzel
+20 birlikte/beraber|Birlikte yiyoruz
+21 yalnız/tek başına|Yalnız seyahat ediyorum
+22 kolay|Oyun kolay
+23 zor|Kitap zor
+24 mutlu|Çocuk mutlu
+25 Ne yapmayı seversin?/Ne yapmaktan hoşlanırsın?/Ne yapmayı seviyorsun?
+26 Seyahat etmeyi seviyorum/Seyahat etmeyi severim
+27 Sinemaya gitmek ister misin?/Sinemaya gitmek istiyor musun?
+28 Ne iyi fikir!/Ne güzel fikir!/Harika fikir!
+29 Hadi gidelim!/Gidelim!/Hadi!
+30 Üzgünüm, yapamam/Üzgünüm, gelemem/Özür dilerim, yapamam
+S Parti
+s Bugün Leo'nun evinde bir parti var.
+s Müzik güzel ve Ana dans ediyor.
+s Leo şarkı söylemeyi tercih ediyor.
+s Eski ve eğlenceli bir şarkı söylüyor.
+s Herkes mutlu.
+# 16
+T Los ordinales llevan «-inci/-ıncı…»: «birinci» o «ilk» primero, «ikinci» segundo, «üçüncü» tercero.
+1 otel|Otel yakın
+2 rezervasyon|[Rezervasyonum] var
+3 resepsiyon|Resepsiyon açık
+4 misafir/konuk|Misafir yorgun
+5 asansör|Asansör yavaş
+6 merdiven|Merdiven uzun
+7 kat|Oda ikinci [katta]
+8 havlu|Bir [havluya] ihtiyacım var
+9 sabun|Sabun yok
+10 battaniye|Battaniye temiz
+11 şifre/parola|Şifre uzun
+12 sorun/problem|Bir [sorunum] var
+13 çalışmak|Duş [çalışmıyor]|«Çalışmak» es trabajar y también funcionar.
+14 kalmak|Üç gece [kalıyorum]
+15 bırakmak|Bavulu buraya [bırakıyorum]
+16 ilk/birinci|[İlk] gün
+17 ikinci|[İkinci] gün
+18 son|Bu son tren
+19 sakin/sessiz|Oda sakin
+20 gürültülü|Sokak gürültülü
+21 ücretsiz/bedava|Kahvaltı ücretsiz
+22 dahil|Kahvaltı dahil
+23 manzara|Manzara güzel
+24 bozuk/kırık|Asansör bozuk|«Bozuk» = averiado; «kırık» = hecho pedazos.
+25 Rezervasyonum var/Bir rezervasyonum var
+26 Boş odanız var mı?/Boş oda var mı?
+27 İki gece için/İki geceliğine
+28 Kahvaltı dahil mi?
+29 Wifi şifresi ne?/Wifi şifresi nedir?
+30 Duş çalışmıyor
+S Sakin bir otel
+s Ana gece otele varıyor.
+s İki gecelik rezervasyonu var.
+s Asansör bozuk ve bavul büyük.
+s Oda küçük ama sakin.
+s Manzara çok güzel.
+# 17
+T «Me duele» = parte del cuerpo + «-m» + «ağrıyor»: «başım ağrıyor», «sırtım ağrıyor».
+1 vücut/beden|[Vücudun] suya ihtiyacı var
+2 baş/kafa|Onun [başı] büyük
+3 göz|Kedinin mavi bir [gözü] var
+4 kulak|Köpeğin beyaz bir [kulağı] var
+5 burun|Onun [burnu] küçük
+6 ağız|[Ağzını] aç
+7 diş|Bebeğin bir [dişi] var
+8 el|[Elim] soğuk
+9 ayak|Onun [ayağı] büyük
+10 bacak|[Bacağım] yorgun
+11 kol|Onun [kolu] güçlü
+12 sırt|Onun [sırtı] güçlü
+13 mide|[Midem] kötü
+14 kalp|Onun iyi bir [kalbi] var
+15 saç|Onun [saçı] uzun
+16 doktor|Bir [doktora] ihtiyacım var
+17 eczane|Eczane açık
+18 ilaç|[İlaç] pahalı
+19 hasta|Çocuk hasta
+20 ağrı|Ağrı güçlü
+21 ateş|[Ateşim] var
+22 yardım|[Yardıma] ihtiyacım var
+23 sağlıklı|Meyve sağlıklı
+24 almak/içmek|Her gün ilaç [alıyorum]
+25 Başım ağrıyor
+26 İyi hissetmiyorum/Kendimi iyi hissetmiyorum
+27 Bir doktora ihtiyacım var/Doktora ihtiyacım var
+28 Nerede eczane var?/Eczane nerede?
+29 Yumurtaya alerjim var
+30 Geçmiş olsun!
+S Leo hasta
+s Bugün Leo işe gitmiyor.
+s Hasta ve ateşi var.
+s Ana eczaneye gidiyor.
+s İlaç alıyor ve sıcak bir çorba yapıyor.
+s Gece Leo daha iyi.
+# 18
+T Las preguntas de sí o no llevan «mı/mi/mu/mü» separado: «Uzak mı?» ¿está lejos?
+1 öğretmen|Öğretmen cana yakın
+2 ders/sınıf|Ders şimdi başlıyor
+3 ofis/büro|Ofis yakın
+4 şirket|Şirket büyük
+5 patron/müdür|[Patronum] genç
+6 iş arkadaşı|[İş arkadaşım] cana yakın
+7 toplantı|Toplantı uzun
+8 soru|Bir [sorum] var
+9 cevap/yanıt|Cevap kolay
+10 kelime/sözcük|Zor bir kelime
+11 cümle|Cümle kısa
+12 kâğıt|Kâğıt beyaz
+13 tükenmez kalem/kalem|Bir [tükenmez kaleme] ihtiyacım var
+14 sınav|Sınav yarın
+15 öğrenmek|Bir dil [öğreniyorum]
+16 anlamak|Soruyu [anlıyorum]
+17 bilmek|[Bilmiyorum]
+18 sormak|Öğretmene [soruyorum]
+19 cevap vermek/yanıtlamak|O hızlı [cevap veriyor]
+20 yardım etmek|Anneme [yardım ediyorum]
+21 cana yakın/sempatik|Patronum cana yakın
+22 önemli|Toplantı önemli
+23 meşgul|Bugün [meşgulüm]
+24 hata/yanlış|Burada bir hata var
+25 Ne iş yapıyorsun?/Ne iş yapıyorsunuz?
+26 Öğretmenim/Ben öğretmenim
+27 Bir sorum var/Sorum var
+28 Bu kelime ne demek?/Bu kelimenin anlamı ne?/Bu kelime ne anlama geliyor?
+29 «Teşekkürler» nasıl denir?
+30 Bilmiyorum
+S Sınav
+s Yarın Ana'nın önemli bir sınavı var.
+s Evde çalışıyor ve yorgun.
+s Bir kelimeyi anlamıyor.
+s Leo'ya soruyor ama o bilmiyor.
+s Öğretmen cana yakın ve Ana'ya yardım ediyor.
+# 19
+T «Bilmek» es saber un dato; «tanımak», conocer a alguien: «kız kardeşini tanıyorum».
+1 insanlar|Burada insanlar cana yakın
+2 komşu|[Komşum] gürültücü
+3 yakışıklı|Erkek kardeşin yakışıklı|Solo para hombres. Para mujeres: «güzel».
+4 çirkin|Köpek çirkin ama cana yakın
+5 zayıf/ince|Kedi zayıf
+6 üzgün|Kız çocuk üzgün
+7 kızgın/sinirli|Patronum kızgın
+8 kibar/nazik|Komşu kibar
+9 zeki/akıllı|O zeki bir kız
+10 utangaç|Çocuk utangaç
+11 zengin|Adam zengin
+12 fakir/yoksul|Aile fakir
+13 aynı|Aynı sokakta yaşıyoruz
+14 farklı|Erkek kardeşim farklı
+15 tanımak|Kız kardeşini [tanıyorum]
+16 buluşmak|Bugün arkadaşlarımla [buluşuyorum]
+17 gülmek|Bebek [gülüyor]
+18 ağlamak|Çocuk [ağlıyor]
+19 düşünmek|Seni [düşünüyorum]
+20 inanmak|Arkadaşıma [inanıyorum]
+21 hayat/yaşam|Hayat güzel
+22 yaş|Aynı [yaştayız]
+23 birçok/çok|Birçok arkadaşım var
+24 bazı|Bazı dükkânlar açık
+25 O nasıl biri?/Nasıl biri?
+26 Çok cana yakın/O çok cana yakın/Çok sempatik
+27 İyi misin?/İyi misiniz?
+28 Merak etme/Endişelenme/Merak etmeyin
+29 Tebrikler!/Tebrik ederim!
+30 Doğum günün kutlu olsun!/İyi ki doğdun!
+S Yeni komşu
+s Ana'nın yeni bir komşusu var.
+s Uzun boylu, genç ve biraz utangaç.
+s Çirkin ama çok cana yakın bir köpeği var.
+s Bugün Ana onunla konuşuyor.
+s Aynı yaştalar ve çok gülüyorlar.
+# 20
+T Para planes, el futuro «-ecek/-acak»: «ziyaret edeceğim» = visitaré, voy a visitar.
+1 plan|Bir [planım] var
+2 fikir|İyi bir fikir
+3 aramak/telefon etmek|Annemi [arıyorum]|«Aramak» es buscar y también llamar.
+4 mesaj|Bir mesaj yazıyorum
+5 davet etmek|Arkadaşlarımı [davet ediyorum]
+6 ziyaret etmek/gezmek|Müzeyi [ziyaret ediyoruz]
+7 getirmek|Tatlıyı [getiriyorum]
+8 vermek|Ona bir kitap [veriyorum]
+9 almak|Bir mektup [alıyorum]|«Almak» es tomar, comprar o recibir.
+10 hediye|Hediye senin için
+11 doğum günü|Bugün benim [doğum günüm]
+12 boş/müsait|Yarın [boşum]
+13 hazır|Akşam yemeği hazır
+14 -meli/-malı|Bugün ders [çalışmalıyım]|Va dentro del verbo: çalış-malı-yım = debo estudiar.
+15 unutmak|Sık sık anahtarlarımı [unutuyorum]
+16 hatırlamak|Adını [hatırlıyorum]
+17 konser|Konser saat sekizde başlıyor
+18 bilet/giriş bileti|İki [biletim] var
+19 gelecek hafta/önümüzdeki hafta|Gelecek hafta seyahat ediyorum
+20 bu gece/bu akşam|Bu gece sinemaya gidiyoruz
+21 artık/zaten/çoktan|Ben [artık] buradayım
+22 hâlâ/daha|Hâlâ evdeyim
+23 sadece/yalnızca|Sadece beş dakikam var
+24 neredeyse/hemen hemen|Neredeyse hazırım
+25 Yarın boş musun?/Yarın müsait misin?
+26 Saat kaçta buluşuyoruz?/Kaçta buluşuyoruz?/Saat kaçta buluşalım?
+27 Beni ara/Ara beni
+28 Saat sekizde görüşürüz/Sekizde görüşürüz
+29 Annemi babamı ziyaret edeceğim/Ailemi ziyaret edeceğim/Anne babamı ziyaret edeceğim
+30 Geç kaldım, özür dilerim/Geç kaldım, üzgünüm/Geç kalıyorum, özür dilerim
+S Leo'nun doğum günü
+s Yarın Leo'nun doğum günü.
+s Ana'nın bir planı var ve Leo'nun arkadaşlarını arıyor.
+s Bir konser için iki bileti var.
+s Leo hediyeyi alıyor ve çok mutlu oluyor.
+s Konser saat sekizde başlıyor ama Leo geç kalıyor.
+# S
+1 Merhaba/Selam
+2 Hoşça kalın/Hoşça kal/Güle güle
+3 Evet
+4 Hayır
+5 Lütfen
+6 Teşekkürler/Teşekkür ederim
+7 Rica ederim/Bir şey değil
+8 Affedersiniz/Pardon/Özür dilerim
+9 Bu dili iyi konuşamıyorum/Bu dili iyi konuşmuyorum
+10 İngilizce biliyor musunuz?/İngilizce konuşuyor musunuz?
+11 İspanyolca biliyor musunuz?/İspanyolca konuşuyor musunuz?
+12 Hiçbir şey anlamıyorum/Hiçbir şey anlamadım
+13 Daha yavaş konuşabilir misiniz?/Daha yavaş konuşur musunuz?
+14 Yazabilir misiniz?/Bunu yazabilir misiniz?/Yazar mısınız?
+15 Tekrar eder misiniz, lütfen?/Tekrarlar mısınız, lütfen?/Tekrar edebilir misiniz, lütfen?
+16 Bu ne?/Bu nedir?
+17 Tamam/Olur
+18 Sorun değil/Sorun yok/Problem değil
+19 İstasyon nerede?/Gar nerede?
+20 Otel nerede?
+21 Havaalanı nerede?/Havalimanı nerede?
+22 Nerede bankamatik var?/Bankamatik nerede?/ATM nerede?
+23 Haritada gösterebilir misiniz?/Bana haritada gösterebilir misiniz?/Haritada gösterir misiniz?
+24 Sola/Solda
+25 Sağa/Sağda
+26 Dümdüz/Düz
+27 Yakın mı?/Yakında mı?
+28 Yürüyerek gidebilir miyim?/Yürüyerek gidilir mi?
+29 Kayboldum/Yolumu kaybettim
+30 Bu tren merkeze gidiyor mu?/Bu tren şehir merkezine gidiyor mu?
+31 Bilet ne kadar?/Bilet kaç para?
+32 Gidiş dönüş bir bilet/Bir gidiş dönüş bileti
+33 Hangi perondan kalkıyor?
+34 Bir sonraki durak neresi?/Sonraki durak neresi?/Bir sonraki durak hangisi?
+35 Beni bu adrese götürün/Beni bu adrese götürür müsünüz?
+36 Taksi çağırabilir misiniz?/Bir taksi çağırabilir misiniz?/Taksi çağırır mısınız?
+37 Araba kiralamak istiyorum/Bir araba kiralamak istiyorum
+38 Treni kaçırdım
+39 İki kişilik bir masa/İki kişilik masa
+40 İngilizce menünüz var mı?/İngilizce menü var mı?
+41 Bunu istiyorum
+42 Bir su, lütfen/Su, lütfen
+43 Bir bira, lütfen
+44 Bir sütlü kahve, lütfen/Sütlü kahve, lütfen
+45 Etsiz, lütfen/Etsiz olsun, lütfen
+46 İçinde fındık var mı?/İçinde ceviz var mı?
+47 Alerjim var
+48 Acı mı?/Bu acı mı?
+49 Çok lezzetli
+50 Nerede iyi yemek yiyebilirim?/Nerede güzel yemek yiyebilirim?
+51 Hesap/Hesap, lütfen
+52 Paket olsun/Paket, lütfen/Paket yapar mısınız?
+53 Fiyatı ne?/Fiyatı ne kadar?/Fiyatı nedir?
+54 Kart kabul ediyor musunuz?/Kart geçiyor mu?
+55 Sadece nakit param var/Yalnızca nakit param var
+56 Çok pahalı
+57 Daha büyük bedeni var mı?/Daha büyük bir beden var mı?
+58 Daha küçük bedeni var mı?/Daha küçük bir beden var mı?
+59 Bunu satın almak istiyorum/Bunu almak istiyorum
+60 Fiş alabilir miyim?/Fiş verir misiniz?/Makbuz alabilir miyim?
+61 Saat kaçta kapatıyorsunuz?/Kaçta kapanıyor?/Saat kaçta kapanıyor?
+62 Bugün açık mı?/Bugün açık mısınız?
+63 Bunu iade etmek istiyorum/Bunu geri vermek istiyorum
+64 Sadece bakıyorum, teşekkürler
+65 Bir oda ayırttım/Oda rezervasyonu yaptım/Bir oda rezerve ettim
+66 Boş odanız var mı?/Boş oda var mı?
+67 Geceliği ne kadar?/Bir gece ne kadar?
+68 Kahvaltı saat kaçta?/Kahvaltı kaçta?
+69 Wifi var mı?
+70 Bavulumu burada bırakabilir miyim?/Bavulumu buraya bırakabilir miyim?
+71 Oda kirli/Oda pis
+72 Sıcak su yok
+73 Klima çalışmıyor
+74 Anahtarı kaybettim/Anahtarımı kaybettim
+75 Odayı saat kaçta boşaltmak gerekiyor?/Odadan saat kaçta çıkmak gerekiyor?
+76 İmdat!/Yardım edin!
+77 Polisi arayın!/Polis çağırın!
+78 Ambulans çağırın!/Bir ambulans çağırın!
+79 Bu acil bir durum/Acil bir durum/Acil durum
+80 Soyuldum/Beni soydular
+81 Pasaportumu kaybettim
+82 Telefonumu kaybettim
+83 Hastayım/Ben hastayım
+84 Buram ağrıyor/Burası ağrıyor
+85 Hastaneye gitmem lazım/Bir hastaneye ihtiyacım var/Hastaneye ihtiyacım var
+86 Bu ilaca ihtiyacım var
+87 Dikkat!/Dikkat edin!
+88 Beni rahat bırakın!/Beni rahat bırak!
+89 Büyükelçilik nerede?/Elçilik nerede?
+90 Adınız ne?/Adınız nedir?/İsminiz ne?
+91 Adım Ana/Benim adım Ana/İsmim Ana
+92 Tanıştığımıza memnun oldum/Memnun oldum
+93 Burada tatildeyim/Buraya tatile geldim
+94 Buraya ilk gelişim/İlk kez buradayım/Buraya ilk kez geliyorum
+95 Bu ülkeyi çok seviyorum/Bu ülkeyi çok sevdim
+96 Fotoğrafımı çeker misiniz?/Fotoğrafımı çekebilir misiniz?/Benim bir fotoğrafımı çeker misiniz?
+97 Nereyi gezmemi önerirsiniz?/Nereyi görmemi tavsiye edersiniz?
+98 Şerefe!
+99 İyi şanslar/Bol şans
+100 Yakında görüşürüz!/Görüşmek üzere!

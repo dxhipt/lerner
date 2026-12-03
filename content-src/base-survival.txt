@@ -1,0 +1,108 @@
+# S
+## Lo básico|🙏
+1 Hola
+2 Adiós
+3 Sí
+4 No
+5 Por favor
+6 Gracias
+7 De nada
+8 Perdón / Disculpe
+9 No hablo bien este idioma
+10 ¿Habla inglés?
+11 ¿Habla español?
+12 No entiendo nada
+13 ¿Puede hablar más despacio?
+14 ¿Puede escribirlo?
+15 ¿Puede repetirlo, por favor?
+16 ¿Qué es esto?
+17 Está bien
+18 No hay problema
+## Moverse|🧭
+19 ¿Dónde está la estación?
+20 ¿Dónde está el hotel?
+21 ¿Dónde está el aeropuerto?
+22 ¿Dónde hay un cajero automático?
+23 ¿Puede mostrármelo en el mapa?
+24 A la izquierda
+25 A la derecha
+26 Todo recto
+27 ¿Está cerca?
+28 ¿Puedo ir a pie?
+29 Me he perdido
+30 ¿Este tren va al centro?
+31 ¿Cuánto cuesta el billete?
+32 Un billete de ida y vuelta
+33 ¿De qué andén sale?
+34 ¿Cuál es la próxima parada?
+35 Lléveme a esta dirección
+36 ¿Puede llamar a un taxi?
+37 Quiero alquilar un coche
+38 He perdido el tren
+## Comer y beber|🍽️
+39 Una mesa para dos
+40 ¿Tienen un menú en inglés?
+41 Quiero esto
+42 Un agua, por favor
+43 Una cerveza, por favor
+44 Un café con leche, por favor
+45 Sin carne, por favor
+46 ¿Lleva nueces?
+47 Soy alérgico
+48 ¿Es picante?
+49 Está delicioso
+50 ¿Dónde puedo comer bien?
+51 La cuenta
+52 Para llevar
+## Comprar y pagar|💶
+53 ¿Qué precio tiene?
+54 ¿Aceptan tarjeta?
+55 Solo tengo efectivo
+56 Es muy caro
+57 ¿Tiene una talla más grande?
+58 ¿Tiene una talla más pequeña?
+59 Quiero comprar esto
+60 ¿Me da un recibo?
+61 ¿A qué hora cierran?
+62 ¿Está abierto hoy?
+63 Quiero devolver esto
+64 Solo miro, gracias
+## Alojamiento|🏨
+65 He reservado una habitación
+66 ¿Tiene habitaciones libres?
+67 ¿Cuánto cuesta por noche?
+68 ¿A qué hora es el desayuno?
+69 ¿Hay wifi?
+70 ¿Puedo dejar mi maleta aquí?
+71 La habitación está sucia
+72 No hay agua caliente
+73 El aire acondicionado no funciona
+74 He perdido la llave
+75 ¿A qué hora hay que dejar la habitación?
+## Emergencias|🆘
+76 ¡Ayuda!
+77 ¡Llame a la policía!
+78 ¡Llame a una ambulancia!
+79 Es una emergencia
+80 Me han robado
+81 He perdido mi pasaporte
+82 He perdido mi teléfono
+83 Estoy enfermo
+84 Me duele aquí
+85 Necesito un hospital
+86 Necesito esta medicina
+87 ¡Cuidado!
+88 ¡Déjeme en paz!
+89 ¿Dónde está la embajada?
+## Conversar|💬
+90 ¿Cómo se llama usted?
+91 Me llamo Ana
+92 Encantado de conocerle
+93 Estoy aquí de vacaciones
+94 Es mi primera vez aquí
+95 Me gusta mucho este país
+96 ¿Puede hacerme una foto?
+97 ¿Qué me recomienda visitar?
+98 ¡Salud! (al brindar)
+99 Buena suerte
+100 ¡Hasta pronto!

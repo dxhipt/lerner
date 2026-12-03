@@ -1,0 +1,166 @@
+T El japonés mezcla tres escrituras. Aquí aprendes las dos silábicas: hiragana (palabras japonesas) y katakana (palabras extranjeras). Cada signo es una sílaba. Los kanji los verás poco a poco, siempre con su lectura.
+# Hiragana a
+あ|a|Suena como se lee en español.|あめ (ame): lluvia
+い|i|Suena como se lee en español.|いぬ (inu): perro
+う|u|Una «u» corta, sin redondear los labios.|うみ (umi): mar
+え|e|Suena como se lee en español.|えき (eki): estación
+お|o|Suena como se lee en español.|おかね (okane): dinero
+# Hiragana ka
+か|ka|Suena como se lee en español.|かさ (kasa): paraguas
+き|ki|Suena como se lee en español.|き (ki): árbol
+く|ku|Suena como se lee en español.|くるま (kuruma): coche
+け|ke|Suena como se lee en español.|いけ (ike): estanque
+こ|ko|Suena como se lee en español.|ここ (koko): aquí
+# Hiragana sa
+さ|sa|Suena como se lee en español.|さかな (sakana): pescado
+し|shi|Suena «shi», no «si».|しお (shio): sal
+す|su|Suena como se lee en español.|すし (sushi): sushi
+せ|se|Suena como se lee en español.|せんせい (sensei): profesor
+そ|so|Suena como se lee en español.|そら (sora): cielo
+# Hiragana ta
+た|ta|Suena como se lee en español.|たまご (tamago): huevo
+ち|chi|Suena «chi».|ちち (chichi): mi padre
+つ|tsu|Suena «tsu», como en «tsunami».|つくえ (tsukue): escritorio
+て|te|Suena como se lee en español.|て (te): mano
+と|to|Suena como se lee en español.|ともだち (tomodachi): amigo
+# Hiragana na
+な|na|Suena como se lee en español.|なつ (natsu): verano
+に|ni|Suena como se lee en español.|にく (niku): carne
+ぬ|nu|Suena como se lee en español.|いぬ (inu): perro
+ね|ne|Suena como se lee en español.|ねこ (neko): gato
+の|no|Suena como se lee en español.|のむ (nomu): beber
+# Hiragana ha
+は|ha|«h» soplada, como en inglés. La partícula は se lee «wa».|はな (hana): flor
+ひ|hi|«h» soplada, como en inglés.|ひと (hito): persona
+ふ|fu|Una «f» muy suave, soplada.|ふゆ (fuyu): invierno
+へ|he|«h» soplada. La partícula へ se lee «e».|へや (heya): habitación
+ほ|ho|«h» soplada, como en inglés.|ほん (hon): libro
+# Hiragana ma
+ま|ma|Suena como se lee en español.|まど (mado): ventana
+み|mi|Suena como se lee en español.|みず (mizu): agua
+む|mu|Suena como se lee en español.|むすめ (musume): hija
+め|me|Suena como se lee en español.|め (me): ojo
+も|mo|Suena como se lee en español.|もも (momo): melocotón
+# Hiragana ya
+や|ya|Como la «y» de «yogur».|やま (yama): montaña
+ゆ|yu|Como la «y» de «yogur».|ゆき (yuki): nieve
+よ|yo|Como la «y» de «yogur».|よる (yoru): noche
+わ|wa|Como «ua».|わたし (watashi): yo
+を|o/wo|Marca el objeto de la frase. Suena «o».|パンを (pan o): pan, como objeto
+ん|n|La única consonante que va sola.|ほん (hon): libro
+# Hiragana ra
+ら|ra|La «r» es suave, como en «cara».|さくら (sakura): cerezo
+り|ri|La «r» es suave, como en «cara».|りんご (ringo): manzana
+る|ru|La «r» es suave, como en «cara».|はる (haru): primavera
+れ|re|La «r» es suave, como en «cara».|これ (kore): esto
+ろ|ro|La «r» es suave, como en «cara».|いろ (iro): color
+# Hiragana ga
+が|ga|Como en «gato», también con «e» e «i».|がくせい (gakusei): estudiante
+ぎ|gi|Como en «gato», también con «e» e «i».|かぎ (kagi): llave
+ぐ|gu|Como en «gato», también con «e» e «i».|かぐ (kagu): muebles
+げ|ge|Como en «gato», también con «e» e «i».|げんき (genki): bien, sano
+ご|go|Como en «gato», también con «e» e «i».|ごはん (gohan): arroz
+# Hiragana za
+ざ|za|Una «s» que vibra.|ひざ (hiza): rodilla
+じ|ji|Como la «j» inglesa de «jeans».|じかん (jikan): tiempo
+ず|zu|Una «s» que vibra.|みず (mizu): agua
+ぜ|ze|Una «s» que vibra.|かぜ (kaze): viento
+ぞ|zo|Una «s» que vibra.|かぞく (kazoku): familia
+# Hiragana da
+だ|da|Suena como se lee en español.|だれ (dare): quién
+で|de|Suena como se lee en español.|でんわ (denwa): teléfono
+ど|do|Suena como se lee en español.|どこ (doko): dónde
+# Hiragana ba
+ば|ba|Suena como se lee en español.|そば (soba): fideos
+び|bi|Suena como se lee en español.|ゆび (yubi): dedo
+ぶ|bu|Suena como se lee en español.|しんぶん (shinbun): periódico
+べ|be|Suena como se lee en español.|たべる (taberu): comer
+ぼ|bo|Suena como se lee en español.|ぼうし (bōshi): sombrero
+# Hiragana pa
+ぱ|pa|Suena como se lee en español.|いっぱい (ippai): lleno
+ぴ|pi|Suena como se lee en español.|えんぴつ (enpitsu): lápiz
+ぷ|pu|Suena como se lee en español.|てんぷら (tenpura): tempura
+ぺ|pe|Suena como se lee en español.|ぺこぺこ (pekopeko): hambriento
+ぽ|po|Suena como se lee en español.|さんぽ (sanpo): paseo
+# Katakana a
+ア|a|Suena como se lee en español.|アイス (aisu): helado
+イ|i|Suena como se lee en español.|イタリア (Itaria): Italia
+ウ|u|Una «u» corta, sin redondear los labios.|ソウル (Sōru): Seúl
+エ|e|Suena como se lee en español.|エアコン (eakon): aire acondicionado
+オ|o|Suena como se lee en español.|オレンジ (orenji): naranja
+# Katakana ka
+カ|ka|Suena como se lee en español.|カメラ (kamera): cámara
+キ|ki|Suena como se lee en español.|キウイ (kiui): kiwi
+ク|ku|Suena como se lee en español.|クラス (kurasu): clase
+ケ|ke|Suena como se lee en español.|ケーキ (kēki): pastel
+コ|ko|Suena como se lee en español.|コート (kōto): abrigo
+# Katakana sa
+サ|sa|Suena como se lee en español.|サラダ (sarada): ensalada
+シ|shi|Suena «shi», no «si». Trazos tumbados; ツ los tiene de pie.|シャツ (shatsu): camisa
+ス|su|Suena como se lee en español.|スペイン (Supein): España
+セ|se|Suena como se lee en español.|セーター (sētā): jersey
+ソ|so|Suena como se lee en español. Trazo de arriba abajo; ン va de abajo arriba.|ソファ (sofa): sofá
+# Katakana ta
+タ|ta|Suena como se lee en español.|タクシー (takushī): taxi
+チ|chi|Suena «chi».|チーズ (chīzu): queso
+ツ|tsu|Suena «tsu», como en «tsunami».|シャツ (shatsu): camisa
+テ|te|Suena como se lee en español.|テレビ (terebi): televisión
+ト|to|Suena como se lee en español.|トマト (tomato): tomate
+# Katakana na
+ナ|na|Suena como se lee en español.|ナイフ (naifu): cuchillo
+ニ|ni|Suena como se lee en español.|テニス (tenisu): tenis
+ヌ|nu|Suena como se lee en español.|カヌー (kanū): canoa
+ネ|ne|Suena como se lee en español.|ネクタイ (nekutai): corbata
+ノ|no|Suena como se lee en español.|ノート (nōto): cuaderno
+# Katakana ha
+ハ|ha|«h» soplada, como en inglés.|ハム (hamu): jamón
+ヒ|hi|«h» soplada, como en inglés.|コーヒー (kōhī): café
+フ|fu|Una «f» muy suave, soplada.|フォーク (fōku): tenedor
+ヘ|he|«h» soplada, como en inglés.|ヘリ (heri): helicóptero
+ホ|ho|«h» soplada, como en inglés.|ホテル (hoteru): hotel
+# Katakana ma
+マ|ma|Suena como se lee en español.|マスク (masuku): mascarilla
+ミ|mi|Suena como se lee en español.|ミルク (miruku): leche
+ム|mu|Suena como se lee en español.|ゲーム (gēmu): juego
+メ|me|Suena como se lee en español.|メニュー (menyū): menú
+モ|mo|Suena como se lee en español.|メモ (memo): nota
+# Katakana ya
+ヤ|ya|Como la «y» de «yogur».|タイヤ (taiya): neumático
+ユ|yu|Como la «y» de «yogur».|ユーロ (yūro): euro
+ヨ|yo|Como la «y» de «yogur».|ヨガ (yoga): yoga
+ワ|wa|Como «ua».|ワイン (wain): vino
+ン|n|La única consonante que va sola.|パン (pan): pan
+# Katakana ra
+ラ|ra|La «r» es suave, como en «cara».|ラーメン (rāmen): ramen
+リ|ri|La «r» es suave, como en «cara».|リスト (risuto): lista
+ル|ru|La «r» es suave, como en «cara».|ビール (bīru): cerveza
+レ|re|La «r» es suave, como en «cara».|レストラン (resutoran): restaurante
+ロ|ro|La «r» es suave, como en «cara».|ロボット (robotto): robot
+# Katakana ga
+ガ|ga|Como en «gato», también con «e» e «i».|ガス (gasu): gas
+ギ|gi|Como en «gato», también con «e» e «i».|ギター (gitā): guitarra
+グ|gu|Como en «gato», también con «e» e «i».|グラス (gurasu): copa
+ゲ|ge|Como en «gato», también con «e» e «i».|ゲーム (gēmu): juego
+ゴ|go|Como en «gato», también con «e» e «i».|ゴルフ (gorufu): golf
+# Katakana za
+ザ|za|Una «s» que vibra.|ピザ (piza): pizza
+ジ|ji|Como la «j» inglesa de «jeans».|ジーンズ (jīnzu): vaqueros
+ズ|zu|Una «s» que vibra.|サイズ (saizu): talla
+ゼ|ze|Una «s» que vibra.|ゼロ (zero): cero
+ゾ|zo|Una «s» que vibra.|アマゾン (Amazon): Amazonas
+# Katakana da
+ダ|da|Suena como se lee en español.|ダンス (dansu): baile
+デ|de|Suena como se lee en español.|デザート (dezāto): postre
+ド|do|Suena como se lee en español.|ドア (doa): puerta
+# Katakana ba
+バ|ba|Suena como se lee en español.|バス (basu): autobús
+ビ|bi|Suena como se lee en español.|ビール (bīru): cerveza
+ブ|bu|Suena como se lee en español.|ブーツ (būtsu): botas
+ベ|be|Suena como se lee en español.|ベッド (beddo): cama
+ボ|bo|Suena como se lee en español.|ボール (bōru): pelota
+# Katakana pa
+パ|pa|Suena como se lee en español.|パン (pan): pan
+ピ|pi|Suena como se lee en español.|ピアノ (piano): piano
+プ|pu|Suena como se lee en español.|プール (pūru): piscina
+ペ|pe|Suena como se lee en español.|ペン (pen): bolígrafo
+ポ|po|Suena como se lee en español.|ポテト (poteto): patata

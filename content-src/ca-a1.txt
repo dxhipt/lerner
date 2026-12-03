@@ -1,0 +1,861 @@
+# 1
+T «Bon dia» vale casi todo el día. «Si us plau» es por favor y «gràcies», gracias.
+1 hola|Hola, Ana
+2 adeu/adéu-siau|Adeu, Leo
+3 sí|Sí, gràcies
+4 no|No, gràcies
+5 gràcies|Moltes gràcies
+6 si us plau/sisplau|Un cafè, si us plau
+7 perdó/perdona|Perdó, no ho entenc
+8 jo|Jo soc l'Ana
+9 tu|I tu?
+10 ell|Ell és en Leo
+11 ella|Ella és l'Ana
+12 ser|[Soc] d'Espanya
+13 el nom|El meu nom és Leo
+14 bé|Estic bé
+15 malament|Estic malament
+16 molt|Molt bé, gràcies
+17 i|Ana i Leo
+18 el senyor|Bon dia, senyor López
+19 la senyora|Bon dia, senyora López
+20 l'amic (m)|En Leo és el meu amic
+21 el meu|El meu amic és d'Espanya
+22 de|Soc de Madrid
+23 aquí|Soc aquí
+24 avui|Avui estic bé
+25 Bon dia
+26 Bona tarda
+27 Bona nit
+28 Com estàs?/Com està?
+29 Com et dius?/Com es diu?
+30 Molt de gust/Encantat/Encantada
+S Dos amics
+s Hola, soc l'Ana.
+s Soc d'Espanya.
+s Ell és en Leo.
+s En Leo és el meu amic.
+s Avui estem molt bé.
+# 2
+T Los nombres de persona llevan artículo: «en Leo», «la Maria», «l'Ana».
+1 nosaltres|Nosaltres som amics
+2 ells|Ells són d'aquí
+3 l'home (m)|L'home és alt
+4 la dona|La dona és jove
+5 el nen|El nen és petit
+6 la nena|La nena és petita
+7 la persona|És una bona persona
+8 viure|[Visc] a Madrid
+9 a|Soc a Madrid
+10 parlar|[Parlo] espanyol
+11 la llengua/l'idioma|És una llengua fàcil
+12 una mica|Parlo una mica
+13 el país|És un país gran
+14 la ciutat|És una ciutat bonica
+15 gran|La ciutat és gran
+16 petit|El país és petit
+17 nou|El meu amic és nou aquí
+18 també|Jo també
+19 però|És petit, però bonic
+20 jove|El meu amic és jove
+21 vell|L'home és vell
+22 el teu|És el teu amic?
+23 bonic|Madrid és bonic
+24 l'estudiant (m)|Soc estudiant
+25 D'on ets?
+26 Soc d'Espanya
+27 Parles espanyol?/Parla espanyol?
+28 No ho entenc/No entenc
+29 On vius?/On viu?
+30 Estic aprenent/N'estic aprenent
+S La nova estudiant
+s L'Ana és una nova estudiant.
+s Viu en una ciutat gran.
+s Parla espanyol i una mica d'anglès.
+s La ciutat és vella, però bonica.
+s En Leo també viu aquí.
+# 3
+T «Uno» y «dos» cambian con el género: «un / una», «dos / dues»: «dos nens», «dues nenes».
+1 un|Un, si us plau
+2 dos|Dos cafès, si us plau
+3 tres|Tinc tres amics
+4 quatre|Som quatre persones
+5 cinc|Tinc cinc euros
+6 sis|El nen té sis anys
+7 set|Set dies
+8 vuit|La nena té vuit anys
+9 nou|Nou persones són aquí
+10 deu|Tinc deu euros
+11 onze|Onze estudiants
+12 dotze|Dotze mesos
+13 vint|Tinc vint anys
+14 cent|Cent persones viuen aquí
+15 mil|Mil gràcies
+16 tenir|[Tinc] dos amics
+17 l'any (m)|Visc aquí des de fa un any
+18 el número|És un número gran
+19 el telèfon|Tinc un telèfon nou
+20 quants|[Quantes] persones hi ha aquí?
+21 més|Un més, si us plau
+22 menys|Cinc menys dos
+23 hi ha|Hi ha dos nens aquí
+24 zero|Tinc zero euros
+25 Quants anys tens?/Quants anys té?
+26 Tinc trenta anys
+27 Quin és el teu número de telèfon?
+28 Quant és?
+29 Més a poc a poc, si us plau/Més a poc a poc, sisplau
+30 Ho pots repetir?/Pots repetir?/Ho pot repetir?
+S El telèfon
+s En Leo té un telèfon nou.
+s Té vint anys.
+s L'Ana té tres amics aquí.
+s Avui hi ha quatre persones.
+s Un més i som cinc.
+# 4
+T El posesivo lleva artículo: «la meva germana», «el seu gos».
+1 la família|La meva família és gran
+2 la mare|La meva mare és d'aquí
+3 el pare|El meu pare és alt
+4 el germà|Tinc un germà
+5 la germana|La meva germana és jove
+6 el fill|Tenen un fill
+7 la filla|La meva filla té tres anys
+8 els pares (m)|Els meus pares viuen a Madrid
+9 l'avi (m)|El meu avi és vell
+10 l'àvia (f)|La meva àvia viu aquí
+11 el marit/l'home|El seu marit és d'Itàlia
+12 la dona/l'esposa|La meva dona parla anglès
+13 el bebè/el nadó|El bebè és petit
+14 el gos|Tenim un gos
+15 el gat|El gat és petit
+16 la casa|La casa és gran
+17 el nostre|[La nostra] casa és petita
+18 el seu|El seu germà és alt
+19 la seva/el seu|La seva mare és jove
+20 amb|Visc amb la meva família
+21 alt|El meu germà és alt
+22 estimar|[Estimo] la meva família
+23 qui|Qui és ell?
+24 aquest|Aquest gos és vell
+25 Tens germans?/Té germans?
+26 Aquesta és la meva família
+27 Estic casat/Estic casada/Soc casat
+28 No tinc fills
+29 Qui és?
+30 T'estimo
+S La meva família
+s Aquesta és la meva família.
+s La meva mare i el meu pare viuen en una casa gran.
+s Tinc un germà i una germana.
+s El nostre gos és vell.
+s El gat és molt petit.
+# 5
+T «Me gusta» es «m'agrada» y «me gustan», «m'agraden». Funciona igual que en español.
+1 l'aigua (f)|Aigua, si us plau
+2 el pa|El pa és bo
+3 el cafè|Bec cafè
+4 el te|El te és calent
+5 la llet|Cafè amb llet
+6 la poma|Menjo una poma
+7 el formatge|Pa amb formatge
+8 l'ou (m)|Menjo dos [ous]
+9 la carn|No menjo carn
+10 el peix|El peix és bo
+11 l'arròs (m)|Arròs amb pollastre
+12 la fruita|Menjo molta fruita
+13 la verdura|La verdura és bona
+14 el pollastre|El pollastre és calent
+15 la cervesa|Una cervesa, si us plau
+16 el vi|El vi és d'Itàlia
+17 menjar|[Mengem] pa
+18 beure|[Bec] aigua
+19 bo|El cafè és bo
+20 calent|L'aigua és [calenta]
+21 fred|El te és fred
+22 el sucre|Cafè sense sucre
+23 sense|Aigua sense gas
+24 molt|Menjo molt pa
+25 Tinc gana
+26 Tinc set
+27 M'agrada el cafè
+28 No m'agrada la carn
+29 És molt bo!/Està molt bo!/És boníssim!
+30 Vols un cafè?/Vol un cafè?
+S L'esmorzar
+s L'Ana té gana.
+s Menja pa amb formatge i una poma.
+s Beu un cafè amb llet, sense sucre.
+s En Leo no beu cafè.
+s Beu te, però el te és fred.
+# 6
+T Para pedir con educación: «voldria…» (querría) o «m'agradaria…».
+1 el restaurant|El restaurant és nou
+2 la taula|Una taula per a dos
+3 el menú/la carta|El menú, si us plau
+4 el compte|El compte, si us plau
+5 el cambrer|El cambrer és simpàtic
+6 voler|[Vull] un cafè
+7 demanar|[Demanem] dos cafès
+8 pagar|[Pago] jo
+9 l'esmorzar (m)|L'esmorzar és bo
+10 el dinar|El dinar és calent
+11 el sopar|El sopar és a taula
+12 la sopa|La sopa és calenta
+13 l'amanida (f)|Vull una amanida
+14 les postres (f)|Vull [postres]
+15 el gelat|El gelat és fred
+16 el got|Un got d'aigua
+17 l'ampolla (f)|Una ampolla de vi
+18 el plat|El plat és calent
+19 la forquilla|Necessito una forquilla
+20 el ganivet|El ganivet és gran
+21 la sal|La sal, si us plau
+22 per a/per|El cafè és per a mi
+23 o|Te o cafè?
+24 la patata|Peix amb [patates]
+25 Una taula per a dos, si us plau/Una taula per a dues persones, si us plau
+26 Què recomana?/Què em recomana?
+27 M'agradaria una amanida/Voldria una amanida
+28 El compte, si us plau
+29 Soc vegetarià/Soc vegetariana
+30 Bon profit!
+S El sopar
+s L'Ana i en Leo són en un restaurant.
+s El cambrer té el menú.
+s L'Ana vol una amanida i aigua.
+s En Leo demana peix amb patates.
+s Les postres són un gelat per a dos.
+# 7
+T El plural femenino termina en -es: «la botiga, les botigues», «la cosa, les coses».
+1 la botiga|La botiga és petita
+2 els diners (m)|No tinc diners
+3 el preu|El preu és bo
+4 comprar|[Compro] pa
+5 vendre|Aquí [venen] fruita
+6 car|És molt car
+7 barat|El pa és barat
+8 costar|[Costa] deu euros
+9 obert|La botiga és [oberta]
+10 tancat|El restaurant és tancat
+11 el mercat|El mercat és gran
+12 el supermercat|El supermercat és obert
+13 la bossa|Necessito una bossa
+14 la targeta|Pago amb targeta
+15 l'efectiu (m)|No tinc efectiu
+16 necessitar|[Necessito] ajuda
+17 buscar|[Busco] un supermercat
+18 la cosa|Compro moltes [coses]
+19 alguna cosa/quelcom|Vull alguna cosa freda
+20 res|No vull res
+21 tot|Tot és barat aquí
+22 un altre|Vull un altre cafè
+23 massa|És massa car
+24 el llibre|Compro un llibre
+25 Quant costa?/Quant val?
+26 És massa car/És massa cara
+27 Només estic mirant/Només miro
+28 Me l'emporto/Me'l quedo
+29 Puc pagar amb targeta?
+30 Té alguna cosa més barata?
+S Al mercat
+s Avui l'Ana compra al mercat.
+s Necessita fruita i formatge.
+s El formatge és car, però molt bo.
+s Paga amb targeta.
+s En Leo busca un llibre barat.
+# 8
+T Contracciones: «a + el = al», «de + el = del», «per + el = pel».
+1 el carrer|El carrer és llarg
+2 esquerra|L'hotel és a l'esquerra
+3 dreta|La botiga és a la dreta
+4 recte|Segueixi recte
+5 a prop/prop|El banc és a prop
+6 lluny|El mercat és lluny
+7 on|On és l'hotel?
+8 allà/allí|El restaurant és allà
+9 el banc|El banc és tancat
+10 l'hospital (m)|L'hospital és lluny
+11 l'escola (f)|L'escola és a prop
+12 el parc|El parc és bonic
+13 la plaça|La plaça és vella
+14 l'església (f)|L'església és molt vella
+15 el museu|El museu és obert
+16 el lavabo/el bany|On és el lavabo?
+17 el mapa|Necessito un mapa
+18 anar|[Vaig] al parc
+19 venir|[Ve] de l'escola
+20 entre|És entre el banc i la botiga
+21 davant de|Soc davant de l'església
+22 darrere de|El parc és [darrere del] museu
+23 llarg|És un carrer llarg
+24 el pont|El pont és llarg
+25 On és el lavabo?/On és el bany?
+26 M'he perdut/Estic perdut/Estic perduda
+27 És lluny?
+28 És a la dreta/És a mà dreta
+29 Com arribo al museu?/Com puc arribar al museu?
+30 Em pot ajudar?/Em pots ajudar?
+S On és el museu?
+s En Leo busca el museu.
+s Té un mapa, però s'ha perdut.
+s Una dona parla amb ell.
+s El museu és a prop, darrere de l'església.
+s Avui el museu és tancat.
+# 9
+T «Coger» un transporte es «agafar»: «agafo l'autobús». Ir en algo: «amb» o «en»: «vaig amb bicicleta».
+1 el tren|El tren és ràpid
+2 l'autobús (m)/el bus|L'autobús és aquí
+3 el cotxe|Tinc un cotxe vell
+4 l'avió (m)|L'avió és gran
+5 la bicicleta/la bici|Vaig amb bicicleta
+6 el taxi|Necessito un taxi
+7 el metro|El metro és a prop
+8 el vaixell|El vaixell és lent
+9 l'estació (f)|L'estació és lluny
+10 l'aeroport (m)|Vaig a l'aeroport
+11 el bitllet|Compro un bitllet
+12 la parada|La parada és a prop
+13 ràpid|El cotxe és ràpid
+14 lent|L'autobús és lent
+15 el viatge|El viatge és llarg
+16 viatjar|[Viatjo] amb la meva família
+17 la maleta|La meva maleta és petita
+18 el passaport|Necessito el meu passaport
+19 agafar/prendre|[Agafo] l'autobús
+20 esperar|[Espero] el tren
+21 arribar|El tren [arriba] avui
+22 sortir|El tren [surt] ara
+23 ara|Ara soc a l'estació
+24 tard|El tren arriba tard
+25 Un bitllet, si us plau
+26 A quina hora surt el tren?
+27 A l'aeroport, si us plau
+28 On és la parada?
+29 Pari aquí, si us plau
+30 Bon viatge!
+S El tren d'en Leo
+s En Leo viatja avui.
+s Té una maleta petita i el seu passaport.
+s Espera el tren a l'estació.
+s El tren arriba tard.
+s Ara en Leo agafa un taxi.
+# 10
+T La hora va por cuartos hacia delante: «dos quarts de quatre» = las tres y media.
+1 el dia|És un bon dia
+2 la nit|La nit és llarga
+3 el matí|Bec cafè al matí
+4 la tarda|A la tarda vaig al parc
+5 l'hora (f)|Espero una hora
+6 el minut|Cinc [minuts] més
+7 la setmana|La setmana té set dies
+8 el mes|Visc aquí des de fa un mes
+9 demà|Demà vaig a l'escola
+10 ahir|Ahir va ser dilluns
+11 dilluns|Avui és dilluns
+12 dimarts|Demà és dimarts
+13 dimecres|Dimecres vaig al mercat
+14 dijous|Dijous és tancat
+15 divendres|Avui és divendres
+16 dissabte|Dissabte viatgem
+17 diumenge|Diumenge és tancat
+18 quan|Quan arriba el tren?
+19 sempre|Sempre bec cafè
+20 mai|Mai no bec vi
+21 aviat/d'hora|És molt [d'hora]
+22 després|Després vaig a casa
+23 abans|Abans vivia aquí
+24 el cap de setmana|El cap de setmana vaig al parc
+25 Quina hora és?
+26 Són les tres
+27 Fins demà
+28 Fins després/Fins ara/A reveure
+29 Quin dia és avui?
+30 A quina hora obre?
+S El cap de setmana
+s Avui és divendres.
+s Demà l'Ana va al mercat, d'hora.
+s A la tarda va al parc amb en Leo.
+s El diumenge les botigues són tancades.
+s L'Ana sempre dina amb la seva família.
+# 11
+T Para decir dónde está algo se suele usar «ser»: «el gat és al jardí». También oirás «està».
+1 l'habitació (f)|L'habitació és gran
+2 la cuina|La meva mare és a la cuina
+3 el dormitori|El dormitori és petit
+4 el llit|El llit és nou
+5 la cadira|La cadira és vella
+6 la porta|La porta és oberta
+7 la finestra|La finestra és tancada
+8 la clau|Busco la meva clau
+9 el pis|Visc en un pis
+10 el jardí|El gat és al jardí
+11 la dutxa|La dutxa és freda
+12 la llum|La llum és bona aquí
+13 el terra|El gos és a terra
+14 la paret|La paret és blanca
+15 la televisió|La televisió és gran
+16 l'ordinador (m)|El meu ordinador és nou
+17 obrir|[Obro] la porta
+18 tancar|[Tanco] la finestra
+19 sobre/damunt|El llibre és sobre la taula
+20 sota|El gat és sota el llit
+21 net|La cuina és [neta]
+22 brut|El terra és brut
+23 la foto|La foto és de la meva família
+24 el sofà|El gos és al sofà
+25 Soc a casa/Estic a casa
+26 On són les meves claus?
+27 Obre la finestra, si us plau/Obri la finestra, si us plau
+28 Passa, si us plau/Passi, si us plau
+29 Visc sol/Visc sola
+30 Benvingut!/Benvinguda!
+S Les claus d'en Leo
+s En Leo busca les seves claus.
+s No són sobre la taula.
+s No són a la cuina.
+s El gat és sota el llit.
+s Les claus també són allà!
+# 12
+T Los reflexivos: «em llevo, et lleves, es lleva». Ojo: «llevar-se» es levantarse.
+1 despertar-se|Em [desperto] d'hora
+2 llevar-se|Em [llevo] a les set
+3 dormir|El bebè [dorm]
+4 treballar|[Treballo] en un hospital
+5 estudiar|[Estudio] anglès
+6 fer|Què [fas] avui?
+7 cuinar|El meu pare [cuina] bé
+8 llegir|[Llegeixo] un llibre
+9 escriure|[Escric] una carta
+10 escoltar|[Escolto] música
+11 mirar|[Miro] la televisió
+12 rentar|[Rento] el cotxe
+13 començar|L'escola [comença] a les vuit
+14 acabar|La pel·lícula [acaba] tard
+15 la feina/el treball|Vaig a la feina
+16 cada|Estudio cada dia
+17 sovint|Sovint menjo peix
+18 de vegades/a vegades|De vegades bec vi
+19 cansat|Avui estic cansat
+20 la roba|Rento la roba
+21 la música|La música és bona
+22 la carta|La carta és per a tu
+23 la pel·lícula|La pel·lícula és llarga
+24 normalment|Normalment menjo a casa
+25 Em llevo a les set
+26 Què fas avui?/Què fa avui?
+27 Estic cansat/Estic cansada
+28 Vaig a treballar/Vaig a la feina
+29 Me n'he d'anar/He de marxar/He d'anar-me'n
+30 Que dormis bé/Que dormi bé
+S Un dia de l'Ana
+s L'Ana es lleva a les set.
+s Beu cafè i llegeix una mica.
+s Després va a la feina amb bicicleta.
+s A la tarda estudia llengües.
+s A la nit està cansada i dorm bé.
+# 13
+T Los colores concuerdan: «vermell, vermella», «blau, blava», «verd, verda», «gris, grisa». «Marró» no cambia en femenino.
+1 vermell|El cotxe és vermell
+2 blau|La porta és [blava]
+3 verd|El parc és verd
+4 groc|L'autobús és groc
+5 negre|El gat és negre
+6 blanc|La casa és [blanca]
+7 marró|El gos és marró
+8 gris|La paret és [grisa]
+9 el color|És un color bonic
+10 la camisa|La camisa és blanca
+11 la samarreta|La samarreta és barata
+12 els pantalons (m)|Els pantalons són llargs
+13 la sabata|La sabata és negra
+14 el vestit|El vestit és vermell
+15 la faldilla|La faldilla és verda
+16 l'abric (m)|L'abric és car
+17 el barret|El barret és vell
+18 portar posat/portar|Ella [porta] un vestit vermell
+19 la talla|Quina talla és?
+20 curt|La faldilla és [curta]
+21 les ulleres (f)|Busco les meves ulleres
+22 el rellotge|El rellotge és car
+23 la bossa de mà/el bolso|La bossa de mà és marró
+24 què|Què és això?
+25 Me'l puc emprovar?/Me la puc emprovar?
+26 El té en negre?/La té en negre?
+27 És massa gran/M'és massa gran
+28 De quin color és?
+29 Et queda bé/Li queda bé
+30 El meu color preferit és el blau
+S El vestit
+s L'Ana busca un vestit.
+s El vestit vermell és bonic, però molt car.
+s El vestit verd és massa curt.
+s El blau és barat i bonic.
+s L'Ana compra el vestit blau.
+# 14
+T El tiempo: «fa calor», «fa fred», «plou» (llueve), «neva».
+1 el sol|El sol és calent
+2 la pluja|La pluja és freda
+3 la neu|La neu és blanca
+4 el vent|El vent és fort
+5 el núvol|El núvol és gris
+6 el cel|El cel és blau
+7 l'estiu (m)|L'estiu és calorós
+8 l'hivern (m)|L'hivern és fred
+9 la primavera|La primavera és bonica
+10 la tardor|La tardor arriba aviat
+11 el paraigua|Necessito un paraigua
+12 fort|La pluja és [forta]
+13 el mar/la mar|El mar és blau
+14 la platja|La platja és a prop
+15 la muntanya|La muntanya és alta
+16 el riu|El riu és llarg
+17 l'arbre (m)|L'arbre és vell
+18 la flor|La flor és groga
+19 aviat|El tren arriba aviat
+20 potser|Potser demà
+21 quan|Llegeixo quan tinc temps
+22 el temps|No tinc temps
+23 perquè|Bec aigua perquè tinc set
+24 l'animal (m)|El gat és un animal
+25 Avui fa calor
+26 Fa fred
+27 Està plovent/Plou
+28 Quin temps fa?
+29 Fa bon temps
+30 Tinc fred
+S A la platja
+s És estiu i fa calor.
+s L'Ana i en Leo van a la platja.
+s El mar és blau i el cel també.
+s A la tarda arriba un núvol gris.
+s L'Ana té un paraigua, però en Leo no.
+# 15
+T «Jugar» es «jugar a»: «jugo a futbol». Tocar un instrumento: «tocar la guitarra».
+1 el joc|El joc és fàcil
+2 jugar|Els nens [juguen] al parc
+3 el futbol|Jugo a futbol
+4 l'esport (m)|El futbol és un esport
+5 nedar|[Nedo] al mar
+6 córrer|[Corro] cada matí
+7 caminar|[Caminem] pel parc
+8 ballar|Ella [balla] bé
+9 cantar|La meva germana [canta]
+10 el cinema|Anem al cinema
+11 la festa|La festa és avui
+12 divertit|El joc és divertit
+13 avorrit|La pel·lícula és [avorrida]
+14 interessant|El llibre és interessant
+15 agradar|M'[agrada] la música
+16 preferir|[Prefereixo] el te
+17 poder/saber|[Puc] nedar
+18 la guitarra|La guitarra és vella
+19 la cançó|La cançó és bonica
+20 junts|Mengem junts
+21 sol|Viatjo sol
+22 fàcil|El joc és fàcil
+23 difícil|El llibre és difícil
+24 feliç|El nen és feliç
+25 Què t'agrada fer?
+26 M'agrada viatjar
+27 Vols anar al cinema?
+28 Quina bona idea!/Bona idea!
+29 Som-hi!/Anem!
+30 Ho sento, no puc/Em sap greu, no puc
+S La festa
+s Avui hi ha una festa a casa d'en Leo.
+s La música és bona i l'Ana balla.
+s En Leo prefereix cantar.
+s Canta una cançó vella i divertida.
+s Tots són feliços.
+# 16
+T Los ordinales: «primer, segon, tercer, quart, cinquè». En femenino: «primera, segona…, cinquena».
+1 l'hotel (m)|L'hotel és a prop
+2 la reserva|Tinc una reserva
+3 la recepció|La recepció és oberta
+4 l'hoste (m)|L'hoste està cansat
+5 l'ascensor (m)|L'ascensor és lent
+6 l'escala (f)|L'escala és llarga
+7 la planta/el pis|L'habitació és a la segona planta
+8 la tovallola|Necessito una tovallola
+9 el sabó|No hi ha sabó
+10 la manta|La manta és neta
+11 la contrasenya|La contrasenya és llarga
+12 el problema|Tinc un problema
+13 funcionar|La dutxa no [funciona]
+14 quedar-se|Em [quedo] tres nits
+15 deixar|[Deixo] la maleta aquí
+16 primer|És el primer dia
+17 segon|És el segon dia
+18 últim/darrer|És l'últim tren
+19 tranquil|L'habitació és [tranquil·la]
+20 sorollós|El carrer és sorollós
+21 gratis/gratuït|L'esmorzar és gratis
+22 inclòs|L'esmorzar està inclòs
+23 la vista|La vista és bonica
+24 trencat/espatllat|L'ascensor està [espatllat]
+25 Tinc una reserva
+26 Té una habitació lliure?/Teniu una habitació lliure?
+27 Per a dues nits/Per dues nits
+28 L'esmorzar està inclòs?/L'esmorzar hi està inclòs?
+29 Quina és la contrasenya del wifi?
+30 La dutxa no funciona
+S Un hotel tranquil
+s L'Ana arriba a l'hotel a la nit.
+s Té una reserva per a dues nits.
+s L'ascensor està espatllat i la maleta és gran.
+s L'habitació és petita, però tranquil·la.
+s La vista és molt bonica.
+# 17
+T «Me duele…» es «em fa mal…»: «em fa mal l'esquena».
+1 el cos|El cos necessita aigua
+2 el cap|El seu cap és gran
+3 l'ull (m)|El gat té un ull blau
+4 l'orella (f)|El gos té una orella blanca
+5 el nas|El seu nas és petit
+6 la boca|Obre la boca
+7 la dent|El bebè té una dent
+8 la mà|La meva mà és freda
+9 el peu|El seu peu és gran
+10 la cama|La meva cama està cansada
+11 el braç|El seu braç és fort
+12 l'esquena (f)|La seva esquena és forta
+13 l'estómac (m)|El meu estómac està malament
+14 el cor|Té un bon cor
+15 els cabells (m)/el cabell|Els seus cabells són llargs
+16 el metge/el doctor|Necessito un metge
+17 la farmàcia|La farmàcia és oberta
+18 la medicina/el medicament|La medicina és cara
+19 malalt|El nen està malalt
+20 el dolor|El dolor és fort
+21 la febre|Tinc febre
+22 l'ajuda (f)|Necessito ajuda
+23 sa|La fruita és [sana]
+24 prendre|[Prenc] la medicina cada dia
+25 Em fa mal el cap/Tinc mal de cap
+26 No em trobo bé
+27 Necessito un metge
+28 On hi ha una farmàcia?
+29 Soc al·lèrgic als ous/Soc al·lèrgica als ous
+30 Que et milloris!/Que et posis bo!/Que es millori!
+S En Leo està malalt
+s Avui en Leo no va a la feina.
+s Està malalt i té febre.
+s L'Ana va a la farmàcia.
+s Compra una medicina i fa una sopa calenta.
+s A la nit en Leo està millor.
+# 18
+T «Lo» neutro es «ho»: «no ho sé» (no lo sé), «ho entenc» (lo entiendo).
+1 el professor|El professor és simpàtic
+2 la classe|La classe comença ara
+3 l'oficina (f)/el despatx|L'oficina és a prop
+4 l'empresa (f)|L'empresa és gran
+5 el cap|El meu cap és jove
+6 el company de feina|El meu company de feina és simpàtic
+7 la reunió|La reunió és llarga
+8 la pregunta|Tinc una pregunta
+9 la resposta|La resposta és fàcil
+10 la paraula|És una paraula difícil
+11 la frase|La frase és curta
+12 el paper|El paper és blanc
+13 el bolígraf|Necessito un bolígraf
+14 l'examen (m)|L'examen és demà
+15 aprendre|[Aprenc] una llengua
+16 entendre|[Entenc] la pregunta
+17 saber|No ho [sé]
+18 preguntar|[Pregunto] al professor
+19 respondre/contestar|Ella [respon] ràpid
+20 ajudar|[Ajudo] la meva mare
+21 simpàtic|El meu cap és simpàtic
+22 important|La reunió és important
+23 ocupat|Avui estic ocupat
+24 l'error (m)|Hi ha un error aquí
+25 De què treballes?/De què treballa?/En què treballes?
+26 Soc professor/Soc professora
+27 Tinc una pregunta
+28 Què significa aquesta paraula?/Què vol dir aquesta paraula?
+29 Com es diu «gràcies»?
+30 No ho sé
+S L'examen
+s Demà l'Ana té un examen important.
+s Estudia a casa i està cansada.
+s No entén una paraula.
+s Pregunta a en Leo, però ell no ho sap.
+s El professor és simpàtic i ajuda l'Ana.
+# 19
+T «Conocer» es «conèixer»: «conec la teva germana», sin «a» delante de la persona.
+1 la gent|La gent és simpàtica aquí
+2 el veí|El meu veí és sorollós
+3 guapo/maco|El teu germà és guapo
+4 lleig|El gos és lleig, però simpàtic
+5 prim|El gat és prim
+6 trist|La nena està [trista]
+7 enfadat|El meu cap està enfadat
+8 amable|La veïna és amable
+9 intel·ligent|És una nena intel·ligent
+10 tímid|El nen és tímid
+11 ric|L'home és ric
+12 pobre|L'home és pobre
+13 mateix|Vivim al mateix carrer
+14 diferent|El meu germà és diferent
+15 conèixer|[Conec] la teva germana
+16 trobar-se amb/quedar amb|Avui em [trobo amb] els meus amics
+17 riure|El bebè [riu]
+18 plorar|El nen [plora]
+19 pensar|[Penso] en tu
+20 creure|[Crec] el meu amic
+21 la vida|La vida és bonica
+22 l'edat (f)|Tenim la mateixa edat
+23 molts|Tinc molts amics
+24 alguns|[Algunes] botigues són obertes
+25 Com és ell?/Com és?
+26 És molt simpàtic/És molt simpàtica
+27 Estàs bé?/Et trobes bé?
+28 No et preocupis/No es preocupi
+29 Felicitats!/Enhorabona!
+30 Feliç aniversari!/Per molts anys!
+S El veí nou
+s L'Ana té un veí nou.
+s És alt, jove i una mica tímid.
+s Té un gos lleig, però molt simpàtic.
+s Avui l'Ana parla amb ell.
+s Tenen la mateixa edat i riuen molt.
+# 20
+T Ojo: «vaig visitar» NO es «voy a visitar», sino «visité». El plan se dice «visitaré» o «aniré a visitar».
+1 el pla|Tinc un pla
+2 la idea|És una bona idea
+3 trucar a/telefonar a|[Truco a] la meva mare
+4 el missatge|Escric un missatge
+5 convidar/invitar|[Convido] els meus amics
+6 visitar|[Visitem] el museu
+7 portar/dur|[Porto] les postres
+8 donar|Li [dono] un llibre
+9 rebre|[Rebo] una carta
+10 el regal|El regal és per a tu
+11 l'aniversari (m)|Avui és el meu aniversari
+12 lliure|Demà estic lliure
+13 a punt/llest|El sopar està a punt
+14 haver de|[He d']estudiar avui
+15 oblidar|Sovint [oblido] les meves claus
+16 recordar|[Recordo] el teu nom
+17 el concert|El concert comença a les vuit
+18 l'entrada (f)|Tinc dues [entrades]
+19 la setmana que ve/la propera setmana|La setmana que ve viatjo
+20 aquesta nit/aquest vespre|Aquesta nit anem al cinema
+21 ja|Ja soc aquí
+22 encara|Encara soc a casa
+23 només/solament|Només tinc cinc minuts
+24 gairebé/quasi|Estic gairebé a punt
+25 Estàs lliure demà?/Demà estàs lliure?
+26 A quina hora quedem?
+27 Truca'm/Truqui'm
+28 Ens veiem a les vuit
+29 Aniré a visitar els meus pares/Visitaré els meus pares
+30 Faig tard, ho sento/Arribo tard, ho sento/Ho sento, arribo tard
+S L'aniversari d'en Leo
+s Demà és l'aniversari d'en Leo.
+s L'Ana té un pla i truca als seus amics.
+s Té dues entrades per a un concert.
+s En Leo rep el regal i està molt feliç.
+s El concert comença a les vuit, però en Leo arriba tard.
+# S
+1 Hola
+2 Adeu/Adéu-siau
+3 Sí
+4 No
+5 Si us plau/Sisplau
+6 Gràcies
+7 De res
+8 Perdó/Disculpi/Perdoni
+9 No parlo bé aquesta llengua/No parlo bé aquest idioma
+10 Parla anglès?
+11 Parla espanyol?/Parla castellà?
+12 No entenc res
+13 Pot parlar més a poc a poc?
+14 Ho pot escriure?/Pot escriure-ho?
+15 Ho pot repetir, si us plau?/Pot repetir-ho, si us plau?
+16 Què és això?
+17 Està bé/D'acord
+18 Cap problema/No hi ha problema
+19 On és l'estació?
+20 On és l'hotel?
+21 On és l'aeroport?
+22 On hi ha un caixer automàtic?/On hi ha un caixer?
+23 M'ho pot mostrar al mapa?/M'ho pot ensenyar al mapa?
+24 A l'esquerra
+25 A la dreta
+26 Tot recte
+27 És a prop?
+28 Hi puc anar a peu?/Puc anar-hi a peu?
+29 M'he perdut
+30 Aquest tren va al centre?
+31 Quant costa el bitllet?/Quant val el bitllet?
+32 Un bitllet d'anada i tornada
+33 De quina andana surt?
+34 Quina és la propera parada?/Quina és la pròxima parada?
+35 Porti'm a aquesta adreça
+36 Pot trucar a un taxi?/Pot demanar un taxi?
+37 Vull llogar un cotxe/Voldria llogar un cotxe
+38 He perdut el tren
+39 Una taula per a dos/Una taula per a dues persones
+40 Tenen un menú en anglès?/Tenen la carta en anglès?
+41 Vull això/Voldria això
+42 Una aigua, si us plau
+43 Una cervesa, si us plau
+44 Un cafè amb llet, si us plau
+45 Sense carn, si us plau
+46 Porta nous?/Té nous?
+47 Soc al·lèrgic/Soc al·lèrgica
+48 És picant?/Pica?
+49 És deliciós/Està deliciós/És boníssim
+50 On puc menjar bé?/On es menja bé?
+51 El compte
+52 Per emportar/Per endur-se
+53 Quin preu té?
+54 Accepten targeta?
+55 Només tinc efectiu
+56 És molt car/És molt cara
+57 Té una talla més gran?
+58 Té una talla més petita?
+59 Vull comprar això/Voldria comprar això
+60 Em dona un rebut?/Em pot donar un rebut?
+61 A quina hora tanquen?
+62 És obert avui?/Està obert avui?/Obren avui?
+63 Vull tornar això/Voldria tornar això
+64 Només miro, gràcies/Només estic mirant, gràcies
+65 He reservat una habitació
+66 Té habitacions lliures?/Tenen habitacions lliures?
+67 Quant costa per nit?/Quant val per nit?
+68 A quina hora és l'esmorzar?
+69 Hi ha wifi?
+70 Puc deixar la meva maleta aquí?/Puc deixar la maleta aquí?
+71 L'habitació està bruta/L'habitació és bruta
+72 No hi ha aigua calenta
+73 L'aire condicionat no funciona
+74 He perdut la clau
+75 A quina hora s'ha de deixar l'habitació?/A quina hora cal deixar l'habitació?
+76 Ajuda!/Auxili!/Socors!
+77 Truqui a la policia!
+78 Truqui a una ambulància!
+79 És una emergència
+80 M'han robat
+81 He perdut el passaport/He perdut el meu passaport
+82 He perdut el telèfon/He perdut el meu telèfon
+83 Estic malalt/Estic malalta
+84 Em fa mal aquí
+85 Necessito un hospital
+86 Necessito aquesta medicina/Necessito aquest medicament
+87 Compte!/Atenció!
+88 Deixi'm en pau!/Deixa'm en pau!
+89 On és l'ambaixada?
+90 Com es diu vostè?/Com es diu?
+91 Em dic Ana
+92 Encantat de conèixer-lo/Encantada de conèixer-lo/Encantat de conèixer-la
+93 Soc aquí de vacances
+94 És la primera vegada que vinc/És la meva primera vegada aquí/És el primer cop que vinc
+95 M'agrada molt aquest país
+96 Em pot fer una foto?
+97 Què em recomana visitar?
+98 Salut!
+99 Bona sort
+100 Fins aviat!

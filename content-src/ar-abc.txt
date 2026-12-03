@@ -1,0 +1,46 @@
+T El árabe tiene 28 letras y se escribe de derecha a izquierda. Las letras se unen y cambian un poco de forma. Las vocales breves (a, i, u) casi nunca se escriben.
+# El barco y sus puntos
+ا|ā/a|Una «a» larga. No se une a la letra siguiente.|باب (bāb): puerta
+ب|b|Un barco con un punto debajo.|بيت (bayt): casa
+ت|t|Dos puntos arriba.|تفاحة (tuffāḥa): manzana
+ث|th|Tres puntos arriba. Como la «z» de «zapato» en España.|ثلاثة (thalātha): tres
+ن|n|Un punto arriba y más hondo.|نعم (naʿam): sí
+ي|y/ī|Dos puntos debajo. «y» o una «i» larga.|يوم (yawm): día
+# La curva con gancho
+ج|j|Punto dentro. Como la «j» inglesa de «jeans».|جديد (jadīd): nuevo
+ح|ḥ|Sin punto. Una «h» fuerte, como al empañar un cristal.|حليب (ḥalīb): leche
+خ|kh|Punto arriba. Como la «j» española.|خبز (khubz): pan
+# Las que no se unen a la siguiente
+د|d|Como la «d» de «dos».|درس (dars): clase
+ذ|dh|Con punto. Como la «d» suave de «nada».|ذهب (dhahab): oro
+ر|r|Como la «r» de «cara».|رجل (rajul): hombre
+ز|z|Con punto. Una «s» que vibra.|زهرة (zahra): flor
+و|w/ū|«w» o una «u» larga.|ولد (walad): niño
+# Los dientes
+س|s|Tres dientes. Como la «s».|سمك (samak): pescado
+ش|sh|Con tres puntos. Como «sh» en «show».|شمس (shams): sol
+# Las enfáticas
+ص|ṣ|Una «s» grave, con la boca hueca.|صباح (ṣabāḥ): mañana
+ض|ḍ|Con punto. Una «d» grave.|ضيف (ḍayf): invitado
+ط|ṭ|Una «t» grave.|طاولة (ṭāwila): mesa
+ظ|ẓ|Con punto. Una «d» suave y grave.|ظهر (ẓahr): espalda
+# Las de garganta
+ع|ain|No existe en español: aprieta la garganta al decir «a».|عين (ʿayn): ojo
+غ|gh|Con punto. Como la «r» francesa.|غرفة (ghurfa): habitación
+ه|h|Una «h» soplada, como en inglés.|هنا (hunā): aquí
+ء|hamza|Un corte breve, como entre las vocales de «¡ah-ah!».|ماء (māʾ): agua
+# Las demás
+ف|f|Un punto arriba.|فندق (funduq): hotel
+ق|q|Dos puntos arriba. Una «k» muy atrás.|قهوة (qahwa): café
+ك|k|Como la «k».|كتاب (kitāb): libro
+ل|l|Como la «l».|ليل (layl): noche
+م|m|Como la «m».|مدينة (madīna): ciudad
+# Signos especiales
+ة|a/ah|Solo al final: marca el femenino y suena «a».|مدرسة (madrasa): escuela
+ى|ā/a|Solo al final: una «a» larga.|مستشفى (mustashfā): hospital
+لا|lā|ل y ا juntas forman un dibujo propio. También significa «no».|لا (lā): no
+# Vocales breves
+بَ|ba|Una rayita arriba es «a».|بَيت (bayt): casa
+بِ|bi|Una rayita abajo es «i».|بِنت (bint): chica
+بُ|bu|Un ganchito arriba es «u».|بُرج (burj): torre
+بْ|b/b sola|Un circulito: sin vocal.|حِبْر (ḥibr): tinta

@@ -1,0 +1,861 @@
+# 1
+T «です» (desu) equivale a «ser» y va al final. «は», que aquí se lee «wa», marca de qué hablamos: わたしはアナです = yo soy Ana.
+1 こんにちは/やあ <konnichiwa>|こんにちは、アナさん <konnichiwa, Ana-san>
+2 さようなら/じゃあね/バイバイ <sayōnara>|さようなら、レオさん <sayōnara, Reo-san>
+3 はい/うん <hai>|はい、ありがとう <hai, arigatō>
+4 いいえ/いえ/ううん <iie>|いいえ、ありがとう <iie, arigatō>
+5 ありがとう/ありがとうございます <arigatō>|どうもありがとう <dōmo arigatō>
+6 お願いします/ください <onegai shimasu>|コーヒー、お願いします <kōhī, onegai shimasu>
+7 すみません/ごめんなさい <sumimasen>|すみません、わかりません <sumimasen, wakarimasen>
+8 わたし/私 <watashi>|わたしはアナです <watashi wa Ana desu>|Se usa poco: si se entiende, se omite.
+9 あなた/きみ <anata>|あなたは？ <anata wa?>|Lo normal es usar el nombre de la persona en vez de «tú».
+10 彼 <kare>|彼はレオです <kare wa Reo desu>
+11 彼女 <kanojo>|彼女はアナです <kanojo wa Ana desu>
+12 です/だ <desu>|スペイン出身です <Supein shusshin desu>
+13 名前 <namae>|わたしの名前はレオです <watashi no namae wa Reo desu>
+14 元気 <genki>|元気です <genki desu>|«Genki» es estar bien, con salud y energía.
+15 悪い <warui>|調子が[悪い]です <chōshi ga warui desu>
+16 とても/すごく <totemo>|[とても]元気です、ありがとう <totemo genki desu, arigatō>
+17 と <to>|アナとレオ <Ana to Reo>|Solo une nombres.
+18 さん <san>|おはようございます、ロペスさん <ohayō gozaimasu, Ropesu-san>|«San» vale para señor y señora. Va detrás del nombre.
+19 さん <san>|おはようございます、ロペスさん <ohayō gozaimasu, Ropesu-san>|«San» vale para señor y señora. Va detrás del nombre.
+20 友達/友だち <tomodachi>|レオはわたしの友達です <Reo wa watashi no tomodachi desu>
+21 わたしの/私の <watashi no>|わたしの友達はスペイン出身です <watashi no tomodachi wa Supein shusshin desu>|«の» indica de quién es algo.
+22 出身 <shusshin>|マドリード出身です <Madorīdo shusshin desu>
+23 ここ <koko>|ここにいます <koko ni imasu>
+24 今日/きょう <kyō>|今日は元気です <kyō wa genki desu>
+25 おはようございます/おはよう <ohayō gozaimasu>
+26 こんにちは <konnichiwa>
+27 おやすみなさい/おやすみ <oyasuminasai>
+28 お元気ですか？/元気ですか？/元気？ <o-genki desu ka?>
+29 お名前は何ですか？/名前は何ですか？/お名前は？ <o-namae wa nan desu ka?>
+30 はじめまして/よろしくお願いします <hajimemashite>
+S 二人の友達
+s こんにちは、アナです。 <konnichiwa, Ana desu.>
+s スペイン出身です。 <Supein shusshin desu.>
+s 彼はレオです。 <kare wa Reo desu.>
+s レオはわたしの友達です。 <Reo wa watashi no tomodachi desu.>
+s 今日はとても元気です。 <kyō wa totemo genki desu.>
+# 2
+T Para preguntar basta con añadir «か» (ka) al final: 学生ですか = ¿eres estudiante?
+1 わたしたち/私たち <watashitachi>|わたしたちは友達です <watashitachi wa tomodachi desu>
+2 彼ら <karera>|彼らはここの出身です <karera wa koko no shusshin desu>
+3 男の人/男性 <otoko no hito>|男の人は背が高いです <otoko no hito wa se ga takai desu>
+4 女の人/女性 <onna no hito>|女の人は若いです <onna no hito wa wakai desu>
+5 男の子 <otoko no ko>|男の子は小さいです <otoko no ko wa chiisai desu>
+6 女の子 <onna no ko>|女の子は小さいです <onna no ko wa chiisai desu>
+7 人 <hito>|彼女はいい人です <kanojo wa ii hito desu>
+8 住む/住んでいる <sumu>|マドリードに[住んでいます] <Madorīdo ni sunde imasu>
+9 に/で <ni>|マドリードにいます <Madorīdo ni imasu>|Va detrás del lugar.
+10 話す <hanasu>|スペイン語を[話します] <Supein-go o hanashimasu>
+11 言語/言葉 <gengo>|簡単な言語です <kantan na gengo desu>
+12 少し/ちょっと <sukoshi>|少し話します <sukoshi hanashimasu>
+13 国 <kuni>|大きい国です <ōkii kuni desu>
+14 町/街/都市 <machi>|きれいな町です <kirei na machi desu>
+15 大きい <ōkii>|町は大きいです <machi wa ōkii desu>
+16 小さい <chiisai>|国は小さいです <kuni wa chiisai desu>
+17 新しい/新人 <atarashii>|新しい友達です <atarashii tomodachi desu>||Es un nuevo amigo
+18 も <mo>|わたしも <watashi mo>|Va detrás de la palabra.
+19 でも/が/けど <demo>|小さいです。でも、きれいです <chiisai desu. demo, kirei desu>
+20 若い <wakai>|わたしの友達は若いです <watashi no tomodachi wa wakai desu>
+21 年を取った/古い <toshi o totta>|[年を取った]男の人です <toshi o totta otoko no hito desu>|Para personas. Las cosas viejas son 古い (furui).|Es un hombre viejo
+22 あなたの/きみの <anata no>|あなたの友達ですか？ <anata no tomodachi desu ka?>
+23 きれい/美しい <kirei>|マドリードはきれいです <Madorīdo wa kirei desu>
+24 学生/生徒 <gakusei>|学生です <gakusei desu>
+25 どこの出身ですか？/出身はどこですか？/ご出身はどちらですか？ <doko no shusshin desu ka?>
+26 スペイン出身です/スペインから来ました <Supein shusshin desu>
+27 スペイン語を話しますか？/スペイン語を話せますか？/スペイン語が話せますか？ <Supein-go o hanashimasu ka?>
+28 わかりません/分かりません <wakarimasen>
+29 どこに住んでいますか？/どこに住んでいますか <doko ni sunde imasu ka?>
+30 勉強しています/習っています/勉強中です <benkyō shite imasu>
+S 新しい学生
+s アナは新しい学生です。 <Ana wa atarashii gakusei desu.>
+s 大きい町に住んでいます。 <ōkii machi ni sunde imasu.>
+s スペイン語と、[英語=inglés]を少し話します。 <Supein-go to, eigo o sukoshi hanashimasu.>
+s 町は古いですが、きれいです。 <machi wa furui desu ga, kirei desu.>
+s レオもここに住んでいます。 <Reo mo koko ni sunde imasu.>
+# 3
+T Al contar, el número lleva un «contador»: 三人 (sannin) tres personas, 三つ (mittsu) tres cosas, 三本 (sanbon) tres botellas.
+1 一/一つ/いち <ichi>|[一つ]、お願いします <hitotsu, onegai shimasu>|«Ichi» para contar; «hitotsu» para pedir una cosa.
+2 二/二つ/に <ni>|コーヒーを[二つ]お願いします <kōhī o futatsu onegai shimasu>|«Ni» para contar; «futatsu» para dos cosas.
+3 三/さん <san>|友達が[三]人います <tomodachi ga sannin imasu>
+4 四/よん/し <yon>|わたしたちは[四]人です <watashitachi wa yonin desu>
+5 五/ご <go>|[五]ユーロあります <go-yūro arimasu>
+6 六/ろく <roku>|男の子は[六]歳です <otoko no ko wa roku-sai desu>
+7 七/なな/しち <nana>|[七]日 <nanoka>
+8 八/はち <hachi>|女の子は[八]歳です <onna no ko wa hassai desu>
+9 九/きゅう/く <kyū>|[九]人がここにいます <kyū-nin ga koko ni imasu>
+10 十/じゅう <jū>|[十]ユーロあります <jū-yūro arimasu>
+11 十一/じゅういち <jūichi>|[十一]人の学生 <jūichi-nin no gakusei>
+12 十二/じゅうに <jūni>|[十二]か月 <jūni-kagetsu>
+13 二十/にじゅう <nijū>|[二十]歳です <hatachi desu>|Veinte años tiene lectura propia: 二十歳 (hatachi).
+14 百/ひゃく <hyaku>|[百]人がここに住んでいます <hyaku-nin ga koko ni sunde imasu>
+15 千/せん <sen>|[千]円です <sen-en desu>||Son mil yenes
+16 ある/いる/持っている <aru>|友達が二人[います] <tomodachi ga futari imasu>|Cosas: あります. Personas y animales: います.
+17 年 <nen>|ここに一[年]住んでいます <koko ni ichinen sunde imasu>
+18 数字/数/番号 <sūji>|大きい数字です <ōkii sūji desu>
+19 電話/携帯 <denwa>|新しい電話があります <atarashii denwa ga arimasu>
+20 何人/いくつ <nan-nin>|ここに何人いますか？ <koko ni nan-nin imasu ka?>|«Nan-nin» para personas; «ikutsu» para cosas.
+21 もう <mō>|もう一つ、お願いします <mō hitotsu, onegai shimasu>
+22 引く/マイナス <hiku>|五[引く]二 <go hiku ni>
+23 います/あります <imasu>|ここに子どもが二人います <koko ni kodomo ga futari imasu>|Personas: います. Cosas: あります.
+24 ゼロ/零 <zero>|ゼロユーロです <zero-yūro desu>||Son cero euros
+25 何歳ですか？/おいくつですか？ <nan-sai desu ka?>
+26 三十歳です/30歳です <sanjussai desu>
+27 電話番号は何番ですか？/電話番号は何ですか？ <denwa bangō wa nan-ban desu ka?>
+28 いくらですか？/おいくらですか？ <ikura desu ka?>
+29 もっとゆっくりお願いします/もう少しゆっくりお願いします/ゆっくりお願いします <motto yukkuri onegai shimasu>
+30 もう一度言ってくれますか？/もう一度お願いします/もう一度言ってください <mō ichido itte kuremasu ka?>
+S 電話
+s レオは新しい電話を持っています。 <Reo wa atarashii denwa o motte imasu.>
+s 彼は二十歳です。 <kare wa hatachi desu.>
+s アナはここに友達が三人います。 <Ana wa koko ni tomodachi ga sannin imasu.>
+s 今日は四人います。 <kyō wa yonin imasu.>
+s もう一人で、五人です。 <mō hitori de, gonin desu.>
+# 4
+T Hay dos juegos de palabras: para tu familia (母 haha, 父 chichi) y, con respeto, para la de otros (お母さん okāsan, お父さん otōsan).
+1 家族 <kazoku>|わたしの家族は大きいです <watashi no kazoku wa ōkii desu>
+2 母/お母さん <haha>|母はここの出身です <haha wa koko no shusshin desu>|«Haha» tu madre; «okāsan» la de otros.
+3 父/お父さん <chichi>|父は背が高いです <chichi wa se ga takai desu>|«Chichi» tu padre; «otōsan» el de otros.
+4 兄弟/兄/弟 <kyōdai>|兄弟が一人います <kyōdai ga hitori imasu>|兄 (ani) es el mayor y 弟 (otōto), el menor.
+5 妹/姉/姉妹 <imōto>|妹は若いです <imōto wa wakai desu>|妹 es la hermana menor; 姉 (ane), la mayor.
+6 息子 <musuko>|彼らは息子が一人います <karera wa musuko ga hitori imasu>
+7 娘 <musume>|娘は三歳です <musume wa san-sai desu>
+8 両親/親 <ryōshin>|両親はマドリードに住んでいます <ryōshin wa Madorīdo ni sunde imasu>
+9 祖父/おじいさん <sofu>|祖父は年を取っています <sofu wa toshi o totte imasu>
+10 祖母/おばあさん <sobo>|祖母はここに住んでいます <sobo wa koko ni sunde imasu>
+11 夫/主人/ご主人 <otto>|彼女の[夫]はイタリア出身です <kanojo no otto wa Itaria shusshin desu>
+12 妻/奥さん <tsuma>|妻は英語を話します <tsuma wa eigo o hanashimasu>
+13 赤ちゃん <akachan>|赤ちゃんは小さいです <akachan wa chiisai desu>
+14 犬 <inu>|犬を飼っています <inu o katte imasu>
+15 猫 <neko>|猫は小さいです <neko wa chiisai desu>
+16 家 <ie>|この家は大きいです <kono ie wa ōkii desu>||Esta casa es grande
+17 わたしたちの/私たちの <watashitachi no>|わたしたちの家は小さいです <watashitachi no ie wa chiisai desu>
+18 彼の <kare no>|彼の兄は背が高いです <kare no ani wa se ga takai desu>
+19 彼女の <kanojo no>|彼女のお母さんは若いです <kanojo no okāsan wa wakai desu>
+20 と/一緒に <to>|家族と住んでいます <kazoku to sunde imasu>|Es la misma «to» que significa «y».
+21 背が高い/高い <se ga takai>|兄は背が高いです <ani wa se ga takai desu>
+22 愛する/愛している <aisuru>|家族を[愛しています] <kazoku o aishite imasu>
+23 誰/だれ <dare>|彼は誰ですか？ <kare wa dare desu ka?>
+24 この <kono>|この犬は年を取っています <kono inu wa toshi o totte imasu>
+25 兄弟がいますか？/兄弟はいますか？ <kyōdai ga imasu ka?>
+26 これはわたしの家族です/これは私の家族です <kore wa watashi no kazoku desu>
+27 結婚しています <kekkon shite imasu>
+28 子どもはいません/子供はいません/子どもがいません <kodomo wa imasen>
+29 誰ですか？/だれですか？/どなたですか？ <dare desu ka?>
+30 愛してる/愛しています/大好き/大好きです <aishiteru>
+S わたしの家族
+s これはわたしの家族です。 <kore wa watashi no kazoku desu.>
+s 母と父は大きい家に住んでいます。 <haha to chichi wa ōkii ie ni sunde imasu.>
+s 兄と妹がいます。 <ani to imōto ga imasu.>
+s わたしたちの犬は年を取っています。 <watashitachi no inu wa toshi o totte imasu.>
+s 猫はとても小さいです。 <neko wa totemo chiisai desu.>
+# 5
+T «を» (o) marca lo que comes, bebes o compras: コーヒーを飲みます = bebo café. El verbo siempre va al final.
+1 水/お水 <mizu>|水をお願いします <mizu o onegai shimasu>
+2 パン <pan>|パンはおいしいです <pan wa oishii desu>
+3 コーヒー <kōhī>|コーヒーを飲みます <kōhī o nomimasu>
+4 お茶/紅茶 <ocha>|お茶は熱いです <ocha wa atsui desu>|お茶 es el té verde; 紅茶 (kōcha), el negro.
+5 牛乳/ミルク <gyūnyū>|牛乳が入ったコーヒー <gyūnyū ga haitta kōhī>
+6 りんご/リンゴ <ringo>|りんごを食べます <ringo o tabemasu>
+7 チーズ <chīzu>|チーズとパン <chīzu to pan>
+8 卵/玉子/たまご <tamago>|卵を二つ食べます <tamago o futatsu tabemasu>
+9 肉/お肉 <niku>|肉を食べません <niku o tabemasen>
+10 魚 <sakana>|魚はおいしいです <sakana wa oishii desu>
+11 ご飯/米/ごはん <gohan>|ご飯と鶏肉 <gohan to toriniku>|«Gohan» es el arroz cocido y también «comida».
+12 果物/フルーツ <kudamono>|果物をたくさん食べます <kudamono o takusan tabemasu>
+13 野菜 <yasai>|野菜はいいです <yasai wa ii desu>
+14 鶏肉/チキン <toriniku>|鶏肉は熱いです <toriniku wa atsui desu>
+15 ビール <bīru>|ビールを一つお願いします <bīru o hitotsu onegai shimasu>
+16 ワイン <wain>|ワインはイタリアのです <wain wa Itaria no desu>
+17 食べる <taberu>|パンを[食べます] <pan o tabemasu>
+18 飲む <nomu>|水を[飲みます] <mizu o nomimasu>
+19 いい/良い/おいしい <ii>|[いい]コーヒーです <ii kōhī desu>||Es un buen café
+20 熱い <atsui>|水は熱いです <mizu wa atsui desu>|Para cosas. Para el tiempo: 暑い, que suena igual.
+21 冷たい <tsumetai>|お茶は冷たいです <ocha wa tsumetai desu>|Para cosas. Para el tiempo: 寒い (samui).
+22 砂糖 <satō>|砂糖なしのコーヒー <satō nashi no kōhī>
+23 なし/抜き <nashi>|ガスなしの水 <gasu nashi no mizu>
+24 たくさん/いっぱい <takusan>|パンをたくさん食べます <pan o takusan tabemasu>
+25 お腹が空きました/お腹がすきました/お腹が空いています/お腹すいた <onaka ga sukimashita>
+26 喉が渇きました/のどがかわきました/喉が渇いています/のどが渇きました <nodo ga kawakimashita>
+27 コーヒーが好きです <kōhī ga suki desu>
+28 肉が好きではありません/肉は好きじゃないです/肉が好きじゃないです/肉は好きではありません <niku ga suki de wa arimasen>
+29 とてもおいしいです！/おいしい！ <totemo oishii desu!>
+30 コーヒーはいかがですか？/コーヒーが欲しいですか？/コーヒー飲む？ <kōhī wa ikaga desu ka?>
+S 朝ご飯
+s アナはお腹が空いています。 <Ana wa onaka ga suite imasu.>
+s チーズとパンと、りんごを食べます。 <chīzu to pan to, ringo o tabemasu.>
+s 砂糖なしで、牛乳が入ったコーヒーを飲みます。 <satō nashi de, gyūnyū ga haitta kōhī o nomimasu.>
+s レオはコーヒーを飲みません。 <Reo wa kōhī o nomimasen.>
+s お茶を飲みますが、お茶は冷たいです。 <ocha o nomimasu ga, ocha wa tsumetai desu.>
+# 6
+T Para pedir: lo que quieres + «をください» (o kudasai) o «をお願いします» (o onegai shimasu).
+1 レストラン <resutoran>|レストランは新しいです <resutoran wa atarashii desu>
+2 テーブル/席 <tēburu>|二人用のテーブル <futari-yō no tēburu>
+3 メニュー <menyū>|メニューをお願いします <menyū o onegai shimasu>
+4 お会計/会計/お勘定 <o-kaikei>|お会計、お願いします <o-kaikei, onegai shimasu>
+5 ウェイター/店員 <weitā>|ウェイターは感じがいいです <weitā wa kanji ga ii desu>
+6 欲しい/ほしい <hoshii>|コーヒーが欲しいです <kōhī ga hoshii desu>
+7 注文する/頼む <chūmon suru>|コーヒーを二つ[注文します] <kōhī o futatsu chūmon shimasu>
+8 払う <harau>|わたしが[払います] <watashi ga haraimasu>
+9 朝ご飯/朝食/朝ごはん <asagohan>|朝ご飯はおいしいです <asagohan wa oishii desu>
+10 昼ご飯/昼食/昼ごはん/ランチ <hirugohan>|昼ご飯は熱いです <hirugohan wa atsui desu>
+11 晩ご飯/夕食/晩ごはん/夕飯 <bangohan>|晩ご飯はテーブルの上です <bangohan wa tēburu no ue desu>
+12 スープ <sūpu>|スープは熱いです <sūpu wa atsui desu>
+13 サラダ <sarada>|サラダが欲しいです <sarada ga hoshii desu>
+14 デザート <dezāto>|デザートが欲しいです <dezāto ga hoshii desu>
+15 アイスクリーム/アイス <aisukurīmu>|アイスクリームは冷たいです <aisukurīmu wa tsumetai desu>
+16 コップ/グラス <koppu>|[コップ]一杯の水 <koppu ippai no mizu>
+17 瓶/ボトル/びん <bin>|ワイン一[瓶] <wain hitobin>
+18 お皿/皿 <o-sara>|お皿は熱いです <o-sara wa atsui desu>
+19 フォーク <fōku>|フォークが必要です <fōku ga hitsuyō desu>
+20 ナイフ <naifu>|ナイフは大きいです <naifu wa ōkii desu>
+21 塩 <shio>|塩をお願いします <shio o onegai shimasu>
+22 のため/用 <no tame>|コーヒーはわたし[のため]です <kōhī wa watashi no tame desu>
+23 か/それとも <ka>|お茶[か]コーヒーですか？ <ocha ka kōhī desu ka?>
+24 じゃがいも/ジャガイモ/ポテト <jagaimo>|魚とじゃがいも <sakana to jagaimo>
+25 二人用のテーブルをお願いします/二名でお願いします/二人です <futari-yō no tēburu o onegai shimasu>
+26 おすすめは何ですか？/お勧めは何ですか？ <osusume wa nan desu ka?>
+27 サラダをいただきたいです/サラダが欲しいです/サラダをください/サラダをお願いします <sarada o itadakitai desu>
+28 お会計、お願いします/お会計お願いします/お勘定お願いします <o-kaikei, onegai shimasu>
+29 ベジタリアンです/私はベジタリアンです <bejitarian desu>
+30 いただきます！/召し上がれ！ <itadakimasu!>|Lo dice quien va a comer. A los demás: 召し上がれ (meshiagare).
+S 晩ご飯
+s アナとレオはレストランにいます。 <Ana to Reo wa resutoran ni imasu.>
+s ウェイターがメニューを持っています。 <weitā ga menyū o motte imasu.>
+s アナはサラダと水が欲しいです。 <Ana wa sarada to mizu ga hoshii desu.>
+s レオは魚とじゃがいもを注文します。 <Reo wa sakana to jagaimo o chūmon shimasu.>
+s デザートは二人用のアイスクリームです。 <dezāto wa futari-yō no aisukurīmu desu.>
+# 7
+T Para señalar: これ (kore) esto, それ (sore) eso, あれ (are) aquello. Delante de un nombre: この, その, あの.
+1 店/お店 <mise>|店は小さいです <mise wa chiisai desu>
+2 お金 <o-kane>|お金がありません <o-kane ga arimasen>
+3 値段/価格 <nedan>|値段はいいです <nedan wa ii desu>
+4 買う <kau>|パンを[買います] <pan o kaimasu>
+5 売る <uru>|ここで果物を[売っています] <koko de kudamono o utte imasu>
+6 高い <takai>|とても高いです <totemo takai desu>|«Takai» es caro y también alto.
+7 安い <yasui>|パンは安いです <pan wa yasui desu>
+8 かかる/する <kakaru>|十ユーロ[かかります] <jū-yūro kakarimasu>
+9 開いている/営業中 <aite iru>|店は[開いています] <mise wa aite imasu>
+10 閉まっている <shimatte iru>|レストランは[閉まっています] <resutoran wa shimatte imasu>
+11 市場 <ichiba>|市場は大きいです <ichiba wa ōkii desu>
+12 スーパー/スーパーマーケット <sūpā>|スーパーは開いています <sūpā wa aite imasu>
+13 袋 <fukuro>|袋が必要です <fukuro ga hitsuyō desu>
+14 カード <kādo>|カードで払います <kādo de haraimasu>
+15 現金 <genkin>|現金がありません <genkin ga arimasen>
+16 必要/要る <hitsuyō>|助けが必要です <tasuke ga hitsuyō desu>
+17 探す <sagasu>|スーパーを[探しています] <sūpā o sagashite imasu>
+18 物/もの <mono>|たくさんの物を買います <takusan no mono o kaimasu>
+19 何か/なにか <nanika>|何か冷たいものが欲しいです <nanika tsumetai mono ga hoshii desu>
+20 何も/なにも <nanimo>|何も欲しくないです <nanimo hoshikunai desu>|Siempre con un verbo negativo.
+21 全部/すべて/全て <zenbu>|ここは全部安いです <koko wa zenbu yasui desu>
+22 別の/他の/ほかの/もう一つ <betsu no>|別のコーヒーが欲しいです <betsu no kōhī ga hoshii desu>
+23 すぎる/過ぎる <sugiru>|高[すぎます] <takasugimasu>|Se pega a la palabra: takai → takasugiru.
+24 本 <hon>|本を買います <hon o kaimasu>
+25 いくらですか？/これはいくらですか？/おいくらですか？ <ikura desu ka?>
+26 高すぎます/高すぎる <takasugimasu>
+27 見ているだけです/見てるだけです <mite iru dake desu>
+28 これをください/これにします/これ買います <kore o kudasai>
+29 カードで払えますか？/カードは使えますか？/カードで払ってもいいですか？ <kādo de haraemasu ka?>
+30 もっと安いものはありますか？/もう少し安いのはありますか？/もっと安いのはありますか？ <motto yasui mono wa arimasu ka?>
+S 市場で
+s 今日、アナは市場で買い物をします。 <kyō, Ana wa ichiba de kaimono o shimasu.>
+s 果物とチーズが必要です。 <kudamono to chīzu ga hitsuyō desu.>
+s チーズは高いですが、とてもおいしいです。 <chīzu wa takai desu ga, totemo oishii desu.>
+s カードで払います。 <kādo de haraimasu.>
+s レオは安い本を探しています。 <Reo wa yasui hon o sagashite imasu.>
+# 8
+T Posición: lugar + の + 前 (mae, delante) / 後ろ (ushiro, detrás) / 上 (ue, encima): 駅の前 = delante de la estación.
+1 通り/道 <tōri>|通りは長いです <tōri wa nagai desu>
+2 左 <hidari>|ホテルは左にあります <hoteru wa hidari ni arimasu>
+3 右 <migi>|店は右にあります <mise wa migi ni arimasu>
+4 まっすぐ/真っ直ぐ <massugu>|まっすぐ行ってください <massugu itte kudasai>
+5 近い/近く <chikai>|銀行は近いです <ginkō wa chikai desu>
+6 遠い <tōi>|市場は遠いです <ichiba wa tōi desu>
+7 どこ <doko>|ホテルはどこですか？ <hoteru wa doko desu ka?>
+8 あそこ/そこ <asoko>|レストランはあそこです <resutoran wa asoko desu>
+9 銀行 <ginkō>|銀行は閉まっています <ginkō wa shimatte imasu>
+10 病院 <byōin>|病院は遠いです <byōin wa tōi desu>
+11 学校 <gakkō>|学校は近いです <gakkō wa chikai desu>
+12 公園 <kōen>|公園はきれいです <kōen wa kirei desu>
+13 広場 <hiroba>|広場は古いです <hiroba wa furui desu>
+14 教会 <kyōkai>|教会はとても古いです <kyōkai wa totemo furui desu>
+15 博物館/美術館 <hakubutsukan>|博物館は開いています <hakubutsukan wa aite imasu>
+16 トイレ/お手洗い <toire>|トイレはどこですか？ <toire wa doko desu ka?>
+17 地図 <chizu>|地図が必要です <chizu ga hitsuyō desu>
+18 行く <iku>|公園に[行きます] <kōen ni ikimasu>
+19 来る <kuru>|学校から[来ます] <gakkō kara kimasu>
+20 間 <aida>|銀行と店の間にあります <ginkō to mise no aida ni arimasu>
+21 前 <mae>|教会の前にいます <kyōkai no mae ni imasu>
+22 後ろ/裏 <ushiro>|公園は博物館の後ろです <kōen wa hakubutsukan no ushiro desu>
+23 長い <nagai>|長い通りです <nagai tōri desu>
+24 橋 <hashi>|橋は長いです <hashi wa nagai desu>
+25 トイレはどこですか？/お手洗いはどこですか？ <toire wa doko desu ka?>
+26 道に迷いました/迷いました/道に迷っています <michi ni mayoimashita>
+27 遠いですか？ <tōi desu ka?>
+28 右にあります/右側にあります/右です <migi ni arimasu>
+29 博物館にはどう行けばいいですか？/博物館へはどう行きますか？/博物館までどうやって行きますか？ <hakubutsukan ni wa dō ikeba ii desu ka?>
+30 手伝ってもらえますか？/助けてもらえますか？/手伝ってくれますか？/助けてくれますか？ <tetsudatte moraemasu ka?>
+S 博物館はどこ？
+s レオは博物館を探しています。 <Reo wa hakubutsukan o sagashite imasu.>
+s 地図がありますが、道に迷いました。 <chizu ga arimasu ga, michi ni mayoimashita.>
+s 女の人が彼と話します。 <onna no hito ga kare to hanashimasu.>
+s 博物館は近くて、教会の後ろです。 <hakubutsukan wa chikakute, kyōkai no ushiro desu.>
+s 今日、博物館は閉まっています。 <kyō, hakubutsukan wa shimatte imasu.>
+# 9
+T «で» (de) indica el medio: 電車で (densha de) en tren, バスで (basu de) en autobús, カードで con tarjeta.
+1 電車/列車 <densha>|電車は速いです <densha wa hayai desu>
+2 バス <basu>|バスはここです <basu wa koko desu>
+3 車/自動車 <kuruma>|古い車があります <furui kuruma ga arimasu>
+4 飛行機 <hikōki>|飛行機は大きいです <hikōki wa ōkii desu>
+5 自転車 <jitensha>|自転車で行きます <jitensha de ikimasu>
+6 タクシー <takushī>|タクシーが必要です <takushī ga hitsuyō desu>
+7 地下鉄 <chikatetsu>|地下鉄は近いです <chikatetsu wa chikai desu>
+8 船 <fune>|船は遅いです <fune wa osoi desu>
+9 駅 <eki>|駅は遠いです <eki wa tōi desu>
+10 空港 <kūkō>|空港に行きます <kūkō ni ikimasu>
+11 切符/チケット <kippu>|切符を買います <kippu o kaimasu>
+12 バス停/停留所 <basutei>|バス停は近いです <basutei wa chikai desu>
+13 速い/早い <hayai>|車は速いです <kuruma wa hayai desu>
+14 遅い <osoi>|バスは遅いです <basu wa osoi desu>
+15 旅行/旅 <ryokō>|旅行は長いです <ryokō wa nagai desu>
+16 旅行する/旅する <ryokō suru>|家族と[旅行します] <kazoku to ryokō shimasu>
+17 スーツケース <sūtsukēsu>|わたしのスーツケースは小さいです <watashi no sūtsukēsu wa chiisai desu>
+18 パスポート <pasupōto>|わたしのパスポートが必要です <watashi no pasupōto ga hitsuyō desu>
+19 乗る <noru>|バスに[乗ります] <basu ni norimasu>
+20 待つ <matsu>|電車を[待ちます] <densha o machimasu>
+21 着く/到着する <tsuku>|電車は今日[着きます] <densha wa kyō tsukimasu>
+22 出る/出発する <deru>|電車は今[出ます] <densha wa ima demasu>
+23 今 <ima>|今、駅にいます <ima, eki ni imasu>
+24 遅れて <okurete>|電車は遅れて着きます <densha wa okurete tsukimasu>
+25 切符を一枚お願いします/切符を一枚ください <kippu o ichimai onegai shimasu>
+26 電車は何時に出ますか？/電車は何時に出発しますか？ <densha wa nan-ji ni demasu ka?>
+27 空港までお願いします <kūkō made onegai shimasu>
+28 バス停はどこですか？ <basutei wa doko desu ka?>
+29 ここで止まってください/ここで止めてください/ここでお願いします <koko de tomatte kudasai>
+30 よい旅を！/良い旅を！/いってらっしゃい！ <yoi tabi o!>
+S レオの電車
+s レオは今日旅行します。 <Reo wa kyō ryokō shimasu.>
+s 小さいスーツケースとパスポートがあります。 <chiisai sūtsukēsu to pasupōto ga arimasu.>
+s 駅で電車を待ちます。 <eki de densha o machimasu.>
+s 電車は遅れて着きます。 <densha wa okurete tsukimasu.>
+s 今、レオはタクシーに乗ります。 <ima, Reo wa takushī ni norimasu.>
+# 10
+T La hora es número + 時 (ji): 三時 (san-ji) las tres. «A las tres» añade に: 三時に.
+1 日 <hi>|いい日です <ii hi desu>
+2 夜 <yoru>|夜は長いです <yoru wa nagai desu>
+3 朝 <asa>|朝にコーヒーを飲みます <asa ni kōhī o nomimasu>
+4 午後 <gogo>|午後に公園に行きます <gogo ni kōen ni ikimasu>
+5 時間 <jikan>|一時間待ちます <ichi-jikan machimasu>
+6 分 <fun>|あと五[分] <ato go-fun>
+7 週/週間 <shū>|一[週間]は七日です <isshūkan wa nanoka desu>
+8 月/か月 <tsuki>|ここに一[か月]住んでいます <koko ni ikkagetsu sunde imasu>|El mes es «tsuki»; para contar meses, «kagetsu».
+9 明日/あした <ashita>|明日、学校に行きます <ashita, gakkō ni ikimasu>
+10 昨日/きのう <kinō>|昨日は月曜日でした <kinō wa getsuyōbi deshita>
+11 月曜日 <getsuyōbi>|今日は月曜日です <kyō wa getsuyōbi desu>
+12 火曜日 <kayōbi>|明日は火曜日です <ashita wa kayōbi desu>
+13 水曜日 <suiyōbi>|水曜日に市場に行きます <suiyōbi ni ichiba ni ikimasu>
+14 木曜日 <mokuyōbi>|木曜日は閉まっています <mokuyōbi wa shimatte imasu>
+15 金曜日 <kin'yōbi>|今日は金曜日です <kyō wa kin'yōbi desu>
+16 土曜日 <doyōbi>|土曜日に旅行します <doyōbi ni ryokō shimasu>
+17 日曜日 <nichiyōbi>|日曜日は閉まっています <nichiyōbi wa shimatte imasu>
+18 いつ <itsu>|電車はいつ着きますか？ <densha wa itsu tsukimasu ka?>
+19 いつも <itsumo>|いつもコーヒーを飲みます <itsumo kōhī o nomimasu>
+20 決して/全然 <kesshite>|決してワインを飲みません <kesshite wain o nomimasen>|Siempre con un verbo negativo.
+21 早い/早く <hayai>|とても早いです <totemo hayai desu>
+22 その後/後で/それから <sono ato>|その後、家に帰ります <sono ato, ie ni kaerimasu>
+23 前に/以前 <mae ni>|前にここに住んでいました <mae ni koko ni sunde imashita>
+24 週末 <shūmatsu>|週末に公園に行きます <shūmatsu ni kōen ni ikimasu>
+25 何時ですか？/今何時ですか？ <nan-ji desu ka?>
+26 三時です/3時です <san-ji desu>
+27 また明日/またあした <mata ashita>
+28 また後で/またね/じゃあまた/またあとで <mata ato de>
+29 今日は何曜日ですか？ <kyō wa nan-yōbi desu ka?>
+30 何時に開きますか？/何時に開きますか <nan-ji ni akimasu ka?>
+S 週末
+s 今日は金曜日です。 <kyō wa kin'yōbi desu.>
+s 明日、アナは早く市場に行きます。 <ashita, Ana wa hayaku ichiba ni ikimasu.>
+s 午後はレオと公園に行きます。 <gogo wa Reo to kōen ni ikimasu.>
+s 日曜日、店は閉まっています。 <nichiyōbi, mise wa shimatte imasu.>
+s アナはいつも家族と食べます。 <Ana wa itsumo kazoku to tabemasu.>
+# 11
+T Las cosas «están» con あります (arimasu); las personas y los animales, con います (imasu): 猫は庭にいます.
+1 部屋 <heya>|部屋は大きいです <heya wa ōkii desu>
+2 台所/キッチン <daidokoro>|母は台所にいます <haha wa daidokoro ni imasu>
+3 寝室 <shinshitsu>|寝室は小さいです <shinshitsu wa chiisai desu>
+4 ベッド <beddo>|ベッドは新しいです <beddo wa atarashii desu>
+5 椅子/いす/イス <isu>|椅子は古いです <isu wa furui desu>
+6 ドア/扉/戸 <doa>|ドアは開いています <doa wa aite imasu>
+7 窓 <mado>|窓は閉まっています <mado wa shimatte imasu>
+8 鍵/かぎ/カギ <kagi>|鍵を探しています <kagi o sagashite imasu>
+9 マンション/アパート <manshon>|マンションに住んでいます <manshon ni sunde imasu>
+10 庭 <niwa>|猫は庭にいます <neko wa niwa ni imasu>
+11 シャワー <shawā>|シャワーは冷たいです <shawā wa tsumetai desu>
+12 光/明かり/電気 <hikari>|ここは光がいいです <koko wa hikari ga ii desu>
+13 床 <yuka>|犬は床にいます <inu wa yuka ni imasu>
+14 壁 <kabe>|壁は白いです <kabe wa shiroi desu>
+15 テレビ <terebi>|テレビは大きいです <terebi wa ōkii desu>
+16 パソコン/コンピューター <pasokon>|わたしのパソコンは新しいです <watashi no pasokon wa atarashii desu>
+17 開ける <akeru>|ドアを[開けます] <doa o akemasu>
+18 閉める <shimeru>|窓を[閉めます] <mado o shimemasu>
+19 上 <ue>|本はテーブルの上にあります <hon wa tēburu no ue ni arimasu>
+20 下 <shita>|猫はベッドの下にいます <neko wa beddo no shita ni imasu>
+21 清潔/きれい <seiketsu>|台所は清潔です <daidokoro wa seiketsu desu>
+22 汚い/きたない <kitanai>|床は汚いです <yuka wa kitanai desu>
+23 写真 <shashin>|わたしの家族の写真です <watashi no kazoku no shashin desu>
+24 ソファ/ソファー <sofa>|犬はソファにいます <inu wa sofa ni imasu>
+25 家にいます/うちにいます <ie ni imasu>
+26 わたしの鍵はどこですか？/私の鍵はどこですか？/鍵はどこですか？ <watashi no kagi wa doko desu ka?>
+27 窓を開けてください <mado o akete kudasai>
+28 どうぞ入ってください/どうぞお入りください/入ってください <dōzo haitte kudasai>
+29 一人で住んでいます/一人暮らしです <hitori de sunde imasu>
+30 ようこそ！/いらっしゃい！ <yōkoso!>
+S レオの鍵
+s レオは鍵を探しています。 <Reo wa kagi o sagashite imasu.>
+s テーブルの上にありません。 <tēburu no ue ni arimasen.>
+s 台所にありません。 <daidokoro ni arimasen.>
+s 猫はベッドの下にいます。 <neko wa beddo no shita ni imasu.>
+s 鍵もそこにあります！ <kagi mo soko ni arimasu!>
+# 12
+T El verbo no cambia con la persona: 飲みます sirve para yo, tú, él… Negativo: 飲みません. Pasado: 飲みました.
+1 目が覚める/目を覚ます <me ga sameru>|早く[目が覚めます] <hayaku me ga samemasu>
+2 起きる <okiru>|七時に[起きます] <shichi-ji ni okimasu>
+3 寝る/眠る <neru>|赤ちゃんが[寝ています] <akachan ga nete imasu>
+4 働く/仕事をする <hataraku>|病院で[働いています] <byōin de hataraite imasu>
+5 勉強する <benkyō suru>|英語を[勉強します] <eigo o benkyō shimasu>
+6 する <suru>|今日何を[します]か？ <kyō nani o shimasu ka?>
+7 料理する/料理をする <ryōri suru>|父は上手に[料理します] <chichi wa jōzu ni ryōri shimasu>
+8 読む <yomu>|本を[読みます] <hon o yomimasu>
+9 書く <kaku>|手紙を[書きます] <tegami o kakimasu>
+10 聞く/聴く <kiku>|音楽を[聞きます] <ongaku o kikimasu>
+11 見る <miru>|テレビを[見ます] <terebi o mimasu>
+12 洗う <arau>|車を[洗います] <kuruma o araimasu>
+13 始まる <hajimaru>|学校は八時に[始まります] <gakkō wa hachi-ji ni hajimarimasu>
+14 終わる <owaru>|映画は遅く[終わります] <eiga wa osoku owarimasu>
+15 仕事 <shigoto>|仕事に行きます <shigoto ni ikimasu>
+16 毎 <mai>|[毎]日勉強します <mainichi benkyō shimasu>|Se pega a la palabra: 毎日 (mainichi) cada día, 毎朝 (maiasa) cada mañana.
+17 よく/しょっちゅう <yoku>|よく魚を食べます <yoku sakana o tabemasu>
+18 時々/ときどき <tokidoki>|時々ワインを飲みます <tokidoki wain o nomimasu>
+19 疲れた/疲れている <tsukareta>|今日は[疲れています] <kyō wa tsukarete imasu>
+20 服/洋服 <fuku>|服を洗います <fuku o araimasu>
+21 音楽 <ongaku>|音楽はいいです <ongaku wa ii desu>
+22 手紙 <tegami>|手紙はあなたにです <tegami wa anata ni desu>
+23 映画 <eiga>|映画は長いです <eiga wa nagai desu>
+24 普段/普通/ふだん <fudan>|普段、家で食べます <fudan, ie de tabemasu>
+25 七時に起きます/7時に起きます <shichi-ji ni okimasu>
+26 今日は何をしますか？/今日何をしますか？/今日何する？ <kyō wa nani o shimasu ka?>
+27 疲れています/疲れました/疲れた <tsukarete imasu>
+28 仕事に行きます/仕事に行ってきます <shigoto ni ikimasu>
+29 もう行かなければなりません/もう行かないと/行かなきゃ/行かなければなりません <mō ikanakereba narimasen>
+30 ゆっくり休んでね/ゆっくり寝てね/おやすみなさい/おやすみ <yukkuri yasunde ne>
+S アナの一日
+s アナは七時に起きます。 <Ana wa shichi-ji ni okimasu.>
+s コーヒーを飲んで、少し本を読みます。 <kōhī o nonde, sukoshi hon o yomimasu.>
+s その後、自転車で仕事に行きます。 <sono ato, jitensha de shigoto ni ikimasu.>
+s 午後は言語を勉強します。 <gogo wa gengo o benkyō shimasu.>
+s 夜は疲れていて、よく寝ます。 <yoru wa tsukarete ite, yoku nemasu.>
+# 13
+T Muchos colores acaban en «i» y van directos delante del nombre: 赤い服. Otros necesitan の: 緑の服 (midori no fuku).
+1 赤い/赤 <akai>|車は赤いです <kuruma wa akai desu>
+2 青い/青 <aoi>|ドアは青いです <doa wa aoi desu>
+3 緑/緑色 <midori>|緑の公園です <midori no kōen desu>||Es un parque verde
+4 黄色い/黄色 <kiiroi>|バスは黄色いです <basu wa kiiroi desu>
+5 黒い/黒 <kuroi>|猫は黒いです <neko wa kuroi desu>
+6 白い/白 <shiroi>|家は白いです <ie wa shiroi desu>
+7 茶色い/茶色 <chairoi>|犬は茶色いです <inu wa chairoi desu>
+8 灰色/グレー <haiiro>|壁は灰色です <kabe wa haiiro desu>
+9 色 <iro>|きれいな色です <kirei na iro desu>
+10 シャツ/ワイシャツ <shatsu>|シャツは白いです <shatsu wa shiroi desu>
+11 Tシャツ/ティーシャツ <tīshatsu>|Tシャツは安いです <tīshatsu wa yasui desu>
+12 ズボン/パンツ <zubon>|ズボンは長いです <zubon wa nagai desu>
+13 靴/くつ <kutsu>|靴は黒いです <kutsu wa kuroi desu>
+14 ワンピース/ドレス <wanpīsu>|ワンピースは赤いです <wanpīsu wa akai desu>
+15 スカート <sukāto>|スカートは緑です <sukāto wa midori desu>
+16 コート <kōto>|コートは高いです <kōto wa takai desu>
+17 帽子 <bōshi>|帽子は古いです <bōshi wa furui desu>
+18 着る/着ている <kiru>|彼女は赤いワンピースを[着ています] <kanojo wa akai wanpīsu o kite imasu>|Para la parte de abajo y los zapatos: 履く (haku).
+19 サイズ <saizu>|これは何サイズですか？ <kore wa nan-saizu desu ka?>
+20 短い <mijikai>|スカートは短いです <sukāto wa mijikai desu>
+21 眼鏡/めがね/メガネ <megane>|眼鏡を探しています <megane o sagashite imasu>
+22 時計/腕時計 <tokei>|時計は高いです <tokei wa takai desu>
+23 ハンドバッグ/かばん/バッグ <handobaggu>|ハンドバッグは茶色いです <handobaggu wa chairoi desu>
+24 何/なに/なん <nani>|これは何ですか？ <kore wa nan desu ka?>|Delante de です se lee «nan».
+25 試着してもいいですか？/試着できますか？/着てみてもいいですか？ <shichaku shite mo ii desu ka?>
+26 黒はありますか？/黒いのはありますか？ <kuro wa arimasu ka?>
+27 大きすぎます/大きすぎる <ōkisugimasu>
+28 何色ですか？ <nani-iro desu ka?>
+29 似合っています/似合っていますよ/似合ってるよ/似合います <niatte imasu>
+30 好きな色は青です/私の好きな色は青です/一番好きな色は青です <suki na iro wa ao desu>
+S ワンピース
+s アナはワンピースを探しています。 <Ana wa wanpīsu o sagashite imasu.>
+s 赤いワンピースはきれいですが、とても高いです。 <akai wanpīsu wa kirei desu ga, totemo takai desu.>
+s 緑のワンピースは短すぎます。 <midori no wanpīsu wa mijikasugimasu.>
+s 青いのは安くてきれいです。 <aoi no wa yasukute kirei desu.>
+s アナは青いワンピースを買います。 <Ana wa aoi wanpīsu o kaimasu.>
+# 14
+T Para el clima, 暑い (atsui) calor y 寒い (samui) frío. «Tengo frío» y «hace frío» se dicen igual: 寒いです.
+1 太陽/日 <taiyō>|太陽は熱いです <taiyō wa atsui desu>
+2 雨 <ame>|雨は冷たいです <ame wa tsumetai desu>
+3 雪 <yuki>|雪は白いです <yuki wa shiroi desu>
+4 風 <kaze>|風は強いです <kaze wa tsuyoi desu>
+5 雲 <kumo>|雲は灰色です <kumo wa haiiro desu>
+6 空 <sora>|空は青いです <sora wa aoi desu>
+7 夏 <natsu>|夏は暑いです <natsu wa atsui desu>
+8 冬 <fuyu>|冬は寒いです <fuyu wa samui desu>
+9 春 <haru>|春はきれいです <haru wa kirei desu>
+10 秋 <aki>|もうすぐ秋が来ます <mō sugu aki ga kimasu>
+11 傘 <kasa>|傘が必要です <kasa ga hitsuyō desu>
+12 強い <tsuyoi>|雨は強いです <ame wa tsuyoi desu>
+13 海 <umi>|海は青いです <umi wa aoi desu>
+14 浜辺/ビーチ/海岸 <hamabe>|浜辺は近いです <hamabe wa chikai desu>
+15 山 <yama>|山は高いです <yama wa takai desu>
+16 川 <kawa>|川は長いです <kawa wa nagai desu>
+17 木 <ki>|木は古いです <ki wa furui desu>
+18 花 <hana>|花は黄色いです <hana wa kiiroi desu>
+19 もうすぐ/すぐ <mō sugu>|電車はもうすぐ着きます <densha wa mō sugu tsukimasu>
+20 たぶん/多分 <tabun>|たぶん明日 <tabun ashita>
+21 時/とき <toki>|時間がある時、本を読みます <jikan ga aru toki, hon o yomimasu>
+22 時間 <jikan>|時間がありません <jikan ga arimasen>
+23 から/ので <kara>|喉が渇いた[から]、水を飲みます <nodo ga kawaita kara, mizu o nomimasu>|Va detrás del motivo: motivo + から.
+24 動物 <dōbutsu>|猫は動物です <neko wa dōbutsu desu>
+25 今日は暑いです/今日は暑い <kyō wa atsui desu>
+26 寒いです/寒い <samui desu>
+27 雨が降っています/雨が降っている <ame ga futte imasu>
+28 天気はどうですか？/どんな天気ですか？ <tenki wa dō desu ka?>
+29 天気がいいです/いい天気です <tenki ga ii desu>
+30 寒いです/寒い/私は寒いです <samui desu>
+S 浜辺で
+s 夏で、暑いです。 <natsu de, atsui desu.>
+s アナとレオは浜辺に行きます。 <Ana to Reo wa hamabe ni ikimasu.>
+s 海は青くて、空も青いです。 <umi wa aokute, sora mo aoi desu.>
+s 午後、灰色の雲が来ます。 <gogo, haiiro no kumo ga kimasu.>
+s アナは傘がありますが、レオはありません。 <Ana wa kasa ga arimasu ga, Reo wa arimasen.>
+# 15
+T «Me gusta» es 好きです (suki desu) y lo que gusta lleva が: 音楽が好きです. Con verbos: 泳ぐのが好きです.
+1 ゲーム/遊び <gēmu>|ゲームは簡単です <gēmu wa kantan desu>
+2 遊ぶ <asobu>|子どもが公園で[遊んでいます] <kodomo ga kōen de asonde imasu>
+3 サッカー <sakkā>|サッカーをします <sakkā o shimasu>
+4 スポーツ <supōtsu>|サッカーはスポーツです <sakkā wa supōtsu desu>
+5 泳ぐ <oyogu>|海で[泳ぎます] <umi de oyogimasu>
+6 走る <hashiru>|毎朝[走ります] <maiasa hashirimasu>
+7 歩く/散歩する <aruku>|公園を[歩きます] <kōen o arukimasu>
+8 踊る/ダンスする <odoru>|彼女は上手に[踊ります] <kanojo wa jōzu ni odorimasu>
+9 歌う <utau>|妹が[歌います] <imōto ga utaimasu>
+10 映画館 <eigakan>|映画館に行きます <eigakan ni ikimasu>
+11 パーティー <pātī>|パーティーは今日です <pātī wa kyō desu>
+12 楽しい/面白い <tanoshii>|ゲームは楽しいです <gēmu wa tanoshii desu>
+13 つまらない/退屈 <tsumaranai>|映画はつまらないです <eiga wa tsumaranai desu>
+14 面白い/おもしろい/興味深い <omoshiroi>|本は面白いです <hon wa omoshiroi desu>
+15 好き <suki>|音楽が好きです <ongaku ga suki desu>
+16 のほうが好き/の方が好き <no hō ga suki>|お茶[のほうが好き]です <ocha no hō ga suki desu>
+17 できる/出来る <dekiru>|泳ぐことが[できます] <oyogu koto ga dekimasu>
+18 ギター <gitā>|ギターは古いです <gitā wa furui desu>
+19 歌 <uta>|歌はきれいです <uta wa kirei desu>
+20 一緒に <issho ni>|一緒に食べます <issho ni tabemasu>
+21 一人で <hitori de>|一人で旅行します <hitori de ryokō shimasu>
+22 簡単/易しい/やさしい <kantan>|ゲームは簡単です <gēmu wa kantan desu>
+23 難しい/むずかしい <muzukashii>|本は難しいです <hon wa muzukashii desu>
+24 幸せ/嬉しい/しあわせ <shiawase>|男の子は幸せです <otoko no ko wa shiawase desu>
+25 何をするのが好きですか？/趣味は何ですか？ <nani o suru no ga suki desu ka?>
+26 旅行が好きです/旅行するのが好きです <ryokō ga suki desu>
+27 映画館に行きませんか？/映画に行きませんか？/映画館に行きたいですか？ <eigakan ni ikimasen ka?>
+28 いい考えですね！/いいアイデアですね！/いいね！/それはいい考えです！ <ii kangae desu ne!>
+29 行きましょう！/行こう！/さあ、行こう！ <ikimashō!>
+30 すみません、できません/ごめんなさい、できません/ごめん、できない <sumimasen, dekimasen>
+S パーティー
+s 今日、レオの家でパーティーがあります。 <kyō, Reo no ie de pātī ga arimasu.>
+s 音楽がよくて、アナは踊ります。 <ongaku ga yokute, Ana wa odorimasu.>
+s レオは歌うほうが好きです。 <Reo wa utau hō ga suki desu.>
+s 古くて楽しい歌を歌います。 <furukute tanoshii uta o utaimasu.>
+s みんな幸せです。 <minna shiawase desu.>
+# 16
+T Los pisos llevan el contador 階 (kai): 一階 (ikkai) es la planta baja, 二階 (nikai) la de encima.
+1 ホテル <hoteru>|ホテルは近いです <hoteru wa chikai desu>
+2 予約 <yoyaku>|予約があります <yoyaku ga arimasu>
+3 フロント/受付 <furonto>|フロントは開いています <furonto wa aite imasu>
+4 宿泊客/客/お客さん <shukuhakukyaku>|宿泊客は疲れています <shukuhakukyaku wa tsukarete imasu>
+5 エレベーター <erebētā>|エレベーターは遅いです <erebētā wa osoi desu>
+6 階段 <kaidan>|階段は長いです <kaidan wa nagai desu>
+7 階 <kai>|部屋は二階にあります <heya wa nikai ni arimasu>
+8 タオル <taoru>|タオルが必要です <taoru ga hitsuyō desu>
+9 石けん/石鹸/せっけん <sekken>|石けんがありません <sekken ga arimasen>
+10 毛布 <mōfu>|毛布は清潔です <mōfu wa seiketsu desu>
+11 パスワード <pasuwādo>|パスワードは長いです <pasuwādo wa nagai desu>
+12 問題 <mondai>|問題があります <mondai ga arimasu>
+13 動く/作動する <ugoku>|エレベーターが[動きません] <erebētā ga ugokimasen>||El ascensor no funciona
+14 泊まる/滞在する <tomaru>|三泊[泊まります] <san-paku tomarimasu>
+15 置いておく/残す/置く <oite oku>|スーツケースをここに[置いておきます] <sūtsukēsu o koko ni oite okimasu>
+16 最初/一番目/初め <saisho>|最初の日です <saisho no hi desu>
+17 二番目/第二 <nibanme>|二番目の日です <nibanme no hi desu>
+18 最後 <saigo>|最後の電車です <saigo no densha desu>
+19 静か/静かな <shizuka>|部屋は静かです <heya wa shizuka desu>
+20 うるさい/騒がしい <urusai>|通りはうるさいです <tōri wa urusai desu>
+21 無料/ただ <muryō>|朝ご飯は無料です <asagohan wa muryō desu>
+22 含まれている/込み/付き <fukumarete iru>|朝ご飯は[含まれています] <asagohan wa fukumarete imasu>
+23 景色/眺め <keshiki>|景色はきれいです <keshiki wa kirei desu>
+24 壊れた/壊れている <kowareta>|エレベーターは[壊れています] <erebētā wa kowarete imasu>
+25 予約があります/予約しています/予約しました <yoyaku ga arimasu>
+26 空いている部屋はありますか？/空き部屋はありますか？/部屋は空いていますか？ <aite iru heya wa arimasu ka?>
+27 二泊です/二泊お願いします/2泊です <ni-haku desu>
+28 朝ご飯は含まれていますか？/朝食は含まれていますか？/朝食付きですか？ <asagohan wa fukumarete imasu ka?>
+29 Wi-Fiのパスワードは何ですか？/ワイファイのパスワードは何ですか？ <waifai no pasuwādo wa nan desu ka?>
+30 シャワーが壊れています/シャワーが出ません/シャワーが使えません <shawā ga kowarete imasu>
+S 静かなホテル
+s アナは夜にホテルに着きます。 <Ana wa yoru ni hoteru ni tsukimasu.>
+s 二泊の予約があります。 <ni-haku no yoyaku ga arimasu.>
+s エレベーターは壊れていて、スーツケースは大きいです。 <erebētā wa kowarete ite, sūtsukēsu wa ōkii desu.>
+s 部屋は小さいですが、静かです。 <heya wa chiisai desu ga, shizuka desu.>
+s 景色はとてもきれいです。 <keshiki wa totemo kirei desu.>
+# 17
+T «Me duele…» es parte del cuerpo + が痛いです (ga itai desu): 頭が痛いです = me duele la cabeza.
+1 体/身体/からだ <karada>|体は水が必要です <karada wa mizu ga hitsuyō desu>
+2 頭 <atama>|彼の頭は大きいです <kare no atama wa ōkii desu>
+3 目 <me>|猫は青い目をしています <neko wa aoi me o shite imasu>||El gato tiene los ojos azules
+4 耳 <mimi>|犬は白い耳をしています <inu wa shiroi mimi o shite imasu>||El perro tiene las orejas blancas
+5 鼻 <hana>|彼女の鼻は小さいです <kanojo no hana wa chiisai desu>
+6 口 <kuchi>|口を開けてください <kuchi o akete kudasai>
+7 歯 <ha>|赤ちゃんは歯が一本あります <akachan wa ha ga ippon arimasu>
+8 手 <te>|わたしの手は冷たいです <watashi no te wa tsumetai desu>
+9 足 <ashi>|彼の足は大きいです <kare no ashi wa ōkii desu>|足 (pie) y 脚 (pierna) suenan igual: ashi.
+10 脚/足 <ashi>|脚が疲れています <ashi ga tsukarete imasu>|足 (pie) y 脚 (pierna) suenan igual: ashi.
+11 腕 <ude>|彼の腕は強いです <kare no ude wa tsuyoi desu>
+12 背中 <senaka>|彼の背中は強いです <kare no senaka wa tsuyoi desu>
+13 胃/お腹 <i>|[胃]の調子が悪いです <i no chōshi ga warui desu>
+14 心/心臓 <kokoro>|優しい心を持っています <yasashii kokoro o motte imasu>|心 son los sentimientos; 心臓 (shinzō), el órgano.
+15 髪/髪の毛 <kami>|彼女の髪は長いです <kanojo no kami wa nagai desu>
+16 医者/お医者さん <isha>|医者が必要です <isha ga hitsuyō desu>
+17 薬局 <yakkyoku>|薬局は開いています <yakkyoku wa aite imasu>
+18 薬 <kusuri>|薬は高いです <kusuri wa takai desu>
+19 病気 <byōki>|男の子は病気です <otoko no ko wa byōki desu>
+20 痛み <itami>|痛みは強いです <itami wa tsuyoi desu>
+21 熱 <netsu>|熱があります <netsu ga arimasu>
+22 助け/手伝い <tasuke>|助けが必要です <tasuke ga hitsuyō desu>
+23 健康的/健康/体にいい <kenkōteki>|果物は健康的です <kudamono wa kenkōteki desu>
+24 飲む <nomu>|毎日薬を[飲みます] <mainichi kusuri o nomimasu>|En japonés, las medicinas «se beben».
+25 頭が痛いです/頭が痛い <atama ga itai desu>
+26 気分が悪いです/気分が良くないです/具合が悪いです/調子が悪いです <kibun ga warui desu>
+27 医者が必要です/お医者さんが必要です <isha ga hitsuyō desu>
+28 薬局はどこですか？/薬局はどこにありますか？ <yakkyoku wa doko desu ka?>
+29 卵アレルギーです/卵のアレルギーがあります/卵アレルギーがあります <tamago arerugī desu>
+30 お大事に！/お大事に <o-daiji ni!>
+S レオは病気
+s 今日、レオは仕事に行きません。 <kyō, Reo wa shigoto ni ikimasen.>
+s 病気で、熱があります。 <byōki de, netsu ga arimasu.>
+s アナは薬局に行きます。 <Ana wa yakkyoku ni ikimasu.>
+s 薬を買って、温かいスープを作ります。 <kusuri o katte, atatakai sūpu o tsukurimasu.>
+s 夜、レオは少し元気です。 <yoru, Reo wa sukoshi genki desu.>
+# 18
+T A los profesores y médicos se les llama «先生» (sensei), también detrás del nombre: 田中先生.
+1 先生/教師 <sensei>|先生は感じがいいです <sensei wa kanji ga ii desu>
+2 授業/クラス <jugyō>|授業は今始まります <jugyō wa ima hajimarimasu>
+3 オフィス/事務所 <ofisu>|オフィスは近いです <ofisu wa chikai desu>
+4 会社 <kaisha>|会社は大きいです <kaisha wa ōkii desu>
+5 上司/ボス <jōshi>|わたしの上司は若いです <watashi no jōshi wa wakai desu>
+6 同僚 <dōryō>|わたしの同僚は感じがいいです <watashi no dōryō wa kanji ga ii desu>
+7 会議/ミーティング <kaigi>|会議は長いです <kaigi wa nagai desu>
+8 質問 <shitsumon>|質問があります <shitsumon ga arimasu>
+9 答え/返事 <kotae>|答えは簡単です <kotae wa kantan desu>
+10 単語/言葉 <tango>|難しい単語です <muzukashii tango desu>
+11 文/文章 <bun>|文は短いです <bun wa mijikai desu>
+12 紙 <kami>|紙は白いです <kami wa shiroi desu>
+13 ボールペン/ペン <bōrupen>|ボールペンが必要です <bōrupen ga hitsuyō desu>
+14 試験/テスト <shiken>|試験は明日です <shiken wa ashita desu>
+15 習う/学ぶ <narau>|言語を[習います] <gengo o naraimasu>
+16 わかる/分かる/理解する <wakaru>|質問が[わかります] <shitsumon ga wakarimasu>
+17 知る/知っている <shiru>|それを[知りません] <sore o shirimasen>
+18 聞く/質問する <kiku>|先生に[聞きます] <sensei ni kikimasu>|«Kiku» es escuchar y también preguntar.
+19 答える/返事する <kotaeru>|彼女は速く[答えます] <kanojo wa hayaku kotaemasu>
+20 手伝う/助ける <tetsudau>|母を[手伝います] <haha o tetsudaimasu>
+21 感じがいい/優しい <kanji ga ii>|わたしの上司は感じがいいです <watashi no jōshi wa kanji ga ii desu>
+22 大切/重要/大事 <taisetsu>|会議は大切です <kaigi wa taisetsu desu>
+23 忙しい <isogashii>|今日は忙しいです <kyō wa isogashii desu>
+24 間違い/ミス <machigai>|ここに間違いがあります <koko ni machigai ga arimasu>
+25 お仕事は何ですか？/仕事は何ですか？/お仕事は何をしていますか？ <o-shigoto wa nan desu ka?>
+26 教師です/先生です/私は教師です <kyōshi desu>
+27 質問があります <shitsumon ga arimasu>
+28 この単語はどういう意味ですか？/この言葉はどういう意味ですか？/この単語の意味は何ですか？ <kono tango wa dō iu imi desu ka?>
+29 「ありがとう」は何と言いますか？/「ありがとう」はどう言いますか？ <"arigatō" wa nan to iimasu ka?>
+30 知りません/わかりません/分かりません <shirimasen>
+S 試験
+s 明日、アナは大切な試験があります。 <ashita, Ana wa taisetsu na shiken ga arimasu.>
+s 家で勉強して、疲れています。 <ie de benkyō shite, tsukarete imasu.>
+s 一つの単語がわかりません。 <hitotsu no tango ga wakarimasen.>
+s レオに聞きますが、彼は知りません。 <Reo ni kikimasu ga, kare wa shirimasen.>
+s 先生は感じがよくて、アナを手伝います。 <sensei wa kanji ga yokute, Ana o tetsudaimasu.>
+# 19
+T Para unir adjetivos: -い pasa a -くて (若くて = joven y…) y los demás llevan で (静かで = tranquilo y…).
+1 人々/人 <hitobito>|ここの人々は感じがいいです <koko no hitobito wa kanji ga ii desu>
+2 隣人/隣の人/近所の人 <rinjin>|わたしの隣人はうるさいです <watashi no rinjin wa urusai desu>
+3 かっこいい/ハンサム <kakkoii>|あなたのお兄さんはかっこいいです <anata no onīsan wa kakkoii desu>
+4 醜い/不細工 <minikui>|醜い犬ですが、優しいです <minikui inu desu ga, yasashii desu>
+5 やせた/細い/痩せた <yaseta>|[やせた]猫です <yaseta neko desu>||Es un gato delgado
+6 悲しい <kanashii>|女の子は悲しいです <onna no ko wa kanashii desu>
+7 怒った/怒っている <okotta>|上司は[怒っています] <jōshi wa okotte imasu>
+8 親切/優しい <shinsetsu>|隣の女の人は親切です <tonari no onna no hito wa shinsetsu desu>
+9 頭がいい/賢い <atama ga ii>|頭がいい女の子です <atama ga ii onna no ko desu>
+10 恥ずかしがり屋/内気 <hazukashigariya>|男の子は恥ずかしがり屋です <otoko no ko wa hazukashigariya desu>
+11 お金持ち/金持ち <o-kanemochi>|男の人はお金持ちです <otoko no hito wa o-kanemochi desu>
+12 貧しい/貧乏 <mazushii>|家族は貧しいです <kazoku wa mazushii desu>
+13 同じ <onaji>|同じ通りに住んでいます <onaji tōri ni sunde imasu>
+14 違う/異なる <chigau>|兄は[違います] <ani wa chigaimasu>
+15 知っている/知る <shitte iru>|あなたの妹さんを[知っています] <anata no imōto-san o shitte imasu>
+16 会う <au>|今日、友達に[会います] <kyō, tomodachi ni aimasu>
+17 笑う <warau>|赤ちゃんが[笑います] <akachan ga waraimasu>
+18 泣く <naku>|男の子が[泣きます] <otoko no ko ga nakimasu>
+19 考える/思う <kangaeru>|あなたのことを[考えています] <anata no koto o kangaete imasu>
+20 信じる <shinjiru>|友達を[信じます] <tomodachi o shinjimasu>
+21 人生/命/生活 <jinsei>|人生は美しいです <jinsei wa utsukushii desu>
+22 年齢/年 <nenrei>|わたしたちは同じ年齢です <watashitachi wa onaji nenrei desu>
+23 たくさんの/多くの <takusan no>|たくさんの友達がいます <takusan no tomodachi ga imasu>
+24 いくつかの <ikutsuka no>|いくつかの店は開いています <ikutsuka no mise wa aite imasu>
+25 彼はどんな人ですか？/どんな人ですか？ <kare wa donna hito desu ka?>
+26 とても感じがいいです/とても優しいです/彼はとても感じがいいです <totemo kanji ga ii desu>
+27 大丈夫ですか？/大丈夫？ <daijōbu desu ka?>
+28 心配しないで/心配しないでください <shinpai shinaide>
+29 おめでとう！/おめでとうございます！ <omedetō!>
+30 お誕生日おめでとう！/誕生日おめでとう！/お誕生日おめでとうございます！ <o-tanjōbi omedetō!>
+S 新しい隣人
+s アナには新しい隣人がいます。 <Ana ni wa atarashii rinjin ga imasu.>
+s 彼は背が高くて、若くて、少し恥ずかしがり屋です。 <kare wa se ga takakute, wakakute, sukoshi hazukashigariya desu.>
+s 醜いですが、とても優しい犬を飼っています。 <minikui desu ga, totemo yasashii inu o katte imasu.>
+s 今日、アナは彼と話します。 <kyō, Ana wa kare to hanashimasu.>
+s 二人は同じ年齢で、たくさん笑います。 <futari wa onaji nenrei de, takusan waraimasu.>
+# 20
+T «Quiero hacer» es -たい: 行きたい (ikitai) quiero ir. «Tengo la intención» es つもりです (tsumori desu).
+1 計画/予定/プラン <keikaku>|計画があります <keikaku ga arimasu>
+2 考え/アイデア <kangae>|いい考えです <ii kangae desu>
+3 電話する/電話をかける <denwa suru>|母に[電話します] <haha ni denwa shimasu>
+4 メッセージ <messēji>|メッセージを書きます <messēji o kakimasu>
+5 招待する/誘う <shōtai suru>|友達を[招待します] <tomodachi o shōtai shimasu>
+6 訪れる/訪問する <otozureru>|博物館を[訪れます] <hakubutsukan o otozuremasu>
+7 持ってくる/持って来る <motte kuru>|デザートを[持ってきます] <dezāto o motte kimasu>
+8 あげる <ageru>|彼に本を[あげます] <kare ni hon o agemasu>
+9 もらう/受け取る <morau>|手紙を[もらいます] <tegami o moraimasu>
+10 プレゼント/贈り物 <purezento>|プレゼントはあなたにです <purezento wa anata ni desu>
+11 誕生日 <tanjōbi>|今日はわたしの誕生日です <kyō wa watashi no tanjōbi desu>
+12 暇/空いている/ひま <hima>|明日は暇です <ashita wa hima desu>
+13 準備ができた/用意ができた <junbi ga dekita>|晩ご飯の[準備ができました] <bangohan no junbi ga dekimashita>
+14 なければならない/ないといけない <nakereba naranai>|今日、勉強し[なければなりません] <kyō, benkyō shinakereba narimasen>|Se pega al verbo: shinakereba naranai = hay que hacer.
+15 忘れる <wasureru>|よく鍵を[忘れます] <yoku kagi o wasuremasu>
+16 覚えている/思い出す/覚える <oboete iru>|あなたの名前を[覚えています] <anata no namae o oboete imasu>
+17 コンサート/ライブ <konsāto>|コンサートは八時に始まります <konsāto wa hachi-ji ni hajimarimasu>
+18 チケット/入場券 <chiketto>|チケットが二枚あります <chiketto ga ni-mai arimasu>
+19 来週 <raishū>|来週、旅行します <raishū, ryokō shimasu>
+20 今夜/今晩 <kon'ya>|今夜、映画館に行きます <kon'ya, eigakan ni ikimasu>
+21 もう/すでに <mō>|もうここにいます <mō koko ni imasu>
+22 まだ <mada>|まだ家にいます <mada ie ni imasu>
+23 だけ/しか/ただ <dake>|五分[だけ]あります <go-fun dake arimasu>
+24 ほとんど/ほぼ <hotondo>|ほとんど準備ができました <hotondo junbi ga dekimashita>
+25 明日は暇ですか？/明日暇ですか？/明日は空いていますか？/明日暇？ <ashita wa hima desu ka?>
+26 何時に会いますか？/何時に会いましょうか？/何時に待ち合わせしますか？ <nan-ji ni aimasu ka?>
+27 電話してください/電話して/電話してね <denwa shite kudasai>
+28 八時に会いましょう/8時に会いましょう/八時に会おう <hachi-ji ni aimashō>
+29 両親を訪ねるつもりです/両親に会いに行きます/両親を訪ねます <ryōshin o tazuneru tsumori desu>
+30 遅れます、すみません/遅れてすみません/すみません、遅れます/遅れます、ごめんなさい <okuremasu, sumimasen>
+S レオの誕生日
+s 明日はレオの誕生日です。 <ashita wa Reo no tanjōbi desu.>
+s アナは計画があって、彼の友達に電話します。 <Ana wa keikaku ga atte, kare no tomodachi ni denwa shimasu.>
+s コンサートのチケットが二枚あります。 <konsāto no chiketto ga ni-mai arimasu.>
+s レオはプレゼントをもらって、とても幸せです。 <Reo wa purezento o moratte, totemo shiawase desu.>
+s コンサートは八時に始まりますが、レオは遅れます。 <konsāto wa hachi-ji ni hajimarimasu ga, Reo wa okuremasu.>
+# S
+1 こんにちは <konnichiwa>
+2 さようなら/じゃあね <sayōnara>
+3 はい <hai>
+4 いいえ <iie>
+5 お願いします <onegai shimasu>
+6 ありがとうございます/ありがとう <arigatō gozaimasu>
+7 どういたしまして <dō itashimashite>
+8 すみません/ごめんなさい <sumimasen>
+9 この言語は上手に話せません/この言語はあまり話せません <kono gengo wa jōzu ni hanasemasen>
+10 英語を話しますか？/英語が話せますか？/英語を話せますか？ <eigo o hanashimasu ka?>
+11 スペイン語を話しますか？/スペイン語が話せますか？/スペイン語を話せますか？ <Supein-go o hanashimasu ka?>
+12 何もわかりません/全然わかりません/何も分かりません <nanimo wakarimasen>
+13 もっとゆっくり話してもらえますか？/もっとゆっくり話してください/ゆっくり話してもらえますか？ <motto yukkuri hanashite moraemasu ka?>
+14 書いてもらえますか？/書いてください/書いてくれますか？ <kaite moraemasu ka?>
+15 もう一度お願いします/もう一度言ってください/もう一度言ってもらえますか？ <mō ichido onegai shimasu>
+16 これは何ですか？ <kore wa nan desu ka?>
+17 いいです/大丈夫です/わかりました <ii desu>
+18 問題ありません/大丈夫です/問題ないです <mondai arimasen>
+19 駅はどこですか？ <eki wa doko desu ka?>
+20 ホテルはどこですか？ <hoteru wa doko desu ka?>
+21 空港はどこですか？ <kūkō wa doko desu ka?>
+22 ATMはどこですか？/ATMはどこにありますか？ <ētīemu wa doko desu ka?>
+23 地図で教えてもらえますか？/地図で見せてもらえますか？/地図で教えてください <chizu de oshiete moraemasu ka?>
+24 左に/左へ/左です <hidari ni>
+25 右に/右へ/右です <migi ni>
+26 まっすぐ/ずっとまっすぐ <massugu>
+27 近いですか？/近くですか？ <chikai desu ka?>
+28 歩いて行けますか？ <aruite ikemasu ka?>
+29 道に迷いました/迷いました <michi ni mayoimashita>
+30 この電車は中心街に行きますか？/この電車は市内に行きますか？ <kono densha wa chūshingai ni ikimasu ka?>
+31 切符はいくらですか？ <kippu wa ikura desu ka?>
+32 往復切符を一枚/往復切符/往復切符を一枚ください <ōfuku kippu o ichimai>
+33 何番線から出ますか？/何番線ですか？ <nan-ban-sen kara demasu ka?>
+34 次の駅はどこですか？/次の停留所はどこですか？/次の駅は何ですか？ <tsugi no eki wa doko desu ka?>
+35 この住所までお願いします/この住所に行ってください <kono jūsho made onegai shimasu>
+36 タクシーを呼んでもらえますか？/タクシーを呼んでください <takushī o yonde moraemasu ka?>
+37 車を借りたいです/レンタカーを借りたいです <kuruma o karitai desu>
+38 電車に乗り遅れました <densha ni noriokuremashita>
+39 二人用のテーブル/二人です/二名です <futari-yō no tēburu>
+40 英語のメニューはありますか？ <eigo no menyū wa arimasu ka?>
+41 これが欲しいです/これをください/これをお願いします <kore ga hoshii desu>
+42 水をお願いします/お水をください/水をください <mizu o onegai shimasu>
+43 ビールをお願いします/ビールを一つお願いします/ビールをください <bīru o onegai shimasu>
+44 カフェオレをお願いします/カフェラテをお願いします/カフェオレをください <kafeore o onegai shimasu>
+45 肉なしでお願いします/肉抜きでお願いします <niku nashi de onegai shimasu>
+46 ナッツは入っていますか？ <nattsu wa haitte imasu ka?>
+47 アレルギーがあります <arerugī ga arimasu>
+48 辛いですか？ <karai desu ka?>
+49 とてもおいしいです/おいしいです <totemo oishii desu>
+50 おいしい店はどこですか？/どこでおいしいものが食べられますか？ <oishii mise wa doko desu ka?>
+51 お会計/お勘定/お会計お願いします <o-kaikei>
+52 持ち帰りで/持ち帰りでお願いします/テイクアウトで <mochikaeri de>
+53 値段はいくらですか？/いくらですか？ <nedan wa ikura desu ka?>
+54 カードは使えますか？/カードで払えますか？ <kādo wa tsukaemasu ka?>
+55 現金しかありません/現金だけです <genkin shika arimasen>
+56 とても高いです/高いです <totemo takai desu>
+57 もっと大きいサイズはありますか？/大きいサイズはありますか？ <motto ōkii saizu wa arimasu ka?>
+58 もっと小さいサイズはありますか？/小さいサイズはありますか？ <motto chiisai saizu wa arimasu ka?>
+59 これを買いたいです <kore o kaitai desu>
+60 レシートをもらえますか？/レシートをください/領収書をください <reshīto o moraemasu ka?>
+61 何時に閉まりますか？/何時に閉店しますか？ <nan-ji ni shimarimasu ka?>
+62 今日は開いていますか？/今日は営業していますか？ <kyō wa aite imasu ka?>
+63 これを返品したいです <kore o henpin shitai desu>
+64 見ているだけです、ありがとう/見てるだけです、ありがとう <mite iru dake desu, arigatō>
+65 部屋を予約しました <heya o yoyaku shimashita>
+66 空いている部屋はありますか？/空き部屋はありますか？ <aite iru heya wa arimasu ka?>
+67 一泊いくらですか？ <ippaku ikura desu ka?>
+68 朝ご飯は何時ですか？/朝食は何時ですか？ <asagohan wa nan-ji desu ka?>
+69 Wi-Fiはありますか？/ワイファイはありますか？ <waifai wa arimasu ka?>
+70 スーツケースをここに置いてもいいですか？/荷物をここに置いてもいいですか？ <sūtsukēsu o koko ni oite mo ii desu ka?>
+71 部屋が汚いです/部屋は汚いです <heya ga kitanai desu>
+72 お湯が出ません/お湯がありません <oyu ga demasen>
+73 エアコンが動きません/エアコンが壊れています <eakon ga ugokimasen>
+74 鍵をなくしました <kagi o nakushimashita>
+75 チェックアウトは何時ですか？ <chekkuauto wa nan-ji desu ka?>
+76 助けて！/助けてください！ <tasukete!>
+77 警察を呼んでください！/警察を呼んで！ <keisatsu o yonde kudasai!>
+78 救急車を呼んでください！/救急車を呼んで！ <kyūkyūsha o yonde kudasai!>
+79 緊急です/緊急事態です <kinkyū desu>
+80 盗まれました/泥棒に遭いました <nusumaremashita>
+81 パスポートをなくしました <pasupōto o nakushimashita>
+82 携帯をなくしました/電話をなくしました/スマホをなくしました <keitai o nakushimashita>
+83 病気です/具合が悪いです <byōki desu>
+84 ここが痛いです/ここが痛い <koko ga itai desu>
+85 病院に行きたいです/病院が必要です <byōin ni ikitai desu>
+86 この薬が必要です <kono kusuri ga hitsuyō desu>
+87 気をつけて！/危ない！/危ないです！ <ki o tsukete!>
+88 放っておいてください！/ほっといてください！/やめてください！ <hōtte oite kudasai!>
+89 大使館はどこですか？ <taishikan wa doko desu ka?>
+90 お名前は何ですか？/お名前は？ <o-namae wa nan desu ka?>
+91 アナと申します/アナです/私の名前はアナです <Ana to mōshimasu>
+92 お会いできてうれしいです/はじめまして <o-ai dekite ureshii desu>
+93 休暇でここに来ました/観光で来ました/休暇で来ています <kyūka de koko ni kimashita>
+94 ここは初めてです/ここに来るのは初めてです <koko wa hajimete desu>
+95 この国が大好きです/この国がとても好きです <kono kuni ga daisuki desu>
+96 写真を撮ってもらえますか？/写真を撮ってください <shashin o totte moraemasu ka?>
+97 おすすめの場所はどこですか？/どこがおすすめですか？ <osusume no basho wa doko desu ka?>
+98 乾杯！ <kanpai!>
+99 頑張って/がんばって/幸運を祈ります <ganbatte>
+100 またね！/また近いうちに！/ではまた！ <mata ne!>

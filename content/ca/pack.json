@@ -1,0 +1,9055 @@
+{
+ "lang": "ca",
+ "version": 1,
+ "units": [
+  {
+   "id": "u1",
+   "n": 1,
+   "level": "A1",
+   "title": "Saludos",
+   "emoji": "👋",
+   "tip": "«Bon dia» vale casi todo el día. «Si us plau» es por favor y «gràcies», gracias.",
+   "items": [
+    {
+     "id": "hola",
+     "kind": "word",
+     "text": "hola",
+     "es": "hola",
+     "emoji": "👋",
+     "ex": "Hola, Ana",
+     "exEs": "Hola, Ana",
+     "cloze": "Hola"
+    },
+    {
+     "id": "adiós",
+     "kind": "word",
+     "text": "adeu",
+     "es": "adiós",
+     "alt": [
+      "adéu-siau"
+     ],
+     "emoji": "👋",
+     "ex": "Adeu, Leo",
+     "exEs": "Adiós, Leo",
+     "cloze": "Adeu"
+    },
+    {
+     "id": "sí",
+     "kind": "word",
+     "text": "sí",
+     "es": "sí",
+     "emoji": "✅",
+     "ex": "Sí, gràcies",
+     "exEs": "Sí, gracias",
+     "cloze": "Sí"
+    },
+    {
+     "id": "no",
+     "kind": "word",
+     "text": "no",
+     "es": "no",
+     "emoji": "❌",
+     "ex": "No, gràcies",
+     "exEs": "No, gracias",
+     "cloze": "No"
+    },
+    {
+     "id": "gracias",
+     "kind": "word",
+     "text": "gràcies",
+     "es": "gracias",
+     "emoji": "🙏",
+     "ex": "Moltes gràcies",
+     "exEs": "Muchas gracias",
+     "cloze": "gràcies"
+    },
+    {
+     "id": "por-favor",
+     "kind": "word",
+     "text": "si us plau",
+     "es": "por favor",
+     "alt": [
+      "sisplau"
+     ],
+     "emoji": "🤲",
+     "ex": "Un cafè, si us plau",
+     "exEs": "Un café, por favor",
+     "cloze": "si us plau"
+    },
+    {
+     "id": "perdón",
+     "kind": "word",
+     "text": "perdó",
+     "es": "perdón",
+     "alt": [
+      "perdona"
+     ],
+     "emoji": "😅",
+     "ex": "Perdó, no ho entenc",
+     "exEs": "Perdón, no entiendo",
+     "cloze": "Perdó"
+    },
+    {
+     "id": "yo",
+     "kind": "word",
+     "text": "jo",
+     "es": "yo",
+     "emoji": "🙋",
+     "note": "Suena como una «sh» con vibración.",
+     "ex": "Jo soc l'Ana",
+     "exEs": "Yo soy Ana",
+     "cloze": "Jo"
+    },
+    {
+     "id": "tú",
+     "kind": "word",
+     "text": "tu",
+     "es": "tú",
+     "emoji": "👉",
+     "ex": "I tu?",
+     "exEs": "¿Y tú?",
+     "cloze": "tu"
+    },
+    {
+     "id": "él",
+     "kind": "word",
+     "text": "ell",
+     "es": "él",
+     "emoji": "👦",
+     "ex": "Ell és en Leo",
+     "exEs": "Él es Leo",
+     "cloze": "Ell"
+    },
+    {
+     "id": "ella",
+     "kind": "word",
+     "text": "ella",
+     "es": "ella",
+     "emoji": "👧",
+     "ex": "Ella és l'Ana",
+     "exEs": "Ella es Ana",
+     "cloze": "Ella"
+    },
+    {
+     "id": "ser",
+     "kind": "word",
+     "text": "ser",
+     "es": "ser",
+     "emoji": "🟰",
+     "ex": "Soc d'Espanya",
+     "exEs": "Soy de España",
+     "cloze": "Soc"
+    },
+    {
+     "id": "el-nombre",
+     "kind": "word",
+     "text": "el nom",
+     "es": "el nombre",
+     "emoji": "🏷️",
+     "gender": "m",
+     "ex": "El meu nom és Leo",
+     "exEs": "Mi nombre es Leo",
+     "cloze": "nom"
+    },
+    {
+     "id": "bien",
+     "kind": "word",
+     "text": "bé",
+     "es": "bien",
+     "emoji": "👍",
+     "ex": "Estic bé",
+     "exEs": "Estoy bien",
+     "cloze": "bé"
+    },
+    {
+     "id": "mal",
+     "kind": "word",
+     "text": "malament",
+     "es": "mal",
+     "emoji": "👎",
+     "ex": "Estic malament",
+     "exEs": "Estoy mal",
+     "cloze": "malament"
+    },
+    {
+     "id": "muy",
+     "kind": "word",
+     "text": "molt",
+     "es": "muy",
+     "emoji": "💯",
+     "ex": "Molt bé, gràcies",
+     "exEs": "Muy bien, gracias",
+     "cloze": "Molt"
+    },
+    {
+     "id": "y",
+     "kind": "word",
+     "text": "i",
+     "es": "y",
+     "emoji": "➕",
+     "ex": "Ana i Leo",
+     "exEs": "Ana y Leo",
+     "cloze": "i"
+    },
+    {
+     "id": "el-señor",
+     "kind": "word",
+     "text": "el senyor",
+     "es": "el señor",
+     "emoji": "👨",
+     "gender": "m",
+     "note": "«ny» suena «ñ».",
+     "ex": "Bon dia, senyor López",
+     "exEs": "Buenos días, señor López",
+     "cloze": "senyor"
+    },
+    {
+     "id": "la-señora",
+     "kind": "word",
+     "text": "la senyora",
+     "es": "la señora",
+     "emoji": "👩",
+     "gender": "f",
+     "note": "«ny» suena «ñ».",
+     "ex": "Bon dia, senyora López",
+     "exEs": "Buenos días, señora López",
+     "cloze": "senyora"
+    },
+    {
+     "id": "el-amigo",
+     "kind": "word",
+     "text": "l'amic",
+     "es": "el amigo",
+     "emoji": "🧑‍🤝‍🧑",
+     "gender": "m",
+     "ex": "En Leo és el meu amic",
+     "exEs": "Leo es mi amigo",
+     "cloze": "amic"
+    },
+    {
+     "id": "mi",
+     "kind": "word",
+     "text": "el meu",
+     "es": "mi",
+     "emoji": "🫶",
+     "gender": "m",
+     "ex": "El meu amic és d'Espanya",
+     "exEs": "Mi amigo es de España",
+     "cloze": "El meu"
+    },
+    {
+     "id": "de-origen",
+     "kind": "word",
+     "text": "de",
+     "es": "de (origen)",
+     "emoji": "📍",
+     "ex": "Soc de Madrid",
+     "exEs": "Soy de Madrid",
+     "cloze": "de"
+    },
+    {
+     "id": "aquí",
+     "kind": "word",
+     "text": "aquí",
+     "es": "aquí",
+     "emoji": "📌",
+     "ex": "Soc aquí",
+     "exEs": "Estoy aquí",
+     "cloze": "aquí"
+    },
+    {
+     "id": "hoy",
+     "kind": "word",
+     "text": "avui",
+     "es": "hoy",
+     "emoji": "📅",
+     "ex": "Avui estic bé",
+     "exEs": "Hoy estoy bien",
+     "cloze": "Avui"
+    },
+    {
+     "id": "f-buenos-días",
+     "kind": "phrase",
+     "text": "Bon dia",
+     "es": "Buenos días"
+    },
+    {
+     "id": "f-buenas-tardes",
+     "kind": "phrase",
+     "text": "Bona tarda",
+     "es": "Buenas tardes"
+    },
+    {
+     "id": "f-buenas-noches-al-despedirse",
+     "kind": "phrase",
+     "text": "Bona nit",
+     "es": "Buenas noches (al despedirse)"
+    },
+    {
+     "id": "f-cómo-estás",
+     "kind": "phrase",
+     "text": "Com estàs?",
+     "es": "¿Cómo estás?",
+     "alt": [
+      "Com està?"
+     ]
+    },
+    {
+     "id": "f-cómo-te-llamas",
+     "kind": "phrase",
+     "text": "Com et dius?",
+     "es": "¿Cómo te llamas?",
+     "alt": [
+      "Com es diu?"
+     ]
+    },
+    {
+     "id": "f-mucho-gusto",
+     "kind": "phrase",
+     "text": "Molt de gust",
+     "es": "Mucho gusto",
+     "alt": [
+      "Encantat",
+      "Encantada"
+     ]
+    }
+   ],
+   "lessons": [
+    [
+     "hola",
+     "adiós",
+     "sí",
+     "no",
+     "gracias",
+     "f-buenos-días"
+    ],
+    [
+     "por-favor",
+     "perdón",
+     "yo",
+     "tú",
+     "él",
+     "f-buenas-tardes"
+    ],
+    [
+     "ella",
+     "ser",
+     "el-nombre",
+     "bien",
+     "mal",
+     "f-buenas-noches-al-despedirse"
+    ],
+    [
+     "muy",
+     "y",
+     "el-señor",
+     "la-señora",
+     "el-amigo",
+     "f-cómo-estás"
+    ],
+    [
+     "mi",
+     "de-origen",
+     "aquí",
+     "hoy",
+     "f-cómo-te-llamas",
+     "f-mucho-gusto"
+    ]
+   ],
+   "story": {
+    "title": "Dos amics",
+    "titleEs": "Dos amigos",
+    "lines": [
+     {
+      "text": "Hola, soc l'Ana.",
+      "es": "Hola, soy Ana."
+     },
+     {
+      "text": "Soc d'Espanya.",
+      "es": "Soy de España."
+     },
+     {
+      "text": "Ell és en Leo.",
+      "es": "Él es Leo."
+     },
+     {
+      "text": "En Leo és el meu amic.",
+      "es": "Leo es mi amigo."
+     },
+     {
+      "text": "Avui estem molt bé.",
+      "es": "Hoy estamos muy bien."
+     }
+    ],
+    "questions": [
+     {
+      "q": "¿De dónde es Ana?",
+      "options": [
+       "De España",
+       "De Italia",
+       "De Francia"
+      ]
+     },
+     {
+      "q": "¿Quién es Leo?",
+      "options": [
+       "Un amigo",
+       "Un profesor",
+       "Un hermano"
+      ]
+     },
+     {
+      "q": "¿Cómo están hoy?",
+      "options": [
+       "Muy bien",
+       "Mal",
+       "Cansados"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "u2",
+   "n": 2,
+   "level": "A1",
+   "title": "Presentarse",
+   "emoji": "🙋",
+   "tip": "Los nombres de persona llevan artículo: «en Leo», «la Maria», «l'Ana».",
+   "items": [
+    {
+     "id": "nosotros",
+     "kind": "word",
+     "text": "nosaltres",
+     "es": "nosotros",
+     "emoji": "👥",
+     "ex": "Nosaltres som amics",
+     "exEs": "Nosotros somos amigos",
+     "cloze": "Nosaltres"
+    },
+    {
+     "id": "ellos",
+     "kind": "word",
+     "text": "ells",
+     "es": "ellos",
+     "emoji": "👨‍👩‍👦",
+     "ex": "Ells són d'aquí",
+     "exEs": "Ellos son de aquí",
+     "cloze": "Ells"
+    },
+    {
+     "id": "el-hombre",
+     "kind": "word",
+     "text": "l'home",
+     "es": "el hombre",
+     "emoji": "👨",
+     "gender": "m",
+     "ex": "L'home és alt",
+     "exEs": "El hombre es alto",
+     "cloze": "L'home"
+    },
+    {
+     "id": "la-mujer",
+     "kind": "word",
+     "text": "la dona",
+     "es": "la mujer",
+     "emoji": "👩",
+     "gender": "f",
+     "ex": "La dona és jove",
+     "exEs": "La mujer es joven",
+     "cloze": "La dona"
+    },
+    {
+     "id": "el-niño",
+     "kind": "word",
+     "text": "el nen",
+     "es": "el niño",
+     "emoji": "👦",
+     "gender": "m",
+     "ex": "El nen és petit",
+     "exEs": "El niño es pequeño",
+     "cloze": "El nen"
+    },
+    {
+     "id": "la-niña",
+     "kind": "word",
+     "text": "la nena",
+     "es": "la niña",
+     "emoji": "👧",
+     "gender": "f",
+     "ex": "La nena és petita",
+     "exEs": "La niña es pequeña",
+     "cloze": "La nena"
+    },
+    {
+     "id": "la-persona",
+     "kind": "word",
+     "text": "la persona",
+     "es": "la persona",
+     "emoji": "🧍",
+     "gender": "f",
+     "ex": "És una bona persona",
+     "exEs": "Ella es una buena persona",
+     "cloze": "persona"
+    },
+    {
+     "id": "vivir",
+     "kind": "word",
+     "text": "viure",
+     "es": "vivir",
+     "emoji": "🏡",
+     "ex": "Visc a Madrid",
+     "exEs": "Vivo en Madrid",
+     "cloze": "Visc"
+    },
+    {
+     "id": "en-lugar",
+     "kind": "word",
+     "text": "a",
+     "es": "en (lugar)",
+     "emoji": "📍",
+     "ex": "Soc a Madrid",
+     "exEs": "Estoy en Madrid",
+     "cloze": "a"
+    },
+    {
+     "id": "hablar",
+     "kind": "word",
+     "text": "parlar",
+     "es": "hablar",
+     "emoji": "💬",
+     "ex": "Parlo espanyol",
+     "exEs": "Hablo español",
+     "cloze": "Parlo"
+    },
+    {
+     "id": "el-idioma",
+     "kind": "word",
+     "text": "la llengua",
+     "es": "el idioma",
+     "alt": [
+      "l'idioma"
+     ],
+     "emoji": "🗣️",
+     "gender": "f",
+     "ex": "És una llengua fàcil",
+     "exEs": "Es un idioma fácil",
+     "cloze": "llengua"
+    },
+    {
+     "id": "un-poco",
+     "kind": "word",
+     "text": "una mica",
+     "es": "un poco",
+     "emoji": "🤏",
+     "ex": "Parlo una mica",
+     "exEs": "Hablo un poco",
+     "cloze": "una mica"
+    },
+    {
+     "id": "el-país",
+     "kind": "word",
+     "text": "el país",
+     "es": "el país",
+     "emoji": "🗺️",
+     "gender": "m",
+     "ex": "És un país gran",
+     "exEs": "Es un país grande",
+     "cloze": "país"
+    },
+    {
+     "id": "la-ciudad",
+     "kind": "word",
+     "text": "la ciutat",
+     "es": "la ciudad",
+     "emoji": "🏙️",
+     "gender": "f",
+     "ex": "És una ciutat bonica",
+     "exEs": "Es una ciudad bonita",
+     "cloze": "ciutat"
+    },
+    {
+     "id": "grande",
+     "kind": "word",
+     "text": "gran",
+     "es": "grande",
+     "emoji": "🐘",
+     "ex": "La ciutat és gran",
+     "exEs": "La ciudad es grande",
+     "cloze": "gran"
+    },
+    {
+     "id": "pequeño",
+     "kind": "word",
+     "text": "petit",
+     "es": "pequeño",
+     "emoji": "🐭",
+     "ex": "El país és petit",
+     "exEs": "El país es pequeño",
+     "cloze": "petit"
+    },
+    {
+     "id": "nuevo",
+     "kind": "word",
+     "text": "nou",
+     "es": "nuevo",
+     "emoji": "✨",
+     "ex": "El meu amic és nou aquí",
+     "exEs": "Mi amigo es nuevo aquí",
+     "cloze": "nou"
+    },
+    {
+     "id": "también",
+     "kind": "word",
+     "text": "també",
+     "es": "también",
+     "emoji": "➕",
+     "ex": "Jo també",
+     "exEs": "Yo también",
+     "cloze": "també"
+    },
+    {
+     "id": "pero",
+     "kind": "word",
+     "text": "però",
+     "es": "pero",
+     "emoji": "↔️",
+     "ex": "És petit, però bonic",
+     "exEs": "Es pequeño, pero bonito",
+     "cloze": "però"
+    },
+    {
+     "id": "joven",
+     "kind": "word",
+     "text": "jove",
+     "es": "joven",
+     "emoji": "🧒",
+     "note": "Suena como una «sh» con vibración.",
+     "ex": "El meu amic és jove",
+     "exEs": "Mi amigo es joven",
+     "cloze": "jove"
+    },
+    {
+     "id": "viejo",
+     "kind": "word",
+     "text": "vell",
+     "es": "viejo",
+     "emoji": "👴",
+     "ex": "L'home és vell",
+     "exEs": "El hombre es viejo",
+     "cloze": "vell"
+    },
+    {
+     "id": "tu",
+     "kind": "word",
+     "text": "el teu",
+     "es": "tu",
+     "emoji": "👉",
+     "gender": "m",
+     "ex": "És el teu amic?",
+     "exEs": "¿Es tu amigo?",
+     "cloze": "el teu"
+    },
+    {
+     "id": "bonito",
+     "kind": "word",
+     "text": "bonic",
+     "es": "bonito",
+     "emoji": "🌸",
+     "ex": "Madrid és bonic",
+     "exEs": "Madrid es bonito",
+     "cloze": "bonic"
+    },
+    {
+     "id": "el-estudiante",
+     "kind": "word",
+     "text": "l'estudiant",
+     "es": "el estudiante",
+     "emoji": "🎓",
+     "gender": "m",
+     "ex": "Soc estudiant",
+     "exEs": "Soy estudiante",
+     "cloze": "estudiant"
+    },
+    {
+     "id": "f-de-dónde-eres",
+     "kind": "phrase",
+     "text": "D'on ets?",
+     "es": "¿De dónde eres?"
+    },
+    {
+     "id": "f-soy-de-españa",
+     "kind": "phrase",
+     "text": "Soc d'Espanya",
+     "es": "Soy de España",
+     "note": "«ny» suena «ñ»."
+    },
+    {
+     "id": "f-hablas-español",
+     "kind": "phrase",
+     "text": "Parles espanyol?",
+     "es": "¿Hablas español?",
+     "alt": [
+      "Parla espanyol?"
+     ],
+     "note": "«ny» suena «ñ»."
+    },
+    {
+     "id": "f-no-entiendo",
+     "kind": "phrase",
+     "text": "No ho entenc",
+     "es": "No entiendo",
+     "alt": [
+      "No entenc"
+     ]
+    },
+    {
+     "id": "f-dónde-vives",
+     "kind": "phrase",
+     "text": "On vius?",
+     "es": "¿Dónde vives?",
+     "alt": [
+      "On viu?"
+     ]
+    },
+    {
+     "id": "f-estoy-aprendiendo",
+     "kind": "phrase",
+     "text": "Estic aprenent",
+     "es": "Estoy aprendiendo",
+     "alt": [
+      "N'estic aprenent"
+     ]
+    }
+   ],
+   "lessons": [
+    [
+     "nosotros",
+     "ellos",
+     "el-hombre",
+     "la-mujer",
+     "el-niño",
+     "f-de-dónde-eres"
+    ],
+    [
+     "la-niña",
+     "la-persona",
+     "vivir",
+     "en-lugar",
+     "hablar",
+     "f-soy-de-españa"
+    ],
+    [
+     "el-idioma",
+     "un-poco",
+     "el-país",
+     "la-ciudad",
+     "grande",
+     "f-hablas-español"
+    ],
+    [
+     "pequeño",
+     "nuevo",
+     "también",
+     "pero",
+     "joven",
+     "f-no-entiendo"
+    ],
+    [
+     "viejo",
+     "tu",
+     "bonito",
+     "el-estudiante",
+     "f-dónde-vives",
+     "f-estoy-aprendiendo"
+    ]
+   ],
+   "story": {
+    "title": "La nova estudiant",
+    "titleEs": "La nueva estudiante",
+    "lines": [
+     {
+      "text": "L'Ana és una nova estudiant.",
+      "es": "Ana es una nueva estudiante."
+     },
+     {
+      "text": "Viu en una ciutat gran.",
+      "es": "Vive en una ciudad grande."
+     },
+     {
+      "text": "Parla espanyol i una mica d'anglès.",
+      "es": "Habla español y un poco de inglés."
+     },
+     {
+      "text": "La ciutat és vella, però bonica.",
+      "es": "La ciudad es vieja, pero bonita."
+     },
+     {
+      "text": "En Leo també viu aquí.",
+      "es": "Leo también vive aquí."
+     }
+    ],
+    "questions": [
+     {
+      "q": "¿Qué es Ana?",
+      "options": [
+       "Estudiante",
+       "Médica",
+       "Cocinera"
+      ]
+     },
+     {
+      "q": "¿Cómo es la ciudad?",
+      "options": [
+       "Grande y bonita",
+       "Pequeña y fea",
+       "Nueva y pequeña"
+      ]
+     },
+     {
+      "q": "¿Quién vive también allí?",
+      "options": [
+       "Leo",
+       "La señora López",
+       "Un niño"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "u3",
+   "n": 3,
+   "level": "A1",
+   "title": "Números",
+   "emoji": "🔢",
+   "tip": "«Uno» y «dos» cambian con el género: «un / una», «dos / dues»: «dos nens», «dues nenes».",
+   "items": [
+    {
+     "id": "uno",
+     "kind": "word",
+     "text": "un",
+     "es": "uno",
+     "emoji": "1️⃣",
+     "ex": "Un, si us plau",
+     "exEs": "Uno, por favor",
+     "cloze": "Un"
+    },
+    {
+     "id": "dos",
+     "kind": "word",
+     "text": "dos",
+     "es": "dos",
+     "emoji": "2️⃣",
+     "ex": "Dos cafès, si us plau",
+     "exEs": "Dos cafés, por favor",
+     "cloze": "Dos"
+    },
+    {
+     "id": "tres",
+     "kind": "word",
+     "text": "tres",
+     "es": "tres",
+     "emoji": "3️⃣",
+     "ex": "Tinc tres amics",
+     "exEs": "Tengo tres amigos",
+     "cloze": "tres"
+    },
+    {
+     "id": "cuatro",
+     "kind": "word",
+     "text": "quatre",
+     "es": "cuatro",
+     "emoji": "4️⃣",
+     "ex": "Som quatre persones",
+     "exEs": "Somos cuatro personas",
+     "cloze": "quatre"
+    },
+    {
+     "id": "cinco",
+     "kind": "word",
+     "text": "cinc",
+     "es": "cinco",
+     "emoji": "5️⃣",
+     "ex": "Tinc cinc euros",
+     "exEs": "Tengo cinco euros",
+     "cloze": "cinc"
+    },
+    {
+     "id": "seis",
+     "kind": "word",
+     "text": "sis",
+     "es": "seis",
+     "emoji": "6️⃣",
+     "ex": "El nen té sis anys",
+     "exEs": "El niño tiene seis años",
+     "cloze": "sis"
+    },
+    {
+     "id": "siete",
+     "kind": "word",
+     "text": "set",
+     "es": "siete",
+     "emoji": "7️⃣",
+     "ex": "Set dies",
+     "exEs": "Siete días",
+     "cloze": "Set"
+    },
+    {
+     "id": "ocho",
+     "kind": "word",
+     "text": "vuit",
+     "es": "ocho",
+     "emoji": "8️⃣",
+     "ex": "La nena té vuit anys",
+     "exEs": "La niña tiene ocho años",
+     "cloze": "vuit"
+    },
+    {
+     "id": "nueve",
+     "kind": "word",
+     "text": "nou",
+     "es": "nueve",
+     "emoji": "9️⃣",
+     "ex": "Nou persones són aquí",
+     "exEs": "Nueve personas están aquí",
+     "cloze": "Nou"
+    },
+    {
+     "id": "diez",
+     "kind": "word",
+     "text": "deu",
+     "es": "diez",
+     "emoji": "🔟",
+     "ex": "Tinc deu euros",
+     "exEs": "Tengo diez euros",
+     "cloze": "deu"
+    },
+    {
+     "id": "once",
+     "kind": "word",
+     "text": "onze",
+     "es": "once",
+     "emoji": "🕚",
+     "ex": "Onze estudiants",
+     "exEs": "Once estudiantes",
+     "cloze": "Onze"
+    },
+    {
+     "id": "doce",
+     "kind": "word",
+     "text": "dotze",
+     "es": "doce",
+     "emoji": "🕛",
+     "ex": "Dotze mesos",
+     "exEs": "Doce meses",
+     "cloze": "Dotze"
+    },
+    {
+     "id": "veinte",
+     "kind": "word",
+     "text": "vint",
+     "es": "veinte",
+     "emoji": "🔢",
+     "ex": "Tinc vint anys",
+     "exEs": "Tengo veinte años",
+     "cloze": "vint"
+    },
+    {
+     "id": "cien",
+     "kind": "word",
+     "text": "cent",
+     "es": "cien",
+     "emoji": "💯",
+     "ex": "Cent persones viuen aquí",
+     "exEs": "Cien personas viven aquí",
+     "cloze": "Cent"
+    },
+    {
+     "id": "mil",
+     "kind": "word",
+     "text": "mil",
+     "es": "mil",
+     "emoji": "🔢",
+     "ex": "Mil gràcies",
+     "exEs": "Mil gracias",
+     "cloze": "Mil"
+    },
+    {
+     "id": "tener",
+     "kind": "word",
+     "text": "tenir",
+     "es": "tener",
+     "emoji": "🤲",
+     "ex": "Tinc dos amics",
+     "exEs": "Tengo dos amigos",
+     "cloze": "Tinc"
+    },
+    {
+     "id": "el-año",
+     "kind": "word",
+     "text": "l'any",
+     "es": "el año",
+     "emoji": "🗓️",
+     "gender": "m",
+     "note": "«ny» suena «ñ».",
+     "ex": "Visc aquí des de fa un any",
+     "exEs": "Vivo aquí un año",
+     "cloze": "any"
+    },
+    {
+     "id": "el-número",
+     "kind": "word",
+     "text": "el número",
+     "es": "el número",
+     "emoji": "#️⃣",
+     "gender": "m",
+     "ex": "És un número gran",
+     "exEs": "Es un número grande",
+     "cloze": "número"
+    },
+    {
+     "id": "el-teléfono",
+     "kind": "word",
+     "text": "el telèfon",
+     "es": "el teléfono",
+     "emoji": "☎️",
+     "gender": "m",
+     "ex": "Tinc un telèfon nou",
+     "exEs": "Tengo un teléfono nuevo",
+     "cloze": "telèfon"
+    },
+    {
+     "id": "cuántos",
+     "kind": "word",
+     "text": "quants",
+     "es": "cuántos",
+     "emoji": "❓",
+     "ex": "Quantes persones hi ha aquí?",
+     "exEs": "¿Cuántas personas hay aquí?",
+     "cloze": "Quantes"
+    },
+    {
+     "id": "más",
+     "kind": "word",
+     "text": "més",
+     "es": "más",
+     "emoji": "➕",
+     "ex": "Un més, si us plau",
+     "exEs": "Uno más, por favor",
+     "cloze": "més"
+    },
+    {
+     "id": "menos",
+     "kind": "word",
+     "text": "menys",
+     "es": "menos",
+     "emoji": "➖",
+     "note": "«ny» suena «ñ».",
+     "ex": "Cinc menys dos",
+     "exEs": "Cinco menos dos",
+     "cloze": "menys"
+    },
+    {
+     "id": "hay",
+     "kind": "word",
+     "text": "hi ha",
+     "es": "hay",
+     "emoji": "👀",
+     "ex": "Hi ha dos nens aquí",
+     "exEs": "Hay dos niños aquí",
+     "cloze": "Hi ha"
+    },
+    {
+     "id": "cero",
+     "kind": "word",
+     "text": "zero",
+     "es": "cero",
+     "emoji": "0️⃣",
+     "ex": "Tinc zero euros",
+     "exEs": "Tengo cero euros",
+     "cloze": "zero"
+    },
+    {
+     "id": "f-cuántos-años-tienes",
+     "kind": "phrase",
+     "text": "Quants anys tens?",
+     "es": "¿Cuántos años tienes?",
+     "alt": [
+      "Quants anys té?"
+     ],
+     "note": "«ny» suena «ñ»."
+    },
+    {
+     "id": "f-tengo-treinta-años",
+     "kind": "phrase",
+     "text": "Tinc trenta anys",
+     "es": "Tengo treinta años",
+     "note": "«ny» suena «ñ»."
+    },
+    {
+     "id": "f-cuál-es-tu-número-de-teléfono",
+     "kind": "phrase",
+     "text": "Quin és el teu número de telèfon?",
+     "es": "¿Cuál es tu número de teléfono?"
+    },
+    {
+     "id": "f-cuánto-es",
+     "kind": "phrase",
+     "text": "Quant és?",
+     "es": "¿Cuánto es?"
+    },
+    {
+     "id": "f-más-despacio-por-favor",
+     "kind": "phrase",
+     "text": "Més a poc a poc, si us plau",
+     "es": "Más despacio, por favor",
+     "alt": [
+      "Més a poc a poc, sisplau"
+     ]
+    },
+    {
+     "id": "f-puedes-repetir",
+     "kind": "phrase",
+     "text": "Ho pots repetir?",
+     "es": "¿Puedes repetir?",
+     "alt": [
+      "Pots repetir?",
+      "Ho pot repetir?"
+     ]
+    }
+   ],
+   "lessons": [
+    [
+     "uno",
+     "dos",
+     "tres",
+     "cuatro",
+     "cinco",
+     "f-cuántos-años-tienes"
+    ],
+    [
+     "seis",
+     "siete",
+     "ocho",
+     "nueve",
+     "diez",
+     "f-tengo-treinta-años"
+    ],
+    [
+     "once",
+     "doce",
+     "veinte",
+     "cien",
+     "mil",
+     "f-cuál-es-tu-número-de-teléfono"
+    ],
+    [
+     "tener",
+     "el-año",
+     "el-número",
+     "el-teléfono",
+     "cuántos",
+     "f-cuánto-es"
+    ],
+    [
+     "más",
+     "menos",
+     "hay",
+     "cero",
+     "f-más-despacio-por-favor",
+     "f-puedes-repetir"
+    ]
+   ],
+   "story": {
+    "title": "El telèfon",
+    "titleEs": "El teléfono",
+    "lines": [
+     {
+      "text": "En Leo té un telèfon nou.",
+      "es": "Leo tiene un teléfono nuevo."
+     },
+     {
+      "text": "Té vint anys.",
+      "es": "Tiene veinte años."
+     },
+     {
+      "text": "L'Ana té tres amics aquí.",
+      "es": "Ana tiene tres amigos aquí."
+     },
+     {
+      "text": "Avui hi ha quatre persones.",
+      "es": "Hoy hay cuatro personas."
+     },
+     {
+      "text": "Un més i som cinc.",
+      "es": "Uno más y somos cinco."
+     }
+    ],
+    "questions": [
+     {
+      "q": "¿Qué tiene Leo?",
+      "options": [
+       "Un teléfono nuevo",
+       "Un coche",
+       "Diez euros"
+      ]
+     },
+     {
+      "q": "¿Cuántos años tiene Leo?",
+      "options": [
+       "Veinte",
+       "Doce",
+       "Cien"
+      ]
+     },
+     {
+      "q": "¿Cuántas personas hay hoy?",
+      "options": [
+       "Cuatro",
+       "Dos",
+       "Seis"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "u4",
+   "n": 4,
+   "level": "A1",
+   "title": "La familia",
+   "emoji": "👨‍👩‍👧",
+   "tip": "El posesivo lleva artículo: «la meva germana», «el seu gos».",
+   "items": [
+    {
+     "id": "la-familia",
+     "kind": "word",
+     "text": "la família",
+     "es": "la familia",
+     "emoji": "👨‍👩‍👧‍👦",
+     "gender": "f",
+     "ex": "La meva família és gran",
+     "exEs": "Mi familia es grande",
+     "cloze": "família"
+    },
+    {
+     "id": "la-madre",
+     "kind": "word",
+     "text": "la mare",
+     "es": "la madre",
+     "emoji": "👩",
+     "gender": "f",
+     "ex": "La meva mare és d'aquí",
+     "exEs": "Mi madre es de aquí",
+     "cloze": "mare"
+    },
+    {
+     "id": "el-padre",
+     "kind": "word",
+     "text": "el pare",
+     "es": "el padre",
+     "emoji": "👨",
+     "gender": "m",
+     "ex": "El meu pare és alt",
+     "exEs": "Mi padre es alto",
+     "cloze": "pare"
+    },
+    {
+     "id": "el-hermano",
+     "kind": "word",
+     "text": "el germà",
+     "es": "el hermano",
+     "emoji": "👦",
+     "gender": "m",
+     "note": "Suena como una «sh» con vibración.",
+     "ex": "Tinc un germà",
+     "exEs": "Tengo un hermano",
+     "cloze": "germà"
+    },
+    {
+     "id": "la-hermana",
+     "kind": "word",
+     "text": "la germana",
+     "es": "la hermana",
+     "emoji": "👧",
+     "gender": "f",
+     "note": "Suena como una «sh» con vibración.",
+     "ex": "La meva germana és jove",
+     "exEs": "Mi hermana es joven",
+     "cloze": "germana"
+    },
+    {
+     "id": "el-hijo",
+     "kind": "word",
+     "text": "el fill",
+     "es": "el hijo",
+     "emoji": "👦",
+     "gender": "m",
+     "ex": "Tenen un fill",
+     "exEs": "Tienen un hijo",
+     "cloze": "fill"
+    },
+    {
+     "id": "la-hija",
+     "kind": "word",
+     "text": "la filla",
+     "es": "la hija",
+     "emoji": "👧",
+     "gender": "f",
+     "ex": "La meva filla té tres anys",
+     "exEs": "Mi hija tiene tres años",
+     "cloze": "filla"
+    },
+    {
+     "id": "los-padres",
+     "kind": "word",
+     "text": "els pares",
+     "es": "los padres",
+     "emoji": "👫",
+     "gender": "m",
+     "ex": "Els meus pares viuen a Madrid",
+     "exEs": "Mis padres viven en Madrid",
+     "cloze": "pares"
+    },
+    {
+     "id": "el-abuelo",
+     "kind": "word",
+     "text": "l'avi",
+     "es": "el abuelo",
+     "emoji": "👴",
+     "gender": "m",
+     "ex": "El meu avi és vell",
+     "exEs": "Mi abuelo es viejo",
+     "cloze": "avi"
+    },
+    {
+     "id": "la-abuela",
+     "kind": "word",
+     "text": "l'àvia",
+     "es": "la abuela",
+     "emoji": "👵",
+     "gender": "f",
+     "ex": "La meva àvia viu aquí",
+     "exEs": "Mi abuela vive aquí",
+     "cloze": "àvia"
+    },
+    {
+     "id": "el-marido",
+     "kind": "word",
+     "text": "el marit",
+     "es": "el marido",
+     "alt": [
+      "l'home"
+     ],
+     "emoji": "🤵",
+     "gender": "m",
+     "ex": "El seu marit és d'Itàlia",
+     "exEs": "Su marido es de Italia",
+     "cloze": "marit"
+    },
+    {
+     "id": "la-esposa",
+     "kind": "word",
+     "text": "la dona",
+     "es": "la esposa",
+     "alt": [
+      "l'esposa"
+     ],
+     "emoji": "👰",
+     "gender": "f",
+     "ex": "La meva dona parla anglès",
+     "exEs": "Mi esposa habla inglés",
+     "cloze": "dona"
+    },
+    {
+     "id": "el-bebé",
+     "kind": "word",
+     "text": "el bebè",
+     "es": "el bebé",
+     "alt": [
+      "el nadó"
+     ],
+     "emoji": "👶",
+     "gender": "m",
+     "ex": "El bebè és petit",
+     "exEs": "El bebé es pequeño",
+     "cloze": "El bebè"
+    },
+    {
+     "id": "el-perro",
+     "kind": "word",
+     "text": "el gos",
+     "es": "el perro",
+     "emoji": "🐶",
+     "gender": "m",
+     "ex": "Tenim un gos",
+     "exEs": "Tenemos un perro",
+     "cloze": "gos"
+    },
+    {
+     "id": "el-gato",
+     "kind": "word",
+     "text": "el gat",
+     "es": "el gato",
+     "emoji": "🐱",
+     "gender": "m",
+     "ex": "El gat és petit",
+     "exEs": "El gato es pequeño",
+     "cloze": "El gat"
+    },
+    {
+     "id": "la-casa",
+     "kind": "word",
+     "text": "la casa",
+     "es": "la casa",
+     "emoji": "🏠",
+     "gender": "f",
+     "ex": "La casa és gran",
+     "exEs": "La casa es grande",
+     "cloze": "La casa"
+    },
+    {
+     "id": "nuestro",
+     "kind": "word",
+     "text": "el nostre",
+     "es": "nuestro",
+     "emoji": "👪",
+     "gender": "m",
+     "ex": "La nostra casa és petita",
+     "exEs": "Nuestra casa es pequeña",
+     "cloze": "La nostra"
+    },
+    {
+     "id": "su-de-él",
+     "kind": "word",
+     "text": "el seu",
+     "es": "su (de él)",
+     "emoji": "👉",
+     "gender": "m",
+     "ex": "El seu germà és alt",
+     "exEs": "Su hermano es alto",
+     "cloze": "El seu"
+    },
+    {
+     "id": "su-de-ella",
+     "kind": "word",
+     "text": "la seva",
+     "es": "su (de ella)",
+     "alt": [
+      "el seu"
+     ],
+     "emoji": "👉",
+     "gender": "f",
+     "ex": "La seva mare és jove",
+     "exEs": "Su madre es joven",
+     "cloze": "La seva"
+    },
+    {
+     "id": "con",
+     "kind": "word",
+     "text": "amb",
+     "es": "con",
+     "emoji": "🤝",
+     "ex": "Visc amb la meva família",
+     "exEs": "Vivo con mi familia",
+     "cloze": "amb"
+    },
+    {
+     "id": "alto",
+     "kind": "word",
+     "text": "alt",
+     "es": "alto",
+     "emoji": "📏",
+     "ex": "El meu germà és alt",
+     "exEs": "Mi hermano es alto",
+     "cloze": "alt"
+    },
+    {
+     "id": "querer-amar",
+     "kind": "word",
+     "text": "estimar",
+     "es": "querer (amar)",
+     "emoji": "❤️",
+     "ex": "Estimo la meva família",
+     "exEs": "Quiero a mi familia",
+     "cloze": "Estimo"
+    },
+    {
+     "id": "quién",
+     "kind": "word",
+     "text": "qui",
+     "es": "quién",
+     "emoji": "❓",
+     "ex": "Qui és ell?",
+     "exEs": "¿Quién es él?",
+     "cloze": "Qui"
+    },
+    {
+     "id": "este",
+     "kind": "word",
+     "text": "aquest",
+     "es": "este",
+     "emoji": "👇",
+     "ex": "Aquest gos és vell",
+     "exEs": "Este perro es viejo",
+     "cloze": "Aquest"
+    },
+    {
+     "id": "f-tienes-hermanos",
+     "kind": "phrase",
+     "text": "Tens germans?",
+     "es": "¿Tienes hermanos?",
+     "alt": [
+      "Té germans?"
+     ],
+     "note": "Suena como una «sh» con vibración."
+    },
+    {
+     "id": "f-esta-es-mi-familia",
+     "kind": "phrase",
+     "text": "Aquesta és la meva família",
+     "es": "Esta es mi familia"
+    },
+    {
+     "id": "f-estoy-casado",
+     "kind": "phrase",
+     "text": "Estic casat",
+     "es": "Estoy casado",
+     "alt": [
+      "Estic casada",
+      "Soc casat"
+     ]
+    },
+    {
+     "id": "f-no-tengo-hijos",
+     "kind": "phrase",
+     "text": "No tinc fills",
+     "es": "No tengo hijos"
+    },
+    {
+     "id": "f-quién-es",
+     "kind": "phrase",
+     "text": "Qui és?",
+     "es": "¿Quién es?"
+    },
+    {
+     "id": "f-te-quiero",
+     "kind": "phrase",
+     "text": "T'estimo",
+     "es": "Te quiero"
+    }
+   ],
+   "lessons": [
+    [
+     "la-familia",
+     "la-madre",
+     "el-padre",
+     "el-hermano",
+     "la-hermana",
+     "f-tienes-hermanos"
+    ],
+    [
+     "el-hijo",
+     "la-hija",
+     "los-padres",
+     "el-abuelo",
+     "la-abuela",
+     "f-esta-es-mi-familia"
+    ],
+    [
+     "el-marido",
+     "la-esposa",
+     "el-bebé",
+     "el-perro",
+     "el-gato",
+     "f-estoy-casado"
+    ],
+    [
+     "la-casa",
+     "nuestro",
+     "su-de-él",
+     "su-de-ella",
+     "con",
+     "f-no-tengo-hijos"
+    ],
+    [
+     "alto",
+     "querer-amar",
+     "quién",
+     "este",
+     "f-quién-es",
+     "f-te-quiero"
+    ]
+   ],
+   "story": {
+    "title": "La meva família",
+    "titleEs": "Mi familia",
+    "lines": [
+     {
+      "text": "Aquesta és la meva família.",
+      "es": "Esta es mi familia."
+     },
+     {
+      "text": "La meva mare i el meu pare viuen en una casa gran.",
+      "es": "Mi madre y mi padre viven en una casa grande."
+     },
+     {
+      "text": "Tinc un germà i una germana.",
+      "es": "Tengo un hermano y una hermana."
+     },
+     {
+      "text": "El nostre gos és vell.",
+      "es": "Nuestro perro es viejo."
+     },
+     {
+      "text": "El gat és molt petit.",
+      "es": "El gato es muy pequeño."
+     }
+    ],
+    "questions": [
+     {
+      "q": "¿Dónde viven los padres?",
+      "options": [
+       "En una casa grande",
+       "En un hotel",
+       "En un piso pequeño"
+      ]
+     },
+     {
+      "q": "¿Cuántos hermanos tiene en total?",
+      "options": [
+       "Dos",
+       "Uno",
+       "Cuatro"
+      ]
+     },
+     {
+      "q": "¿Cómo es el perro?",
+      "options": [
+       "Viejo",
+       "Joven",
+       "Pequeño"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "u5",
+   "n": 5,
+   "level": "A1",
+   "title": "Comida y bebida",
+   "emoji": "🍎",
+   "tip": "«Me gusta» es «m'agrada» y «me gustan», «m'agraden». Funciona igual que en español.",
+   "items": [
+    {
+     "id": "el-agua",
+     "kind": "word",
+     "text": "l'aigua",
+     "es": "el agua",
+     "emoji": "💧",
+     "gender": "f",
+     "ex": "Aigua, si us plau",
+     "exEs": "Agua, por favor",
+     "cloze": "Aigua"
+    },
+    {
+     "id": "el-pan",
+     "kind": "word",
+     "text": "el pa",
+     "es": "el pan",
+     "emoji": "🍞",
+     "gender": "m",
+     "ex": "El pa és bo",
+     "exEs": "El pan es bueno",
+     "cloze": "El pa"
+    },
+    {
+     "id": "el-café",
+     "kind": "word",
+     "text": "el cafè",
+     "es": "el café",
+     "emoji": "☕",
+     "gender": "m",
+     "ex": "Bec cafè",
+     "exEs": "Bebo café",
+     "cloze": "cafè"
+    },
+    {
+     "id": "el-té",
+     "kind": "word",
+     "text": "el te",
+     "es": "el té",
+     "emoji": "🍵",
+     "gender": "m",
+     "ex": "El te és calent",
+     "exEs": "El té está caliente",
+     "cloze": "El te"
+    },
+    {
+     "id": "la-leche",
+     "kind": "word",
+     "text": "la llet",
+     "es": "la leche",
+     "emoji": "🥛",
+     "gender": "f",
+     "ex": "Cafè amb llet",
+     "exEs": "Café con leche",
+     "cloze": "llet"
+    },
+    {
+     "id": "la-manzana",
+     "kind": "word",
+     "text": "la poma",
+     "es": "la manzana",
+     "emoji": "🍎",
+     "gender": "f",
+     "ex": "Menjo una poma",
+     "exEs": "Como una manzana",
+     "cloze": "poma"
+    },
+    {
+     "id": "el-queso",
+     "kind": "word",
+     "text": "el formatge",
+     "es": "el queso",
+     "emoji": "🧀",
+     "gender": "m",
+     "note": "Suena como una «sh» con vibración.",
+     "ex": "Pa amb formatge",
+     "exEs": "Pan con queso",
+     "cloze": "formatge"
+    },
+    {
+     "id": "el-huevo",
+     "kind": "word",
+     "text": "l'ou",
+     "es": "el huevo",
+     "emoji": "🥚",
+     "gender": "m",
+     "ex": "Menjo dos ous",
+     "exEs": "Como dos huevos",
+     "cloze": "ous"
+    },
+    {
+     "id": "la-carne",
+     "kind": "word",
+     "text": "la carn",
+     "es": "la carne",
+     "emoji": "🥩",
+     "gender": "f",
+     "ex": "No menjo carn",
+     "exEs": "No como carne",
+     "cloze": "carn"
+    },
+    {
+     "id": "el-pescado",
+     "kind": "word",
+     "text": "el peix",
+     "es": "el pescado",
+     "emoji": "🐟",
+     "gender": "m",
+     "note": "Suena «sh».",
+     "ex": "El peix és bo",
+     "exEs": "El pescado está bueno",
+     "cloze": "El peix"
+    },
+    {
+     "id": "el-arroz",
+     "kind": "word",
+     "text": "l'arròs",
+     "es": "el arroz",
+     "emoji": "🍚",
+     "gender": "m",
+     "ex": "Arròs amb pollastre",
+     "exEs": "Arroz con pollo",
+     "cloze": "Arròs"
+    },
+    {
+     "id": "la-fruta",
+     "kind": "word",
+     "text": "la fruita",
+     "es": "la fruta",
+     "emoji": "🍇",
+     "gender": "f",
+     "ex": "Menjo molta fruita",
+     "exEs": "Como mucha fruta",
+     "cloze": "fruita"
+    },
+    {
+     "id": "la-verdura",
+     "kind": "word",
+     "text": "la verdura",
+     "es": "la verdura",
+     "emoji": "🥦",
+     "gender": "f",
+     "ex": "La verdura és bona",
+     "exEs": "La verdura es buena",
+     "cloze": "La verdura"
+    },
+    {
+     "id": "el-pollo",
+     "kind": "word",
+     "text": "el pollastre",
+     "es": "el pollo",
+     "emoji": "🍗",
+     "gender": "m",
+     "ex": "El pollastre és calent",
+     "exEs": "El pollo está caliente",
+     "cloze": "El pollastre"
+    },
+    {
+     "id": "la-cerveza",
+     "kind": "word",
+     "text": "la cervesa",
+     "es": "la cerveza",
+     "emoji": "🍺",
+     "gender": "f",
+     "ex": "Una cervesa, si us plau",
+     "exEs": "Una cerveza, por favor",
+     "cloze": "cervesa"
+    },
+    {
+     "id": "el-vino",
+     "kind": "word",
+     "text": "el vi",
+     "es": "el vino",
+     "emoji": "🍷",
+     "gender": "m",
+     "ex": "El vi és d'Itàlia",
+     "exEs": "El vino es de Italia",
+     "cloze": "El vi"
+    },
+    {
+     "id": "comer",
+     "kind": "word",
+     "text": "menjar",
+     "es": "comer",
+     "emoji": "🍽️",
+     "note": "Suena como una «sh» con vibración.",
+     "ex": "Mengem pa",
+     "exEs": "Comemos pan",
+     "cloze": "Mengem"
+    },
+    {
+     "id": "beber",
+     "kind": "word",
+     "text": "beure",
+     "es": "beber",
+     "emoji": "🥤",
+     "ex": "Bec aigua",
+     "exEs": "Bebo agua",
+     "cloze": "Bec"
+    },
+    {
+     "id": "bueno",
+     "kind": "word",
+     "text": "bo",
+     "es": "bueno",
+     "emoji": "👍",
+     "ex": "El cafè és bo",
+     "exEs": "El café es bueno",
+     "cloze": "bo"
+    },
+    {
+     "id": "caliente",
+     "kind": "word",
+     "text": "calent",
+     "es": "caliente",
+     "emoji": "🔥",
+     "ex": "L'aigua és calenta",
+     "exEs": "El agua está caliente",
+     "cloze": "calenta"
+    },
+    {
+     "id": "frío",
+     "kind": "word",
+     "text": "fred",
+     "es": "frío",
+     "emoji": "🧊",
+     "ex": "El te és fred",
+     "exEs": "El té está frío",
+     "cloze": "fred"
+    },
+    {
+     "id": "el-azúcar",
+     "kind": "word",
+     "text": "el sucre",
+     "es": "el azúcar",
+     "emoji": "🍬",
+     "gender": "m",
+     "ex": "Cafè sense sucre",
+     "exEs": "Café sin azúcar",
+     "cloze": "sucre"
+    },
+    {
+     "id": "sin",
+     "kind": "word",
+     "text": "sense",
+     "es": "sin",
+     "emoji": "🚫",
+     "ex": "Aigua sense gas",
+     "exEs": "Agua sin gas",
+     "cloze": "sense"
+    },
+    {
+     "id": "mucho",
+     "kind": "word",
+     "text": "molt",
+     "es": "mucho",
+     "emoji": "📈",
+     "ex": "Menjo molt pa",
+     "exEs": "Como mucho pan",
+     "cloze": "molt"
+    },
+    {
+     "id": "f-tengo-hambre",
+     "kind": "phrase",
+     "text": "Tinc gana",
+     "es": "Tengo hambre"
+    },
+    {
+     "id": "f-tengo-sed",
+     "kind": "phrase",
+     "text": "Tinc set",
+     "es": "Tengo sed"
+    },
+    {
+     "id": "f-me-gusta-el-café",
+     "kind": "phrase",
+     "text": "M'agrada el cafè",
+     "es": "Me gusta el café"
+    },
+    {
+     "id": "f-no-me-gusta-la-carne",
+     "kind": "phrase",
+     "text": "No m'agrada la carn",
+     "es": "No me gusta la carne"
+    },
+    {
+     "id": "f-está-muy-bueno",
+     "kind": "phrase",
+     "text": "És molt bo!",
+     "es": "¡Está muy bueno!",
+     "alt": [
+      "Està molt bo!",
+      "És boníssim!"
+     ]
+    },
+    {
+     "id": "f-quieres-un-café",
+     "kind": "phrase",
+     "text": "Vols un cafè?",
+     "es": "¿Quieres un café?",
+     "alt": [
+      "Vol un cafè?"
+     ]
+    }
+   ],
+   "lessons": [
+    [
+     "el-agua",
+     "el-pan",
+     "el-café",
+     "el-té",
+     "la-leche",
+     "f-tengo-hambre"
+    ],
+    [
+     "la-manzana",
+     "el-queso",
+     "el-huevo",
+     "la-carne",
+     "el-pescado",
+     "f-tengo-sed"
+    ],
+    [
+     "el-arroz",
+     "la-fruta",
+     "la-verdura",
+     "el-pollo",
+     "la-cerveza",
+     "f-me-gusta-el-café"
+    ],
+    [
+     "el-vino",
+     "comer",
+     "beber",
+     "bueno",
+     "caliente",
+     "f-no-me-gusta-la-carne"
+    ],
+    [
+     "frío",
+     "el-azúcar",
+     "sin",
+     "mucho",
+     "f-está-muy-bueno",
+     "f-quieres-un-café"
+    ]
+   ],
+   "story": {
+    "title": "L'esmorzar",
+    "titleEs": "El desayuno",
+    "lines": [
+     {
+      "text": "L'Ana té gana.",
+      "es": "Ana tiene hambre."
+     },
+     {
+      "text": "Menja pa amb formatge i una poma.",
+      "es": "Come pan con queso y una manzana."
+     },
+     {
+      "text": "Beu un cafè amb llet, sense sucre.",
+      "es": "Bebe un café con leche, sin azúcar."
+     },
+     {
+      "text": "En Leo no beu cafè.",
+      "es": "Leo no bebe café."
+     },
+     {
+      "text": "Beu te, però el te és fred.",
+      "es": "Bebe té, pero el té está frío."
+     }
+    ],
+    "questions": [
+     {
+      "q": "¿Qué come Ana?",
+      "options": [
+       "Pan con queso y una manzana",
+       "Arroz con pollo",
+       "Dos huevos"
+      ]
+     },
+     {
+      "q": "¿Cómo es su café?",
+      "options": [
+       "Con leche y sin azúcar",
+       "Con azúcar",
+       "Frío"
+      ]
+     },
+     {
+      "q": "¿Qué bebe Leo?",
+      "options": [
+       "Té",
+       "Café",
+       "Cerveza"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "u6",
+   "n": 6,
+   "level": "A1",
+   "title": "En el restaurante",
+   "emoji": "🍽️",
+   "tip": "Para pedir con educación: «voldria…» (querría) o «m'agradaria…».",
+   "items": [
+    {
+     "id": "el-restaurante",
+     "kind": "word",
+     "text": "el restaurant",
+     "es": "el restaurante",
+     "emoji": "🍽️",
+     "gender": "m",
+     "ex": "El restaurant és nou",
+     "exEs": "El restaurante es nuevo",
+     "cloze": "El restaurant"
+    },
+    {
+     "id": "la-mesa",
+     "kind": "word",
+     "text": "la taula",
+     "es": "la mesa",
+     "emoji": "🪑",
+     "gender": "f",
+     "ex": "Una taula per a dos",
+     "exEs": "Una mesa para dos",
+     "cloze": "taula"
+    },
+    {
+     "id": "el-menú",
+     "kind": "word",
+     "text": "el menú",
+     "es": "el menú",
+     "alt": [
+      "la carta"
+     ],
+     "emoji": "📋",
+     "gender": "m",
+     "ex": "El menú, si us plau",
+     "exEs": "El menú, por favor",
+     "cloze": "El menú"
+    },
+    {
+     "id": "la-cuenta",
+     "kind": "word",
+     "text": "el compte",
+     "es": "la cuenta",
+     "emoji": "🧾",
+     "gender": "m",
+     "ex": "El compte, si us plau",
+     "exEs": "La cuenta, por favor",
+     "cloze": "El compte"
+    },
+    {
+     "id": "el-camarero",
+     "kind": "word",
+     "text": "el cambrer",
+     "es": "el camarero",
+     "emoji": "🤵",
+     "gender": "m",
+     "ex": "El cambrer és simpàtic",
+     "exEs": "El camarero es simpático",
+     "cloze": "El cambrer"
+    },
+    {
+     "id": "querer-desear",
+     "kind": "word",
+     "text": "voler",
+     "es": "querer (desear)",
+     "emoji": "💭",
+     "ex": "Vull un cafè",
+     "exEs": "Quiero un café",
+     "cloze": "Vull"
+    },
+    {
+     "id": "pedir-comida",
+     "kind": "word",
+     "text": "demanar",
+     "es": "pedir (comida)",
+     "emoji": "📝",
+     "ex": "Demanem dos cafès",
+     "exEs": "Pedimos dos cafés",
+     "cloze": "Demanem"
+    },
+    {
+     "id": "pagar",
+     "kind": "word",
+     "text": "pagar",
+     "es": "pagar",
+     "emoji": "💳",
+     "ex": "Pago jo",
+     "exEs": "Pago yo",
+     "cloze": "Pago"
+    },
+    {
+     "id": "el-desayuno",
+     "kind": "word",
+     "text": "l'esmorzar",
+     "es": "el desayuno",
+     "emoji": "🥐",
+     "gender": "m",
+     "ex": "L'esmorzar és bo",
+     "exEs": "El desayuno está bueno",
+     "cloze": "L'esmorzar"
+    },
+    {
+     "id": "el-almuerzo",
+     "kind": "word",
+     "text": "el dinar",
+     "es": "el almuerzo",
+     "emoji": "🥗",
+     "gender": "m",
+     "ex": "El dinar és calent",
+     "exEs": "El almuerzo está caliente",
+     "cloze": "El dinar"
+    },
+    {
+     "id": "la-cena",
+     "kind": "word",
+     "text": "el sopar",
+     "es": "la cena",
+     "emoji": "🌙",
+     "gender": "m",
+     "ex": "El sopar és a taula",
+     "exEs": "La cena está en la mesa",
+     "cloze": "El sopar"
+    },
+    {
+     "id": "la-sopa",
+     "kind": "word",
+     "text": "la sopa",
+     "es": "la sopa",
+     "emoji": "🍲",
+     "gender": "f",
+     "ex": "La sopa és calenta",
+     "exEs": "La sopa está caliente",
+     "cloze": "La sopa"
+    },
+    {
+     "id": "la-ensalada",
+     "kind": "word",
+     "text": "l'amanida",
+     "es": "la ensalada",
+     "emoji": "🥗",
+     "gender": "f",
+     "ex": "Vull una amanida",
+     "exEs": "Quiero una ensalada",
+     "cloze": "amanida"
+    },
+    {
+     "id": "el-postre",
+     "kind": "word",
+     "text": "les postres",
+     "es": "el postre",
+     "emoji": "🍰",
+     "gender": "f",
+     "ex": "Vull postres",
+     "exEs": "Quiero un postre",
+     "cloze": "postres"
+    },
+    {
+     "id": "el-helado",
+     "kind": "word",
+     "text": "el gelat",
+     "es": "el helado",
+     "emoji": "🍨",
+     "gender": "m",
+     "note": "Suena como una «sh» con vibración.",
+     "ex": "El gelat és fred",
+     "exEs": "El helado está frío",
+     "cloze": "El gelat"
+    },
+    {
+     "id": "el-vaso",
+     "kind": "word",
+     "text": "el got",
+     "es": "el vaso",
+     "emoji": "🥛",
+     "gender": "m",
+     "ex": "Un got d'aigua",
+     "exEs": "Un vaso de agua",
+     "cloze": "got"
+    },
+    {
+     "id": "la-botella",
+     "kind": "word",
+     "text": "l'ampolla",
+     "es": "la botella",
+     "emoji": "🍾",
+     "gender": "f",
+     "ex": "Una ampolla de vi",
+     "exEs": "Una botella de vino",
+     "cloze": "ampolla"
+    },
+    {
+     "id": "el-plato",
+     "kind": "word",
+     "text": "el plat",
+     "es": "el plato",
+     "emoji": "🍽️",
+     "gender": "m",
+     "ex": "El plat és calent",
+     "exEs": "El plato está caliente",
+     "cloze": "El plat"
+    },
+    {
+     "id": "el-tenedor",
+     "kind": "word",
+     "text": "la forquilla",
+     "es": "el tenedor",
+     "emoji": "🍴",
+     "gender": "f",
+     "ex": "Necessito una forquilla",
+     "exEs": "Necesito un tenedor",
+     "cloze": "forquilla"
+    },
+    {
+     "id": "el-cuchillo",
+     "kind": "word",
+     "text": "el ganivet",
+     "es": "el cuchillo",
+     "emoji": "🔪",
+     "gender": "m",
+     "ex": "El ganivet és gran",
+     "exEs": "El cuchillo es grande",
+     "cloze": "El ganivet"
+    },
+    {
+     "id": "la-sal",
+     "kind": "word",
+     "text": "la sal",
+     "es": "la sal",
+     "emoji": "🧂",
+     "gender": "f",
+     "ex": "La sal, si us plau",
+     "exEs": "La sal, por favor",
+     "cloze": "La sal"
+    },
+    {
+     "id": "para",
+     "kind": "word",
+     "text": "per a",
+     "es": "para",
+     "alt": [
+      "per"
+     ],
+     "emoji": "🎁",
+     "ex": "El cafè és per a mi",
+     "exEs": "El café es para mí",
+     "cloze": "per a"
+    },
+    {
+     "id": "o",
+     "kind": "word",
+     "text": "o",
+     "es": "o",
+     "emoji": "🔀",
+     "ex": "Te o cafè?",
+     "exEs": "¿Té o café?",
+     "cloze": "o"
+    },
+    {
+     "id": "la-patata",
+     "kind": "word",
+     "text": "la patata",
+     "es": "la patata",
+     "emoji": "🥔",
+     "gender": "f",
+     "ex": "Peix amb patates",
+     "exEs": "Pescado con patatas",
+     "cloze": "patates"
+    },
+    {
+     "id": "f-una-mesa-para-dos-por-favor",
+     "kind": "phrase",
+     "text": "Una taula per a dos, si us plau",
+     "es": "Una mesa para dos, por favor",
+     "alt": [
+      "Una taula per a dues persones, si us plau"
+     ]
+    },
+    {
+     "id": "f-qué-recomienda",
+     "kind": "phrase",
+     "text": "Què recomana?",
+     "es": "¿Qué recomienda?",
+     "alt": [
+      "Què em recomana?"
+     ]
+    },
+    {
+     "id": "f-me-gustaría-una-ensalada",
+     "kind": "phrase",
+     "text": "M'agradaria una amanida",
+     "es": "Me gustaría una ensalada",
+     "alt": [
+      "Voldria una amanida"
+     ]
+    },
+    {
+     "id": "f-la-cuenta-por-favor",
+     "kind": "phrase",
+     "text": "El compte, si us plau",
+     "es": "La cuenta, por favor"
+    },
+    {
+     "id": "f-soy-vegetariano",
+     "kind": "phrase",
+     "text": "Soc vegetarià",
+     "es": "Soy vegetariano",
+     "alt": [
+      "Soc vegetariana"
+     ],
+     "note": "Suena como una «sh» con vibración."
+    },
+    {
+     "id": "f-buen-provecho",
+     "kind": "phrase",
+     "text": "Bon profit!",
+     "es": "¡Buen provecho!"
+    }
+   ],
+   "lessons": [
+    [
+     "el-restaurante",
+     "la-mesa",
+     "el-menú",
+     "la-cuenta",
+     "el-camarero",
+     "f-una-mesa-para-dos-por-favor"
+    ],
+    [
+     "querer-desear",
+     "pedir-comida",
+     "pagar",
+     "el-desayuno",
+     "el-almuerzo",
+     "f-qué-recomienda"
+    ],
+    [
+     "la-cena",
+     "la-sopa",
+     "la-ensalada",
+     "el-postre",
+     "el-helado",
+     "f-me-gustaría-una-ensalada"
+    ],
+    [
+     "el-vaso",
+     "la-botella",
+     "el-plato",
+     "el-tenedor",
+     "el-cuchillo",
+     "f-la-cuenta-por-favor"
+    ],
+    [
+     "la-sal",
+     "para",
+     "o",
+     "la-patata",
+     "f-soy-vegetariano",
+     "f-buen-provecho"
+    ]
+   ],
+   "story": {
+    "title": "El sopar",
+    "titleEs": "La cena",
+    "lines": [
+     {
+      "text": "L'Ana i en Leo són en un restaurant.",
+      "es": "Ana y Leo están en un restaurante."
+     },
+     {
+      "text": "El cambrer té el menú.",
+      "es": "El camarero tiene el menú."
+     },
+     {
+      "text": "L'Ana vol una amanida i aigua.",
+      "es": "Ana quiere una ensalada y agua."
+     },
+     {
+      "text": "En Leo demana peix amb patates.",
+      "es": "Leo pide pescado con patatas."
+     },
+     {
+      "text": "Les postres són un gelat per a dos.",
+      "es": "El postre es un helado para dos."
+     }
+    ],
+    "questions": [
+     {
+      "q": "¿Dónde están?",
+      "options": [
+       "En un restaurante",
+       "En casa",
+       "En la escuela"
+      ]
+     },
+     {
+      "q": "¿Qué pide Leo?",
+      "options": [
+       "Pescado con patatas",
+       "Sopa",
+       "Carne"
+      ]
+     },
+     {
+      "q": "¿Qué hay de postre?",
+      "options": [
+       "Helado",
+       "Fruta",
+       "Queso"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "u7",
+   "n": 7,
+   "level": "A1",
+   "title": "De compras",
+   "emoji": "🛍️",
+   "tip": "El plural femenino termina en -es: «la botiga, les botigues», «la cosa, les coses».",
+   "items": [
+    {
+     "id": "la-tienda",
+     "kind": "word",
+     "text": "la botiga",
+     "es": "la tienda",
+     "emoji": "🏪",
+     "gender": "f",
+     "ex": "La botiga és petita",
+     "exEs": "La tienda es pequeña",
+     "cloze": "La botiga"
+    },
+    {
+     "id": "el-dinero",
+     "kind": "word",
+     "text": "els diners",
+     "es": "el dinero",
+     "emoji": "💶",
+     "gender": "m",
+     "ex": "No tinc diners",
+     "exEs": "No tengo dinero",
+     "cloze": "diners"
+    },
+    {
+     "id": "el-precio",
+     "kind": "word",
+     "text": "el preu",
+     "es": "el precio",
+     "emoji": "🏷️",
+     "gender": "m",
+     "ex": "El preu és bo",
+     "exEs": "El precio es bueno",
+     "cloze": "El preu"
+    },
+    {
+     "id": "comprar",
+     "kind": "word",
+     "text": "comprar",
+     "es": "comprar",
+     "emoji": "🛒",
+     "ex": "Compro pa",
+     "exEs": "Compro pan",
+     "cloze": "Compro"
+    },
+    {
+     "id": "vender",
+     "kind": "word",
+     "text": "vendre",
+     "es": "vender",
+     "emoji": "💰",
+     "ex": "Aquí venen fruita",
+     "exEs": "Venden fruta aquí",
+     "cloze": "venen"
+    },
+    {
+     "id": "caro",
+     "kind": "word",
+     "text": "car",
+     "es": "caro",
+     "emoji": "💎",
+     "ex": "És molt car",
+     "exEs": "Es muy caro",
+     "cloze": "car"
+    },
+    {
+     "id": "barato",
+     "kind": "word",
+     "text": "barat",
+     "es": "barato",
+     "emoji": "🪙",
+     "ex": "El pa és barat",
+     "exEs": "El pan es barato",
+     "cloze": "barat"
+    },
+    {
+     "id": "costar",
+     "kind": "word",
+     "text": "costar",
+     "es": "costar",
+     "emoji": "💶",
+     "ex": "Costa deu euros",
+     "exEs": "Cuesta diez euros",
+     "cloze": "Costa"
+    },
+    {
+     "id": "abierto",
+     "kind": "word",
+     "text": "obert",
+     "es": "abierto",
+     "emoji": "🟢",
+     "ex": "La botiga és oberta",
+     "exEs": "La tienda está abierta",
+     "cloze": "oberta"
+    },
+    {
+     "id": "cerrado",
+     "kind": "word",
+     "text": "tancat",
+     "es": "cerrado",
+     "emoji": "🔴",
+     "ex": "El restaurant és tancat",
+     "exEs": "El restaurante está cerrado",
+     "cloze": "tancat"
+    },
+    {
+     "id": "el-mercado",
+     "kind": "word",
+     "text": "el mercat",
+     "es": "el mercado",
+     "emoji": "🧺",
+     "gender": "m",
+     "ex": "El mercat és gran",
+     "exEs": "El mercado es grande",
+     "cloze": "El mercat"
+    },
+    {
+     "id": "el-supermercado",
+     "kind": "word",
+     "text": "el supermercat",
+     "es": "el supermercado",
+     "emoji": "🛒",
+     "gender": "m",
+     "ex": "El supermercat és obert",
+     "exEs": "El supermercado está abierto",
+     "cloze": "El supermercat"
+    },
+    {
+     "id": "la-bolsa",
+     "kind": "word",
+     "text": "la bossa",
+     "es": "la bolsa",
+     "emoji": "🛍️",
+     "gender": "f",
+     "ex": "Necessito una bossa",
+     "exEs": "Necesito una bolsa",
+     "cloze": "bossa"
+    },
+    {
+     "id": "la-tarjeta",
+     "kind": "word",
+     "text": "la targeta",
+     "es": "la tarjeta",
+     "emoji": "💳",
+     "gender": "f",
+     "note": "Suena como una «sh» con vibración.",
+     "ex": "Pago amb targeta",
+     "exEs": "Pago con tarjeta",
+     "cloze": "targeta"
+    },
+    {
+     "id": "el-efectivo",
+     "kind": "word",
+     "text": "l'efectiu",
+     "es": "el efectivo",
+     "emoji": "💵",
+     "gender": "m",
+     "ex": "No tinc efectiu",
+     "exEs": "No tengo efectivo",
+     "cloze": "efectiu"
+    },
+    {
+     "id": "necesitar",
+     "kind": "word",
+     "text": "necessitar",
+     "es": "necesitar",
+     "emoji": "❗",
+     "ex": "Necessito ajuda",
+     "exEs": "Necesito ayuda",
+     "cloze": "Necessito"
+    },
+    {
+     "id": "buscar",
+     "kind": "word",
+     "text": "buscar",
+     "es": "buscar",
+     "emoji": "🔍",
+     "ex": "Busco un supermercat",
+     "exEs": "Busco un supermercado",
+     "cloze": "Busco"
+    },
+    {
+     "id": "la-cosa",
+     "kind": "word",
+     "text": "la cosa",
+     "es": "la cosa",
+     "emoji": "📦",
+     "gender": "f",
+     "ex": "Compro moltes coses",
+     "exEs": "Compro muchas cosas",
+     "cloze": "coses"
+    },
+    {
+     "id": "algo",
+     "kind": "word",
+     "text": "alguna cosa",
+     "es": "algo",
+     "alt": [
+      "quelcom"
+     ],
+     "emoji": "❔",
+     "ex": "Vull alguna cosa freda",
+     "exEs": "Quiero algo frío",
+     "cloze": "alguna cosa"
+    },
+    {
+     "id": "nada",
+     "kind": "word",
+     "text": "res",
+     "es": "nada",
+     "emoji": "⭕",
+     "ex": "No vull res",
+     "exEs": "No quiero nada",
+     "cloze": "res"
+    },
+    {
+     "id": "todo",
+     "kind": "word",
+     "text": "tot",
+     "es": "todo",
+     "emoji": "💯",
+     "ex": "Tot és barat aquí",
+     "exEs": "Todo es barato aquí",
+     "cloze": "Tot"
+    },
+    {
+     "id": "otro",
+     "kind": "word",
+     "text": "un altre",
+     "es": "otro",
+     "emoji": "🔄",
+     "ex": "Vull un altre cafè",
+     "exEs": "Quiero otro café",
+     "cloze": "un altre"
+    },
+    {
+     "id": "demasiado",
+     "kind": "word",
+     "text": "massa",
+     "es": "demasiado",
+     "emoji": "😬",
+     "ex": "És massa car",
+     "exEs": "Es demasiado caro",
+     "cloze": "massa"
+    },
+    {
+     "id": "el-libro",
+     "kind": "word",
+     "text": "el llibre",
+     "es": "el libro",
+     "emoji": "📖",
+     "gender": "m",
+     "ex": "Compro un llibre",
+     "exEs": "Compro un libro",
+     "cloze": "llibre"
+    },
+    {
+     "id": "f-cuánto-cuesta",
+     "kind": "phrase",
+     "text": "Quant costa?",
+     "es": "¿Cuánto cuesta?",
+     "alt": [
+      "Quant val?"
+     ]
+    },
+    {
+     "id": "f-es-demasiado-caro",
+     "kind": "phrase",
+     "text": "És massa car",
+     "es": "Es demasiado caro",
+     "alt": [
+      "És massa cara"
+     ]
+    },
+    {
+     "id": "f-solo-estoy-mirando",
+     "kind": "phrase",
+     "text": "Només estic mirant",
+     "es": "Solo estoy mirando",
+     "alt": [
+      "Només miro"
+     ]
+    },
+    {
+     "id": "f-me-lo-llevo",
+     "kind": "phrase",
+     "text": "Me l'emporto",
+     "es": "Me lo llevo",
+     "alt": [
+      "Me'l quedo"
+     ]
+    },
+    {
+     "id": "f-puedo-pagar-con-tarjeta",
+     "kind": "phrase",
+     "text": "Puc pagar amb targeta?",
+     "es": "¿Puedo pagar con tarjeta?",
+     "note": "Suena como una «sh» con vibración."
+    },
+    {
+     "id": "f-tiene-algo-más-barato",
+     "kind": "phrase",
+     "text": "Té alguna cosa més barata?",
+     "es": "¿Tiene algo más barato?"
+    }
+   ],
+   "lessons": [
+    [
+     "la-tienda",
+     "el-dinero",
+     "el-precio",
+     "comprar",
+     "vender",
+     "f-cuánto-cuesta"
+    ],
+    [
+     "caro",
+     "barato",
+     "costar",
+     "abierto",
+     "cerrado",
+     "f-es-demasiado-caro"
+    ],
+    [
+     "el-mercado",
+     "el-supermercado",
+     "la-bolsa",
+     "la-tarjeta",
+     "el-efectivo",
+     "f-solo-estoy-mirando"
+    ],
+    [
+     "necesitar",
+     "buscar",
+     "la-cosa",
+     "algo",
+     "nada",
+     "f-me-lo-llevo"
+    ],
+    [
+     "todo",
+     "otro",
+     "demasiado",
+     "el-libro",
+     "f-puedo-pagar-con-tarjeta",
+     "f-tiene-algo-más-barato"
+    ]
+   ],
+   "story": {
+    "title": "Al mercat",
+    "titleEs": "En el mercado",
+    "lines": [
+     {
+      "text": "Avui l'Ana compra al mercat.",
+      "es": "Hoy Ana compra en el mercado."
+     },
+     {
+      "text": "Necessita fruita i formatge.",
+      "es": "Necesita fruta y queso."
+     },
+     {
+      "text": "El formatge és car, però molt bo.",
+      "es": "El queso es caro, pero muy bueno."
+     },
+     {
+      "text": "Paga amb targeta.",
+      "es": "Paga con tarjeta."
+     },
+     {
+      "text": "En Leo busca un llibre barat.",
+      "es": "Leo busca un libro barato."
+     }
+    ],
+    "questions": [
+     {
+      "q": "¿Qué necesita Ana?",
+      "options": [
+       "Fruta y queso",
+       "Pan y leche",
+       "Un libro"
+      ]
+     },
+     {
+      "q": "¿Cómo paga?",
+      "options": [
+       "Con tarjeta",
+       "En efectivo",
+       "No paga"
+      ]
+     },
+     {
+      "q": "¿Qué busca Leo?",
+      "options": [
+       "Un libro barato",
+       "Una bolsa",
+       "Vino"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "u8",
+   "n": 8,
+   "level": "A1",
+   "title": "Lugares y direcciones",
+   "emoji": "🧭",
+   "tip": "Contracciones: «a + el = al», «de + el = del», «per + el = pel».",
+   "items": [
+    {
+     "id": "la-calle",
+     "kind": "word",
+     "text": "el carrer",
+     "es": "la calle",
+     "emoji": "🛣️",
+     "gender": "m",
+     "ex": "El carrer és llarg",
+     "exEs": "La calle es larga",
+     "cloze": "El carrer"
+    },
+    {
+     "id": "izquierda",
+     "kind": "word",
+     "text": "esquerra",
+     "es": "izquierda",
+     "emoji": "⬅️",
+     "ex": "L'hotel és a l'esquerra",
+     "exEs": "El hotel está a la izquierda",
+     "cloze": "esquerra"
+    },
+    {
+     "id": "derecha",
+     "kind": "word",
+     "text": "dreta",
+     "es": "derecha",
+     "emoji": "➡️",
+     "ex": "La botiga és a la dreta",
+     "exEs": "La tienda está a la derecha",
+     "cloze": "dreta"
+    },
+    {
+     "id": "recto",
+     "kind": "word",
+     "text": "recte",
+     "es": "recto",
+     "emoji": "⬆️",
+     "ex": "Segueixi recte",
+     "exEs": "Siga recto",
+     "cloze": "recte"
+    },
+    {
+     "id": "cerca",
+     "kind": "word",
+     "text": "a prop",
+     "es": "cerca",
+     "alt": [
+      "prop"
+     ],
+     "emoji": "📍",
+     "ex": "El banc és a prop",
+     "exEs": "El banco está cerca",
+     "cloze": "a prop"
+    },
+    {
+     "id": "lejos",
+     "kind": "word",
+     "text": "lluny",
+     "es": "lejos",
+     "emoji": "🔭",
+     "note": "«ny» suena «ñ».",
+     "ex": "El mercat és lluny",
+     "exEs": "El mercado está lejos",
+     "cloze": "lluny"
+    },
+    {
+     "id": "dónde",
+     "kind": "word",
+     "text": "on",
+     "es": "dónde",
+     "emoji": "❓",
+     "ex": "On és l'hotel?",
+     "exEs": "¿Dónde está el hotel?",
+     "cloze": "On"
+    },
+    {
+     "id": "allí",
+     "kind": "word",
+     "text": "allà",
+     "es": "allí",
+     "alt": [
+      "allí"
+     ],
+     "emoji": "👉",
+     "ex": "El restaurant és allà",
+     "exEs": "El restaurante está allí",
+     "cloze": "allà"
+    },
+    {
+     "id": "el-banco-dinero",
+     "kind": "word",
+     "text": "el banc",
+     "es": "el banco (dinero)",
+     "emoji": "🏦",
+     "gender": "m",
+     "ex": "El banc és tancat",
+     "exEs": "El banco está cerrado",
+     "cloze": "El banc"
+    },
+    {
+     "id": "el-hospital",
+     "kind": "word",
+     "text": "l'hospital",
+     "es": "el hospital",
+     "emoji": "🏥",
+     "gender": "m",
+     "ex": "L'hospital és lluny",
+     "exEs": "El hospital está lejos",
+     "cloze": "L'hospital"
+    },
+    {
+     "id": "la-escuela",
+     "kind": "word",
+     "text": "l'escola",
+     "es": "la escuela",
+     "emoji": "🏫",
+     "gender": "f",
+     "ex": "L'escola és a prop",
+     "exEs": "La escuela está cerca",
+     "cloze": "L'escola"
+    },
+    {
+     "id": "el-parque",
+     "kind": "word",
+     "text": "el parc",
+     "es": "el parque",
+     "emoji": "🌳",
+     "gender": "m",
+     "ex": "El parc és bonic",
+     "exEs": "El parque es bonito",
+     "cloze": "El parc"
+    },
+    {
+     "id": "la-plaza",
+     "kind": "word",
+     "text": "la plaça",
+     "es": "la plaza",
+     "emoji": "⛲",
+     "gender": "f",
+     "note": "La «ç» suena «s».",
+     "ex": "La plaça és vella",
+     "exEs": "La plaza es vieja",
+     "cloze": "La plaça"
+    },
+    {
+     "id": "la-iglesia",
+     "kind": "word",
+     "text": "l'església",
+     "es": "la iglesia",
+     "emoji": "⛪",
+     "gender": "f",
+     "ex": "L'església és molt vella",
+     "exEs": "La iglesia es muy vieja",
+     "cloze": "L'església"
+    },
+    {
+     "id": "el-museo",
+     "kind": "word",
+     "text": "el museu",
+     "es": "el museo",
+     "emoji": "🏛️",
+     "gender": "m",
+     "ex": "El museu és obert",
+     "exEs": "El museo está abierto",
+     "cloze": "El museu"
+    },
+    {
+     "id": "el-baño",
+     "kind": "word",
+     "text": "el lavabo",
+     "es": "el baño",
+     "alt": [
+      "el bany"
+     ],
+     "emoji": "🚻",
+     "gender": "m",
+     "ex": "On és el lavabo?",
+     "exEs": "¿Dónde está el baño?",
+     "cloze": "el lavabo"
+    },
+    {
+     "id": "el-mapa",
+     "kind": "word",
+     "text": "el mapa",
+     "es": "el mapa",
+     "emoji": "🗺️",
+     "gender": "m",
+     "ex": "Necessito un mapa",
+     "exEs": "Necesito un mapa",
+     "cloze": "mapa"
+    },
+    {
+     "id": "ir",
+     "kind": "word",
+     "text": "anar",
+     "es": "ir",
+     "emoji": "🚶",
+     "ex": "Vaig al parc",
+     "exEs": "Voy al parque",
+     "cloze": "Vaig"
+    },
+    {
+     "id": "venir",
+     "kind": "word",
+     "text": "venir",
+     "es": "venir",
+     "emoji": "👋",
+     "ex": "Ve de l'escola",
+     "exEs": "Viene de la escuela",
+     "cloze": "Ve"
+    },
+    {
+     "id": "entre",
+     "kind": "word",
+     "text": "entre",
+     "es": "entre",
+     "emoji": "↔️",
+     "ex": "És entre el banc i la botiga",
+     "exEs": "Está entre el banco y la tienda",
+     "cloze": "entre"
+    },
+    {
+     "id": "delante-de",
+     "kind": "word",
+     "text": "davant de",
+     "es": "delante de",
+     "emoji": "🔜",
+     "ex": "Soc davant de l'església",
+     "exEs": "Estoy delante de la iglesia",
+     "cloze": "davant de"
+    },
+    {
+     "id": "detrás-de",
+     "kind": "word",
+     "text": "darrere de",
+     "es": "detrás de",
+     "emoji": "🔙",
+     "ex": "El parc és darrere del museu",
+     "exEs": "El parque está detrás del museo",
+     "cloze": "darrere del"
+    },
+    {
+     "id": "largo",
+     "kind": "word",
+     "text": "llarg",
+     "es": "largo",
+     "emoji": "📏",
+     "ex": "És un carrer llarg",
+     "exEs": "Es una calle larga",
+     "cloze": "llarg"
+    },
+    {
+     "id": "el-puente",
+     "kind": "word",
+     "text": "el pont",
+     "es": "el puente",
+     "emoji": "🌉",
+     "gender": "m",
+     "ex": "El pont és llarg",
+     "exEs": "El puente es largo",
+     "cloze": "El pont"
+    },
+    {
+     "id": "f-dónde-está-el-baño",
+     "kind": "phrase",
+     "text": "On és el lavabo?",
+     "es": "¿Dónde está el baño?",
+     "alt": [
+      "On és el bany?"
+     ]
+    },
+    {
+     "id": "f-estoy-perdido",
+     "kind": "phrase",
+     "text": "M'he perdut",
+     "es": "Estoy perdido",
+     "alt": [
+      "Estic perdut",
+      "Estic perduda"
+     ]
+    },
+    {
+     "id": "f-está-lejos",
+     "kind": "phrase",
+     "text": "És lluny?",
+     "es": "¿Está lejos?",
+     "note": "«ny» suena «ñ»."
+    },
+    {
+     "id": "f-está-a-la-derecha",
+     "kind": "phrase",
+     "text": "És a la dreta",
+     "es": "Está a la derecha",
+     "alt": [
+      "És a mà dreta"
+     ]
+    },
+    {
+     "id": "f-cómo-llego-al-museo",
+     "kind": "phrase",
+     "text": "Com arribo al museu?",
+     "es": "¿Cómo llego al museo?",
+     "alt": [
+      "Com puc arribar al museu?"
+     ]
+    },
+    {
+     "id": "f-me-puede-ayudar",
+     "kind": "phrase",
+     "text": "Em pot ajudar?",
+     "es": "¿Me puede ayudar?",
+     "alt": [
+      "Em pots ajudar?"
+     ],
+     "note": "Suena como una «sh» con vibración."
+    }
+   ],
+   "lessons": [
+    [
+     "la-calle",
+     "izquierda",
+     "derecha",
+     "recto",
+     "cerca",
+     "f-dónde-está-el-baño"
+    ],
+    [
+     "lejos",
+     "dónde",
+     "allí",
+     "el-banco-dinero",
+     "el-hospital",
+     "f-estoy-perdido"
+    ],
+    [
+     "la-escuela",
+     "el-parque",
+     "la-plaza",
+     "la-iglesia",
+     "el-museo",
+     "f-está-lejos"
+    ],
+    [
+     "el-baño",
+     "el-mapa",
+     "ir",
+     "venir",
+     "entre",
+     "f-está-a-la-derecha"
+    ],
+    [
+     "delante-de",
+     "detrás-de",
+     "largo",
+     "el-puente",
+     "f-cómo-llego-al-museo",
+     "f-me-puede-ayudar"
+    ]
+   ],
+   "story": {
+    "title": "On és el museu?",
+    "titleEs": "¿Dónde está el museo?",
+    "lines": [
+     {
+      "text": "En Leo busca el museu.",
+      "es": "Leo busca el museo."
+     },
+     {
+      "text": "Té un mapa, però s'ha perdut.",
+      "es": "Tiene un mapa, pero está perdido."
+     },
+     {
+      "text": "Una dona parla amb ell.",
+      "es": "Una mujer habla con él."
+     },
+     {
+      "text": "El museu és a prop, darrere de l'església.",
+      "es": "El museo está cerca, detrás de la iglesia."
+     },
+     {
+      "text": "Avui el museu és tancat.",
+      "es": "Hoy el museo está cerrado."
+     }
+    ],
+    "questions": [
+     {
+      "q": "¿Qué busca Leo?",
+      "options": [
+       "El museo",
+       "El banco",
+       "El hotel"
+      ]
+     },
+     {
+      "q": "¿Dónde está?",
+      "options": [
+       "Detrás de la iglesia",
+       "Delante del parque",
+       "En la plaza"
+      ]
+     },
+     {
+      "q": "¿Qué pasa con el museo?",
+      "options": [
+       "Está cerrado",
+       "Es caro",
+       "Está lejos"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "u9",
+   "n": 9,
+   "level": "A1",
+   "title": "Transporte",
+   "emoji": "🚆",
+   "tip": "«Coger» un transporte es «agafar»: «agafo l'autobús». Ir en algo: «amb» o «en»: «vaig amb bicicleta».",
+   "items": [
+    {
+     "id": "el-tren",
+     "kind": "word",
+     "text": "el tren",
+     "es": "el tren",
+     "emoji": "🚆",
+     "gender": "m",
+     "ex": "El tren és ràpid",
+     "exEs": "El tren es rápido",
+     "cloze": "El tren"
+    },
+    {
+     "id": "el-autobús",
+     "kind": "word",
+     "text": "l'autobús",
+     "es": "el autobús",
+     "alt": [
+      "el bus"
+     ],
+     "emoji": "🚌",
+     "gender": "m",
+     "ex": "L'autobús és aquí",
+     "exEs": "El autobús está aquí",
+     "cloze": "L'autobús"
+    },
+    {
+     "id": "el-coche",
+     "kind": "word",
+     "text": "el cotxe",
+     "es": "el coche",
+     "emoji": "🚗",
+     "gender": "m",
+     "ex": "Tinc un cotxe vell",
+     "exEs": "Tengo un coche viejo",
+     "cloze": "cotxe"
+    },
+    {
+     "id": "el-avión",
+     "kind": "word",
+     "text": "l'avió",
+     "es": "el avión",
+     "emoji": "✈️",
+     "gender": "m",
+     "ex": "L'avió és gran",
+     "exEs": "El avión es grande",
+     "cloze": "L'avió"
+    },
+    {
+     "id": "la-bicicleta",
+     "kind": "word",
+     "text": "la bicicleta",
+     "es": "la bicicleta",
+     "alt": [
+      "la bici"
+     ],
+     "emoji": "🚲",
+     "gender": "f",
+     "ex": "Vaig amb bicicleta",
+     "exEs": "Voy en bicicleta",
+     "cloze": "bicicleta"
+    },
+    {
+     "id": "el-taxi",
+     "kind": "word",
+     "text": "el taxi",
+     "es": "el taxi",
+     "emoji": "🚕",
+     "gender": "m",
+     "ex": "Necessito un taxi",
+     "exEs": "Necesito un taxi",
+     "cloze": "taxi"
+    },
+    {
+     "id": "el-metro",
+     "kind": "word",
+     "text": "el metro",
+     "es": "el metro",
+     "emoji": "🚇",
+     "gender": "m",
+     "ex": "El metro és a prop",
+     "exEs": "El metro está cerca",
+     "cloze": "El metro"
+    },
+    {
+     "id": "el-barco",
+     "kind": "word",
+     "text": "el vaixell",
+     "es": "el barco",
+     "emoji": "⛴️",
+     "gender": "m",
+     "note": "Suena «sh».",
+     "ex": "El vaixell és lent",
+     "exEs": "El barco es lento",
+     "cloze": "El vaixell"
+    },
+    {
+     "id": "la-estación",
+     "kind": "word",
+     "text": "l'estació",
+     "es": "la estación",
+     "emoji": "🚉",
+     "gender": "f",
+     "ex": "L'estació és lluny",
+     "exEs": "La estación está lejos",
+     "cloze": "L'estació"
+    },
+    {
+     "id": "el-aeropuerto",
+     "kind": "word",
+     "text": "l'aeroport",
+     "es": "el aeropuerto",
+     "emoji": "🛫",
+     "gender": "m",
+     "ex": "Vaig a l'aeroport",
+     "exEs": "Voy al aeropuerto",
+     "cloze": "l'aeroport"
+    },
+    {
+     "id": "el-billete",
+     "kind": "word",
+     "text": "el bitllet",
+     "es": "el billete",
+     "emoji": "🎫",
+     "gender": "m",
+     "ex": "Compro un bitllet",
+     "exEs": "Compro un billete",
+     "cloze": "bitllet"
+    },
+    {
+     "id": "la-parada",
+     "kind": "word",
+     "text": "la parada",
+     "es": "la parada",
+     "emoji": "🚏",
+     "gender": "f",
+     "ex": "La parada és a prop",
+     "exEs": "La parada está cerca",
+     "cloze": "La parada"
+    },
+    {
+     "id": "rápido",
+     "kind": "word",
+     "text": "ràpid",
+     "es": "rápido",
+     "emoji": "⚡",
+     "ex": "El cotxe és ràpid",
+     "exEs": "El coche es rápido",
+     "cloze": "ràpid"
+    },
+    {
+     "id": "lento",
+     "kind": "word",
+     "text": "lent",
+     "es": "lento",
+     "emoji": "🐢",
+     "ex": "L'autobús és lent",
+     "exEs": "El autobús es lento",
+     "cloze": "lent"
+    },
+    {
+     "id": "el-viaje",
+     "kind": "word",
+     "text": "el viatge",
+     "es": "el viaje",
+     "emoji": "🧳",
+     "gender": "m",
+     "note": "Suena como una «sh» con vibración.",
+     "ex": "El viatge és llarg",
+     "exEs": "El viaje es largo",
+     "cloze": "El viatge"
+    },
+    {
+     "id": "viajar",
+     "kind": "word",
+     "text": "viatjar",
+     "es": "viajar",
+     "emoji": "🌍",
+     "note": "Suena como una «sh» con vibración.",
+     "ex": "Viatjo amb la meva família",
+     "exEs": "Viajo con mi familia",
+     "cloze": "Viatjo"
+    },
+    {
+     "id": "la-maleta",
+     "kind": "word",
+     "text": "la maleta",
+     "es": "la maleta",
+     "emoji": "🧳",
+     "gender": "f",
+     "ex": "La meva maleta és petita",
+     "exEs": "Mi maleta es pequeña",
+     "cloze": "maleta"
+    },
+    {
+     "id": "el-pasaporte",
+     "kind": "word",
+     "text": "el passaport",
+     "es": "el pasaporte",
+     "emoji": "🛂",
+     "gender": "m",
+     "ex": "Necessito el meu passaport",
+     "exEs": "Necesito mi pasaporte",
+     "cloze": "passaport"
+    },
+    {
+     "id": "tomar-transporte",
+     "kind": "word",
+     "text": "agafar",
+     "es": "tomar (transporte)",
+     "alt": [
+      "prendre"
+     ],
+     "emoji": "🚌",
+     "ex": "Agafo l'autobús",
+     "exEs": "Tomo el autobús",
+     "cloze": "Agafo"
+    },
+    {
+     "id": "esperar",
+     "kind": "word",
+     "text": "esperar",
+     "es": "esperar",
+     "emoji": "⏳",
+     "ex": "Espero el tren",
+     "exEs": "Espero el tren",
+     "cloze": "Espero"
+    },
+    {
+     "id": "llegar",
+     "kind": "word",
+     "text": "arribar",
+     "es": "llegar",
+     "emoji": "🏁",
+     "ex": "El tren arriba avui",
+     "exEs": "El tren llega hoy",
+     "cloze": "arriba"
+    },
+    {
+     "id": "salir-partir",
+     "kind": "word",
+     "text": "sortir",
+     "es": "salir (partir)",
+     "emoji": "🛫",
+     "ex": "El tren surt ara",
+     "exEs": "El tren sale ahora",
+     "cloze": "surt"
+    },
+    {
+     "id": "ahora",
+     "kind": "word",
+     "text": "ara",
+     "es": "ahora",
+     "emoji": "⏰",
+     "ex": "Ara soc a l'estació",
+     "exEs": "Ahora estoy en la estación",
+     "cloze": "Ara"
+    },
+    {
+     "id": "tarde-con-retraso",
+     "kind": "word",
+     "text": "tard",
+     "es": "tarde (con retraso)",
+     "emoji": "⌛",
+     "ex": "El tren arriba tard",
+     "exEs": "El tren llega tarde",
+     "cloze": "tard"
+    },
+    {
+     "id": "f-un-billete-por-favor",
+     "kind": "phrase",
+     "text": "Un bitllet, si us plau",
+     "es": "Un billete, por favor"
+    },
+    {
+     "id": "f-a-qué-hora-sale-el-tren",
+     "kind": "phrase",
+     "text": "A quina hora surt el tren?",
+     "es": "¿A qué hora sale el tren?"
+    },
+    {
+     "id": "f-al-aeropuerto-por-favor",
+     "kind": "phrase",
+     "text": "A l'aeroport, si us plau",
+     "es": "Al aeropuerto, por favor"
+    },
+    {
+     "id": "f-dónde-está-la-parada",
+     "kind": "phrase",
+     "text": "On és la parada?",
+     "es": "¿Dónde está la parada?"
+    },
+    {
+     "id": "f-pare-aquí-por-favor",
+     "kind": "phrase",
+     "text": "Pari aquí, si us plau",
+     "es": "Pare aquí, por favor"
+    },
+    {
+     "id": "f-buen-viaje",
+     "kind": "phrase",
+     "text": "Bon viatge!",
+     "es": "¡Buen viaje!",
+     "note": "Suena como una «sh» con vibración."
+    }
+   ],
+   "lessons": [
+    [
+     "el-tren",
+     "el-autobús",
+     "el-coche",
+     "el-avión",
+     "la-bicicleta",
+     "f-un-billete-por-favor"
+    ],
+    [
+     "el-taxi",
+     "el-metro",
+     "el-barco",
+     "la-estación",
+     "el-aeropuerto",
+     "f-a-qué-hora-sale-el-tren"
+    ],
+    [
+     "el-billete",
+     "la-parada",
+     "rápido",
+     "lento",
+     "el-viaje",
+     "f-al-aeropuerto-por-favor"
+    ],
+    [
+     "viajar",
+     "la-maleta",
+     "el-pasaporte",
+     "tomar-transporte",
+     "esperar",
+     "f-dónde-está-la-parada"
+    ],
+    [
+     "llegar",
+     "salir-partir",
+     "ahora",
+     "tarde-con-retraso",
+     "f-pare-aquí-por-favor",
+     "f-buen-viaje"
+    ]
+   ],
+   "story": {
+    "title": "El tren d'en Leo",
+    "titleEs": "El tren de Leo",
+    "lines": [
+     {
+      "text": "En Leo viatja avui.",
+      "es": "Leo viaja hoy."
+     },
+     {
+      "text": "Té una maleta petita i el seu passaport.",
+      "es": "Tiene una maleta pequeña y su pasaporte."
+     },
+     {
+      "text": "Espera el tren a l'estació.",
+      "es": "Espera el tren en la estación."
+     },
+     {
+      "text": "El tren arriba tard.",
+      "es": "El tren llega tarde."
+     },
+     {
+      "text": "Ara en Leo agafa un taxi.",
+      "es": "Ahora Leo toma un taxi."
+     }
+    ],
+    "questions": [
+     {
+      "q": "¿Cómo es la maleta?",
+      "options": [
+       "Pequeña",
+       "Grande",
+       "Vieja"
+      ]
+     },
+     {
+      "q": "¿Qué pasa con el tren?",
+      "options": [
+       "Llega tarde",
+       "Es caro",
+       "Es rápido"
+      ]
+     },
+     {
+      "q": "¿Qué toma Leo al final?",
+      "options": [
+       "Un taxi",
+       "Un barco",
+       "Un avión"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "u10",
+   "n": 10,
+   "level": "A1",
+   "title": "La hora y los días",
+   "emoji": "⏰",
+   "tip": "La hora va por cuartos hacia delante: «dos quarts de quatre» = las tres y media.",
+   "items": [
+    {
+     "id": "el-día",
+     "kind": "word",
+     "text": "el dia",
+     "es": "el día",
+     "emoji": "☀️",
+     "gender": "m",
+     "ex": "És un bon dia",
+     "exEs": "Es un buen día",
+     "cloze": "dia"
+    },
+    {
+     "id": "la-noche",
+     "kind": "word",
+     "text": "la nit",
+     "es": "la noche",
+     "emoji": "🌙",
+     "gender": "f",
+     "ex": "La nit és llarga",
+     "exEs": "La noche es larga",
+     "cloze": "La nit"
+    },
+    {
+     "id": "la-mañana",
+     "kind": "word",
+     "text": "el matí",
+     "es": "la mañana",
+     "emoji": "🌅",
+     "gender": "m",
+     "ex": "Bec cafè al matí",
+     "exEs": "Bebo café por la mañana",
+     "cloze": "matí"
+    },
+    {
+     "id": "la-tarde",
+     "kind": "word",
+     "text": "la tarda",
+     "es": "la tarde",
+     "emoji": "🌇",
+     "gender": "f",
+     "ex": "A la tarda vaig al parc",
+     "exEs": "Por la tarde voy al parque",
+     "cloze": "la tarda"
+    },
+    {
+     "id": "la-hora",
+     "kind": "word",
+     "text": "l'hora",
+     "es": "la hora",
+     "emoji": "🕐",
+     "gender": "f",
+     "ex": "Espero una hora",
+     "exEs": "Espero una hora",
+     "cloze": "hora"
+    },
+    {
+     "id": "el-minuto",
+     "kind": "word",
+     "text": "el minut",
+     "es": "el minuto",
+     "emoji": "⏱️",
+     "gender": "m",
+     "ex": "Cinc minuts més",
+     "exEs": "Cinco minutos más",
+     "cloze": "minuts"
+    },
+    {
+     "id": "la-semana",
+     "kind": "word",
+     "text": "la setmana",
+     "es": "la semana",
+     "emoji": "🗓️",
+     "gender": "f",
+     "ex": "La setmana té set dies",
+     "exEs": "La semana tiene siete días",
+     "cloze": "La setmana"
+    },
+    {
+     "id": "el-mes",
+     "kind": "word",
+     "text": "el mes",
+     "es": "el mes",
+     "emoji": "📆",
+     "gender": "m",
+     "ex": "Visc aquí des de fa un mes",
+     "exEs": "Vivo aquí un mes",
+     "cloze": "mes"
+    },
+    {
+     "id": "mañana-día-siguiente",
+     "kind": "word",
+     "text": "demà",
+     "es": "mañana (día siguiente)",
+     "emoji": "➡️",
+     "ex": "Demà vaig a l'escola",
+     "exEs": "Mañana voy a la escuela",
+     "cloze": "Demà"
+    },
+    {
+     "id": "ayer",
+     "kind": "word",
+     "text": "ahir",
+     "es": "ayer",
+     "emoji": "⬅️",
+     "ex": "Ahir va ser dilluns",
+     "exEs": "Ayer fue lunes",
+     "cloze": "Ahir"
+    },
+    {
+     "id": "lunes",
+     "kind": "word",
+     "text": "dilluns",
+     "es": "lunes",
+     "emoji": "📅",
+     "ex": "Avui és dilluns",
+     "exEs": "Hoy es lunes",
+     "cloze": "dilluns"
+    },
+    {
+     "id": "martes",
+     "kind": "word",
+     "text": "dimarts",
+     "es": "martes",
+     "emoji": "📅",
+     "ex": "Demà és dimarts",
+     "exEs": "Mañana es martes",
+     "cloze": "dimarts"
+    },
+    {
+     "id": "miércoles",
+     "kind": "word",
+     "text": "dimecres",
+     "es": "miércoles",
+     "emoji": "📅",
+     "ex": "Dimecres vaig al mercat",
+     "exEs": "El miércoles voy al mercado",
+     "cloze": "Dimecres"
+    },
+    {
+     "id": "jueves",
+     "kind": "word",
+     "text": "dijous",
+     "es": "jueves",
+     "emoji": "📅",
+     "note": "Suena como una «sh» con vibración.",
+     "ex": "Dijous és tancat",
+     "exEs": "El jueves está cerrado",
+     "cloze": "Dijous"
+    },
+    {
+     "id": "viernes",
+     "kind": "word",
+     "text": "divendres",
+     "es": "viernes",
+     "emoji": "📅",
+     "ex": "Avui és divendres",
+     "exEs": "Hoy es viernes",
+     "cloze": "divendres"
+    },
+    {
+     "id": "sábado",
+     "kind": "word",
+     "text": "dissabte",
+     "es": "sábado",
+     "emoji": "📅",
+     "ex": "Dissabte viatgem",
+     "exEs": "El sábado viajamos",
+     "cloze": "Dissabte"
+    },
+    {
+     "id": "domingo",
+     "kind": "word",
+     "text": "diumenge",
+     "es": "domingo",
+     "emoji": "📅",
+     "note": "Suena como una «sh» con vibración.",
+     "ex": "Diumenge és tancat",
+     "exEs": "El domingo está cerrado",
+     "cloze": "Diumenge"
+    },
+    {
+     "id": "cuándo",
+     "kind": "word",
+     "text": "quan",
+     "es": "cuándo",
+     "emoji": "❓",
+     "ex": "Quan arriba el tren?",
+     "exEs": "¿Cuándo llega el tren?",
+     "cloze": "Quan"
+    },
+    {
+     "id": "siempre",
+     "kind": "word",
+     "text": "sempre",
+     "es": "siempre",
+     "emoji": "♾️",
+     "ex": "Sempre bec cafè",
+     "exEs": "Siempre bebo café",
+     "cloze": "Sempre"
+    },
+    {
+     "id": "nunca",
+     "kind": "word",
+     "text": "mai",
+     "es": "nunca",
+     "emoji": "🚫",
+     "ex": "Mai no bec vi",
+     "exEs": "Nunca bebo vino",
+     "cloze": "Mai"
+    },
+    {
+     "id": "temprano",
+     "kind": "word",
+     "text": "aviat",
+     "es": "temprano",
+     "alt": [
+      "d'hora"
+     ],
+     "emoji": "🌄",
+     "ex": "És molt d'hora",
+     "exEs": "Es muy temprano",
+     "cloze": "d'hora"
+    },
+    {
+     "id": "después",
+     "kind": "word",
+     "text": "després",
+     "es": "después",
+     "emoji": "⏭️",
+     "ex": "Després vaig a casa",
+     "exEs": "Después voy a casa",
+     "cloze": "Després"
+    },
+    {
+     "id": "antes",
+     "kind": "word",
+     "text": "abans",
+     "es": "antes",
+     "emoji": "⏮️",
+     "ex": "Abans vivia aquí",
+     "exEs": "Antes vivía aquí",
+     "cloze": "Abans"
+    },
+    {
+     "id": "el-fin-de-semana",
+     "kind": "word",
+     "text": "el cap de setmana",
+     "es": "el fin de semana",
+     "emoji": "🎉",
+     "gender": "m",
+     "ex": "El cap de setmana vaig al parc",
+     "exEs": "El fin de semana voy al parque",
+     "cloze": "El cap de setmana"
+    },
+    {
+     "id": "f-qué-hora-es",
+     "kind": "phrase",
+     "text": "Quina hora és?",
+     "es": "¿Qué hora es?"
+    },
+    {
+     "id": "f-son-las-tres",
+     "kind": "phrase",
+     "text": "Són les tres",
+     "es": "Son las tres"
+    },
+    {
+     "id": "f-hasta-mañana",
+     "kind": "phrase",
+     "text": "Fins demà",
+     "es": "Hasta mañana"
+    },
+    {
+     "id": "f-hasta-luego",
+     "kind": "phrase",
+     "text": "Fins després",
+     "es": "Hasta luego",
+     "alt": [
+      "Fins ara",
+      "A reveure"
+     ]
+    },
+    {
+     "id": "f-qué-día-es-hoy",
+     "kind": "phrase",
+     "text": "Quin dia és avui?",
+     "es": "¿Qué día es hoy?"
+    },
+    {
+     "id": "f-a-qué-hora-abre",
+     "kind": "phrase",
+     "text": "A quina hora obre?",
+     "es": "¿A qué hora abre?"
+    }
+   ],
+   "lessons": [
+    [
+     "el-día",
+     "la-noche",
+     "la-mañana",
+     "la-tarde",
+     "la-hora",
+     "f-qué-hora-es"
+    ],
+    [
+     "el-minuto",
+     "la-semana",
+     "el-mes",
+     "mañana-día-siguiente",
+     "ayer",
+     "f-son-las-tres"
+    ],
+    [
+     "lunes",
+     "martes",
+     "miércoles",
+     "jueves",
+     "viernes",
+     "f-hasta-mañana"
+    ],
+    [
+     "sábado",
+     "domingo",
+     "cuándo",
+     "siempre",
+     "nunca",
+     "f-hasta-luego"
+    ],
+    [
+     "temprano",
+     "después",
+     "antes",
+     "el-fin-de-semana",
+     "f-qué-día-es-hoy",
+     "f-a-qué-hora-abre"
+    ]
+   ],
+   "story": {
+    "title": "El cap de setmana",
+    "titleEs": "El fin de semana",
+    "lines": [
+     {
+      "text": "Avui és divendres.",
+      "es": "Hoy es viernes."
+     },
+     {
+      "text": "Demà l'Ana va al mercat, d'hora.",
+      "es": "Mañana Ana va al mercado, temprano."
+     },
+     {
+      "text": "A la tarda va al parc amb en Leo.",
+      "es": "Por la tarde va al parque con Leo."
+     },
+     {
+      "text": "El diumenge les botigues són tancades.",
+      "es": "El domingo las tiendas están cerradas."
+     },
+     {
+      "text": "L'Ana sempre dina amb la seva família.",
+      "es": "Ana siempre come con su familia."
+     }
+    ],
+    "questions": [
+     {
+      "q": "¿Qué día es hoy?",
+      "options": [
+       "Viernes",
+       "Lunes",
+       "Domingo"
+      ]
+     },
+     {
+      "q": "¿Adónde va Ana mañana temprano?",
+      "options": [
+       "Al mercado",
+       "Al hospital",
+       "A la escuela"
+      ]
+     },
+     {
+      "q": "¿Con quién come Ana siempre?",
+      "options": [
+       "Con su familia",
+       "Con Leo",
+       "Sola"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "u11",
+   "n": 11,
+   "level": "A1",
+   "title": "La casa",
+   "emoji": "🏠",
+   "tip": "Para decir dónde está algo se suele usar «ser»: «el gat és al jardí». También oirás «està».",
+   "items": [
+    {
+     "id": "la-habitación",
+     "kind": "word",
+     "text": "l'habitació",
+     "es": "la habitación",
+     "emoji": "🚪",
+     "gender": "f",
+     "ex": "L'habitació és gran",
+     "exEs": "La habitación es grande",
+     "cloze": "L'habitació"
+    },
+    {
+     "id": "la-cocina",
+     "kind": "word",
+     "text": "la cuina",
+     "es": "la cocina",
+     "emoji": "🍳",
+     "gender": "f",
+     "ex": "La meva mare és a la cuina",
+     "exEs": "Mi madre está en la cocina",
+     "cloze": "la cuina"
+    },
+    {
+     "id": "el-dormitorio",
+     "kind": "word",
+     "text": "el dormitori",
+     "es": "el dormitorio",
+     "emoji": "🛏️",
+     "gender": "m",
+     "ex": "El dormitori és petit",
+     "exEs": "El dormitorio es pequeño",
+     "cloze": "El dormitori"
+    },
+    {
+     "id": "la-cama",
+     "kind": "word",
+     "text": "el llit",
+     "es": "la cama",
+     "emoji": "🛏️",
+     "gender": "m",
+     "ex": "El llit és nou",
+     "exEs": "La cama es nueva",
+     "cloze": "El llit"
+    },
+    {
+     "id": "la-silla",
+     "kind": "word",
+     "text": "la cadira",
+     "es": "la silla",
+     "emoji": "🪑",
+     "gender": "f",
+     "ex": "La cadira és vella",
+     "exEs": "La silla es vieja",
+     "cloze": "La cadira"
+    },
+    {
+     "id": "la-puerta",
+     "kind": "word",
+     "text": "la porta",
+     "es": "la puerta",
+     "emoji": "🚪",
+     "gender": "f",
+     "ex": "La porta és oberta",
+     "exEs": "La puerta está abierta",
+     "cloze": "La porta"
+    },
+    {
+     "id": "la-ventana",
+     "kind": "word",
+     "text": "la finestra",
+     "es": "la ventana",
+     "emoji": "🪟",
+     "gender": "f",
+     "ex": "La finestra és tancada",
+     "exEs": "La ventana está cerrada",
+     "cloze": "La finestra"
+    },
+    {
+     "id": "la-llave",
+     "kind": "word",
+     "text": "la clau",
+     "es": "la llave",
+     "emoji": "🔑",
+     "gender": "f",
+     "ex": "Busco la meva clau",
+     "exEs": "Busco mi llave",
+     "cloze": "clau"
+    },
+    {
+     "id": "el-piso-vivienda",
+     "kind": "word",
+     "text": "el pis",
+     "es": "el piso (vivienda)",
+     "emoji": "🏢",
+     "gender": "m",
+     "ex": "Visc en un pis",
+     "exEs": "Vivo en un piso",
+     "cloze": "pis"
+    },
+    {
+     "id": "el-jardín",
+     "kind": "word",
+     "text": "el jardí",
+     "es": "el jardín",
+     "emoji": "🌷",
+     "gender": "m",
+     "note": "Suena como una «sh» con vibración.",
+     "ex": "El gat és al jardí",
+     "exEs": "El gato está en el jardín",
+     "cloze": "jardí"
+    },
+    {
+     "id": "la-ducha",
+     "kind": "word",
+     "text": "la dutxa",
+     "es": "la ducha",
+     "emoji": "🚿",
+     "gender": "f",
+     "ex": "La dutxa és freda",
+     "exEs": "La ducha está fría",
+     "cloze": "La dutxa"
+    },
+    {
+     "id": "la-luz",
+     "kind": "word",
+     "text": "la llum",
+     "es": "la luz",
+     "emoji": "💡",
+     "gender": "f",
+     "ex": "La llum és bona aquí",
+     "exEs": "La luz es buena aquí",
+     "cloze": "La llum"
+    },
+    {
+     "id": "el-suelo",
+     "kind": "word",
+     "text": "el terra",
+     "es": "el suelo",
+     "emoji": "🧹",
+     "gender": "m",
+     "ex": "El gos és a terra",
+     "exEs": "El perro está en el suelo",
+     "cloze": "terra"
+    },
+    {
+     "id": "la-pared",
+     "kind": "word",
+     "text": "la paret",
+     "es": "la pared",
+     "emoji": "🧱",
+     "gender": "f",
+     "ex": "La paret és blanca",
+     "exEs": "La pared es blanca",
+     "cloze": "La paret"
+    },
+    {
+     "id": "la-televisión",
+     "kind": "word",
+     "text": "la televisió",
+     "es": "la televisión",
+     "emoji": "📺",
+     "gender": "f",
+     "ex": "La televisió és gran",
+     "exEs": "La televisión es grande",
+     "cloze": "La televisió"
+    },
+    {
+     "id": "el-ordenador",
+     "kind": "word",
+     "text": "l'ordinador",
+     "es": "el ordenador",
+     "emoji": "💻",
+     "gender": "m",
+     "ex": "El meu ordinador és nou",
+     "exEs": "Mi ordenador es nuevo",
+     "cloze": "ordinador"
+    },
+    {
+     "id": "abrir",
+     "kind": "word",
+     "text": "obrir",
+     "es": "abrir",
+     "emoji": "🔓",
+     "ex": "Obro la porta",
+     "exEs": "Abro la puerta",
+     "cloze": "Obro"
+    },
+    {
+     "id": "cerrar",
+     "kind": "word",
+     "text": "tancar",
+     "es": "cerrar",
+     "emoji": "🔒",
+     "ex": "Tanco la finestra",
+     "exEs": "Cierro la ventana",
+     "cloze": "Tanco"
+    },
+    {
+     "id": "sobre-encima",
+     "kind": "word",
+     "text": "sobre",
+     "es": "sobre (encima)",
+     "alt": [
+      "damunt"
+     ],
+     "emoji": "⬆️",
+     "ex": "El llibre és sobre la taula",
+     "exEs": "El libro está sobre la mesa",
+     "cloze": "sobre"
+    },
+    {
+     "id": "debajo-de",
+     "kind": "word",
+     "text": "sota",
+     "es": "debajo de",
+     "emoji": "⬇️",
+     "ex": "El gat és sota el llit",
+     "exEs": "El gato está debajo de la cama",
+     "cloze": "sota"
+    },
+    {
+     "id": "limpio",
+     "kind": "word",
+     "text": "net",
+     "es": "limpio",
+     "emoji": "✨",
+     "ex": "La cuina és neta",
+     "exEs": "La cocina está limpia",
+     "cloze": "neta"
+    },
+    {
+     "id": "sucio",
+     "kind": "word",
+     "text": "brut",
+     "es": "sucio",
+     "emoji": "💩",
+     "ex": "El terra és brut",
+     "exEs": "El suelo está sucio",
+     "cloze": "brut"
+    },
+    {
+     "id": "la-foto",
+     "kind": "word",
+     "text": "la foto",
+     "es": "la foto",
+     "emoji": "🖼️",
+     "gender": "f",
+     "ex": "La foto és de la meva família",
+     "exEs": "La foto es de mi familia",
+     "cloze": "La foto"
+    },
+    {
+     "id": "el-sofá",
+     "kind": "word",
+     "text": "el sofà",
+     "es": "el sofá",
+     "emoji": "🛋️",
+     "gender": "m",
+     "ex": "El gos és al sofà",
+     "exEs": "El perro está en el sofá",
+     "cloze": "sofà"
+    },
+    {
+     "id": "f-estoy-en-casa",
+     "kind": "phrase",
+     "text": "Soc a casa",
+     "es": "Estoy en casa",
+     "alt": [
+      "Estic a casa"
+     ]
+    },
+    {
+     "id": "f-dónde-están-mis-llaves",
+     "kind": "phrase",
+     "text": "On són les meves claus?",
+     "es": "¿Dónde están mis llaves?"
+    },
+    {
+     "id": "f-abre-la-ventana-por-favor",
+     "kind": "phrase",
+     "text": "Obre la finestra, si us plau",
+     "es": "Abre la ventana, por favor",
+     "alt": [
+      "Obri la finestra, si us plau"
+     ]
+    },
+    {
+     "id": "f-pasa-por-favor",
+     "kind": "phrase",
+     "text": "Passa, si us plau",
+     "es": "Pasa, por favor",
+     "alt": [
+      "Passi, si us plau"
+     ]
+    },
+    {
+     "id": "f-vivo-solo",
+     "kind": "phrase",
+     "text": "Visc sol",
+     "es": "Vivo solo",
+     "alt": [
+      "Visc sola"
+     ]
+    },
+    {
+     "id": "f-bienvenido",
+     "kind": "phrase",
+     "text": "Benvingut!",
+     "es": "¡Bienvenido!",
+     "alt": [
+      "Benvinguda!"
+     ]
+    }
+   ],
+   "lessons": [
+    [
+     "la-habitación",
+     "la-cocina",
+     "el-dormitorio",
+     "la-cama",
+     "la-silla",
+     "f-estoy-en-casa"
+    ],
+    [
+     "la-puerta",
+     "la-ventana",
+     "la-llave",
+     "el-piso-vivienda",
+     "el-jardín",
+     "f-dónde-están-mis-llaves"
+    ],
+    [
+     "la-ducha",
+     "la-luz",
+     "el-suelo",
+     "la-pared",
+     "la-televisión",
+     "f-abre-la-ventana-por-favor"
+    ],
+    [
+     "el-ordenador",
+     "abrir",
+     "cerrar",
+     "sobre-encima",
+     "debajo-de",
+     "f-pasa-por-favor"
+    ],
+    [
+     "limpio",
+     "sucio",
+     "la-foto",
+     "el-sofá",
+     "f-vivo-solo",
+     "f-bienvenido"
+    ]
+   ],
+   "story": {
+    "title": "Les claus d'en Leo",
+    "titleEs": "Las llaves de Leo",
+    "lines": [
+     {
+      "text": "En Leo busca les seves claus.",
+      "es": "Leo busca sus llaves."
+     },
+     {
+      "text": "No són sobre la taula.",
+      "es": "No están sobre la mesa."
+     },
+     {
+      "text": "No són a la cuina.",
+      "es": "No están en la cocina."
+     },
+     {
+      "text": "El gat és sota el llit.",
+      "es": "El gato está debajo de la cama."
+     },
+     {
+      "text": "Les claus també són allà!",
+      "es": "¡Las llaves también están allí!"
+     }
+    ],
+    "questions": [
+     {
+      "q": "¿Qué busca Leo?",
+      "options": [
+       "Sus llaves",
+       "Su teléfono",
+       "Su libro"
+      ]
+     },
+     {
+      "q": "¿Dónde está el gato?",
+      "options": [
+       "Debajo de la cama",
+       "En el sofá",
+       "En el jardín"
+      ]
+     },
+     {
+      "q": "¿Dónde están las llaves?",
+      "options": [
+       "Debajo de la cama",
+       "Sobre la mesa",
+       "En la cocina"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "u12",
+   "n": 12,
+   "level": "A1",
+   "title": "Rutina diaria",
+   "emoji": "🪥",
+   "tip": "Los reflexivos: «em llevo, et lleves, es lleva». Ojo: «llevar-se» es levantarse.",
+   "items": [
+    {
+     "id": "despertarse",
+     "kind": "word",
+     "text": "despertar-se",
+     "es": "despertarse",
+     "emoji": "⏰",
+     "ex": "Em desperto d'hora",
+     "exEs": "Me despierto temprano",
+     "cloze": "desperto"
+    },
+    {
+     "id": "levantarse",
+     "kind": "word",
+     "text": "llevar-se",
+     "es": "levantarse",
+     "emoji": "🧍",
+     "ex": "Em llevo a les set",
+     "exEs": "Me levanto a las siete",
+     "cloze": "llevo"
+    },
+    {
+     "id": "dormir",
+     "kind": "word",
+     "text": "dormir",
+     "es": "dormir",
+     "emoji": "😴",
+     "ex": "El bebè dorm",
+     "exEs": "El bebé duerme",
+     "cloze": "dorm"
+    },
+    {
+     "id": "trabajar",
+     "kind": "word",
+     "text": "treballar",
+     "es": "trabajar",
+     "emoji": "💼",
+     "ex": "Treballo en un hospital",
+     "exEs": "Trabajo en un hospital",
+     "cloze": "Treballo"
+    },
+    {
+     "id": "estudiar",
+     "kind": "word",
+     "text": "estudiar",
+     "es": "estudiar",
+     "emoji": "📚",
+     "ex": "Estudio anglès",
+     "exEs": "Estudio inglés",
+     "cloze": "Estudio"
+    },
+    {
+     "id": "hacer",
+     "kind": "word",
+     "text": "fer",
+     "es": "hacer",
+     "emoji": "🛠️",
+     "ex": "Què fas avui?",
+     "exEs": "¿Qué haces hoy?",
+     "cloze": "fas"
+    },
+    {
+     "id": "cocinar",
+     "kind": "word",
+     "text": "cuinar",
+     "es": "cocinar",
+     "emoji": "👩‍🍳",
+     "ex": "El meu pare cuina bé",
+     "exEs": "Mi padre cocina bien",
+     "cloze": "cuina"
+    },
+    {
+     "id": "leer",
+     "kind": "word",
+     "text": "llegir",
+     "es": "leer",
+     "emoji": "📖",
+     "note": "Suena como una «sh» con vibración.",
+     "ex": "Llegeixo un llibre",
+     "exEs": "Leo un libro",
+     "cloze": "Llegeixo"
+    },
+    {
+     "id": "escribir",
+     "kind": "word",
+     "text": "escriure",
+     "es": "escribir",
+     "emoji": "✍️",
+     "ex": "Escric una carta",
+     "exEs": "Escribo una carta",
+     "cloze": "Escric"
+    },
+    {
+     "id": "escuchar",
+     "kind": "word",
+     "text": "escoltar",
+     "es": "escuchar",
+     "emoji": "🎧",
+     "ex": "Escolto música",
+     "exEs": "Escucho música",
+     "cloze": "Escolto"
+    },
+    {
+     "id": "mirar",
+     "kind": "word",
+     "text": "mirar",
+     "es": "mirar",
+     "emoji": "👀",
+     "ex": "Miro la televisió",
+     "exEs": "Miro la televisión",
+     "cloze": "Miro"
+    },
+    {
+     "id": "lavar",
+     "kind": "word",
+     "text": "rentar",
+     "es": "lavar",
+     "emoji": "🧼",
+     "ex": "Rento el cotxe",
+     "exEs": "Lavo el coche",
+     "cloze": "Rento"
+    },
+    {
+     "id": "empezar",
+     "kind": "word",
+     "text": "començar",
+     "es": "empezar",
+     "emoji": "▶️",
+     "note": "La «ç» suena «s».",
+     "ex": "L'escola comença a les vuit",
+     "exEs": "La escuela empieza a las ocho",
+     "cloze": "comença"
+    },
+    {
+     "id": "terminar",
+     "kind": "word",
+     "text": "acabar",
+     "es": "terminar",
+     "emoji": "🏁",
+     "ex": "La pel·lícula acaba tard",
+     "exEs": "La película termina tarde",
+     "cloze": "acaba"
+    },
+    {
+     "id": "el-trabajo",
+     "kind": "word",
+     "text": "la feina",
+     "es": "el trabajo",
+     "alt": [
+      "el treball"
+     ],
+     "emoji": "💼",
+     "gender": "f",
+     "ex": "Vaig a la feina",
+     "exEs": "Voy al trabajo",
+     "cloze": "la feina"
+    },
+    {
+     "id": "cada",
+     "kind": "word",
+     "text": "cada",
+     "es": "cada",
+     "emoji": "🔁",
+     "ex": "Estudio cada dia",
+     "exEs": "Estudio cada día",
+     "cloze": "cada"
+    },
+    {
+     "id": "a-menudo",
+     "kind": "word",
+     "text": "sovint",
+     "es": "a menudo",
+     "emoji": "🔂",
+     "ex": "Sovint menjo peix",
+     "exEs": "A menudo como pescado",
+     "cloze": "Sovint"
+    },
+    {
+     "id": "a-veces",
+     "kind": "word",
+     "text": "de vegades",
+     "es": "a veces",
+     "alt": [
+      "a vegades"
+     ],
+     "emoji": "🎲",
+     "ex": "De vegades bec vi",
+     "exEs": "A veces bebo vino",
+     "cloze": "De vegades"
+    },
+    {
+     "id": "cansado",
+     "kind": "word",
+     "text": "cansat",
+     "es": "cansado",
+     "emoji": "🥱",
+     "ex": "Avui estic cansat",
+     "exEs": "Hoy estoy cansado",
+     "cloze": "cansat"
+    },
+    {
+     "id": "la-ropa",
+     "kind": "word",
+     "text": "la roba",
+     "es": "la ropa",
+     "emoji": "👕",
+     "gender": "f",
+     "ex": "Rento la roba",
+     "exEs": "Lavo la ropa",
+     "cloze": "la roba"
+    },
+    {
+     "id": "la-música",
+     "kind": "word",
+     "text": "la música",
+     "es": "la música",
+     "emoji": "🎵",
+     "gender": "f",
+     "ex": "La música és bona",
+     "exEs": "La música es buena",
+     "cloze": "La música"
+    },
+    {
+     "id": "la-carta",
+     "kind": "word",
+     "text": "la carta",
+     "es": "la carta",
+     "emoji": "✉️",
+     "gender": "f",
+     "ex": "La carta és per a tu",
+     "exEs": "La carta es para ti",
+     "cloze": "La carta"
+    },
+    {
+     "id": "la-película",
+     "kind": "word",
+     "text": "la pel·lícula",
+     "es": "la película",
+     "emoji": "🎬",
+     "gender": "f",
+     "note": "«l·l» es una «l» larga.",
+     "ex": "La pel·lícula és llarga",
+     "exEs": "La película es larga",
+     "cloze": "La pel·lícula"
+    },
+    {
+     "id": "normalmente",
+     "kind": "word",
+     "text": "normalment",
+     "es": "normalmente",
+     "emoji": "📊",
+     "ex": "Normalment menjo a casa",
+     "exEs": "Normalmente como en casa",
+     "cloze": "Normalment"
+    },
+    {
+     "id": "f-me-levanto-a-las-siete",
+     "kind": "phrase",
+     "text": "Em llevo a les set",
+     "es": "Me levanto a las siete"
+    },
+    {
+     "id": "f-qué-haces-hoy",
+     "kind": "phrase",
+     "text": "Què fas avui?",
+     "es": "¿Qué haces hoy?",
+     "alt": [
+      "Què fa avui?"
+     ]
+    },
+    {
+     "id": "f-estoy-cansado",
+     "kind": "phrase",
+     "text": "Estic cansat",
+     "es": "Estoy cansado",
+     "alt": [
+      "Estic cansada"
+     ]
+    },
+    {
+     "id": "f-voy-a-trabajar",
+     "kind": "phrase",
+     "text": "Vaig a treballar",
+     "es": "Voy a trabajar",
+     "alt": [
+      "Vaig a la feina"
+     ],
+     "note": "El final suena «ch»."
+    },
+    {
+     "id": "f-tengo-que-irme",
+     "kind": "phrase",
+     "text": "Me n'he d'anar",
+     "es": "Tengo que irme",
+     "alt": [
+      "He de marxar",
+      "He d'anar-me'n"
+     ]
+    },
+    {
+     "id": "f-que-duermas-bien",
+     "kind": "phrase",
+     "text": "Que dormis bé",
+     "es": "Que duermas bien",
+     "alt": [
+      "Que dormi bé"
+     ]
+    }
+   ],
+   "lessons": [
+    [
+     "despertarse",
+     "levantarse",
+     "dormir",
+     "trabajar",
+     "estudiar",
+     "f-me-levanto-a-las-siete"
+    ],
+    [
+     "hacer",
+     "cocinar",
+     "leer",
+     "escribir",
+     "escuchar",
+     "f-qué-haces-hoy"
+    ],
+    [
+     "mirar",
+     "lavar",
+     "empezar",
+     "terminar",
+     "el-trabajo",
+     "f-estoy-cansado"
+    ],
+    [
+     "cada",
+     "a-menudo",
+     "a-veces",
+     "cansado",
+     "la-ropa",
+     "f-voy-a-trabajar"
+    ],
+    [
+     "la-música",
+     "la-carta",
+     "la-película",
+     "normalmente",
+     "f-tengo-que-irme",
+     "f-que-duermas-bien"
+    ]
+   ],
+   "story": {
+    "title": "Un dia de l'Ana",
+    "titleEs": "Un día de Ana",
+    "lines": [
+     {
+      "text": "L'Ana es lleva a les set.",
+      "es": "Ana se levanta a las siete."
+     },
+     {
+      "text": "Beu cafè i llegeix una mica.",
+      "es": "Bebe café y lee un poco."
+     },
+     {
+      "text": "Després va a la feina amb bicicleta.",
+      "es": "Después va al trabajo en bicicleta."
+     },
+     {
+      "text": "A la tarda estudia llengües.",
+      "es": "Por la tarde estudia idiomas."
+     },
+     {
+      "text": "A la nit està cansada i dorm bé.",
+      "es": "Por la noche está cansada y duerme bien."
+     }
+    ],
+    "questions": [
+     {
+      "q": "¿A qué hora se levanta Ana?",
+      "options": [
+       "A las siete",
+       "A las ocho",
+       "A las diez"
+      ]
+     },
+     {
+      "q": "¿Cómo va al trabajo?",
+      "options": [
+       "En bicicleta",
+       "En coche",
+       "En metro"
+      ]
+     },
+     {
+      "q": "¿Qué hace por la tarde?",
+      "options": [
+       "Estudia",
+       "Cocina",
+       "Mira la televisión"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "u13",
+   "n": 13,
+   "level": "A1",
+   "title": "Colores y ropa",
+   "emoji": "👕",
+   "tip": "Los colores concuerdan: «vermell, vermella», «blau, blava», «verd, verda», «gris, grisa». «Marró» no cambia en femenino.",
+   "items": [
+    {
+     "id": "rojo",
+     "kind": "word",
+     "text": "vermell",
+     "es": "rojo",
+     "emoji": "🔴",
+     "ex": "El cotxe és vermell",
+     "exEs": "El coche es rojo",
+     "cloze": "vermell"
+    },
+    {
+     "id": "azul",
+     "kind": "word",
+     "text": "blau",
+     "es": "azul",
+     "emoji": "🔵",
+     "ex": "La porta és blava",
+     "exEs": "La puerta es azul",
+     "cloze": "blava"
+    },
+    {
+     "id": "verde",
+     "kind": "word",
+     "text": "verd",
+     "es": "verde",
+     "emoji": "🟢",
+     "ex": "El parc és verd",
+     "exEs": "El parque es verde",
+     "cloze": "verd"
+    },
+    {
+     "id": "amarillo",
+     "kind": "word",
+     "text": "groc",
+     "es": "amarillo",
+     "emoji": "🟡",
+     "ex": "L'autobús és groc",
+     "exEs": "El autobús es amarillo",
+     "cloze": "groc"
+    },
+    {
+     "id": "negro",
+     "kind": "word",
+     "text": "negre",
+     "es": "negro",
+     "emoji": "⚫",
+     "ex": "El gat és negre",
+     "exEs": "El gato es negro",
+     "cloze": "negre"
+    },
+    {
+     "id": "blanco",
+     "kind": "word",
+     "text": "blanc",
+     "es": "blanco",
+     "emoji": "⚪",
+     "ex": "La casa és blanca",
+     "exEs": "La casa es blanca",
+     "cloze": "blanca"
+    },
+    {
+     "id": "marrón",
+     "kind": "word",
+     "text": "marró",
+     "es": "marrón",
+     "emoji": "🟤",
+     "ex": "El gos és marró",
+     "exEs": "El perro es marrón",
+     "cloze": "marró"
+    },
+    {
+     "id": "gris",
+     "kind": "word",
+     "text": "gris",
+     "es": "gris",
+     "emoji": "🩶",
+     "ex": "La paret és grisa",
+     "exEs": "La pared es gris",
+     "cloze": "grisa"
+    },
+    {
+     "id": "el-color",
+     "kind": "word",
+     "text": "el color",
+     "es": "el color",
+     "emoji": "🎨",
+     "gender": "m",
+     "ex": "És un color bonic",
+     "exEs": "Es un color bonito",
+     "cloze": "color"
+    },
+    {
+     "id": "la-camisa",
+     "kind": "word",
+     "text": "la camisa",
+     "es": "la camisa",
+     "emoji": "👔",
+     "gender": "f",
+     "ex": "La camisa és blanca",
+     "exEs": "La camisa es blanca",
+     "cloze": "La camisa"
+    },
+    {
+     "id": "la-camiseta",
+     "kind": "word",
+     "text": "la samarreta",
+     "es": "la camiseta",
+     "emoji": "👕",
+     "gender": "f",
+     "ex": "La samarreta és barata",
+     "exEs": "La camiseta es barata",
+     "cloze": "La samarreta"
+    },
+    {
+     "id": "los-pantalones",
+     "kind": "word",
+     "text": "els pantalons",
+     "es": "los pantalones",
+     "emoji": "👖",
+     "gender": "m",
+     "ex": "Els pantalons són llargs",
+     "exEs": "Los pantalones son largos",
+     "cloze": "Els pantalons"
+    },
+    {
+     "id": "el-zapato",
+     "kind": "word",
+     "text": "la sabata",
+     "es": "el zapato",
+     "emoji": "👞",
+     "gender": "f",
+     "ex": "La sabata és negra",
+     "exEs": "El zapato es negro",
+     "cloze": "La sabata"
+    },
+    {
+     "id": "el-vestido",
+     "kind": "word",
+     "text": "el vestit",
+     "es": "el vestido",
+     "emoji": "👗",
+     "gender": "m",
+     "ex": "El vestit és vermell",
+     "exEs": "El vestido es rojo",
+     "cloze": "El vestit"
+    },
+    {
+     "id": "la-falda",
+     "kind": "word",
+     "text": "la faldilla",
+     "es": "la falda",
+     "emoji": "👗",
+     "gender": "f",
+     "ex": "La faldilla és verda",
+     "exEs": "La falda es verde",
+     "cloze": "La faldilla"
+    },
+    {
+     "id": "el-abrigo",
+     "kind": "word",
+     "text": "l'abric",
+     "es": "el abrigo",
+     "emoji": "🧥",
+     "gender": "m",
+     "ex": "L'abric és car",
+     "exEs": "El abrigo es caro",
+     "cloze": "L'abric"
+    },
+    {
+     "id": "el-sombrero",
+     "kind": "word",
+     "text": "el barret",
+     "es": "el sombrero",
+     "emoji": "👒",
+     "gender": "m",
+     "ex": "El barret és vell",
+     "exEs": "El sombrero es viejo",
+     "cloze": "El barret"
+    },
+    {
+     "id": "llevar-puesto",
+     "kind": "word",
+     "text": "portar posat",
+     "es": "llevar puesto",
+     "alt": [
+      "portar"
+     ],
+     "emoji": "🧍",
+     "ex": "Ella porta un vestit vermell",
+     "exEs": "Ella lleva un vestido rojo",
+     "cloze": "porta"
+    },
+    {
+     "id": "la-talla",
+     "kind": "word",
+     "text": "la talla",
+     "es": "la talla",
+     "emoji": "📐",
+     "gender": "f",
+     "ex": "Quina talla és?",
+     "exEs": "¿Qué talla es?",
+     "cloze": "talla"
+    },
+    {
+     "id": "corto",
+     "kind": "word",
+     "text": "curt",
+     "es": "corto",
+     "emoji": "✂️",
+     "ex": "La faldilla és curta",
+     "exEs": "La falda es corta",
+     "cloze": "curta"
+    },
+    {
+     "id": "las-gafas",
+     "kind": "word",
+     "text": "les ulleres",
+     "es": "las gafas",
+     "emoji": "👓",
+     "gender": "f",
+     "ex": "Busco les meves ulleres",
+     "exEs": "Busco mis gafas",
+     "cloze": "ulleres"
+    },
+    {
+     "id": "el-reloj",
+     "kind": "word",
+     "text": "el rellotge",
+     "es": "el reloj",
+     "emoji": "⌚",
+     "gender": "m",
+     "note": "Suena como una «sh» con vibración.",
+     "ex": "El rellotge és car",
+     "exEs": "El reloj es caro",
+     "cloze": "El rellotge"
+    },
+    {
+     "id": "el-bolso",
+     "kind": "word",
+     "text": "la bossa de mà",
+     "es": "el bolso",
+     "alt": [
+      "el bolso"
+     ],
+     "emoji": "👜",
+     "gender": "f",
+     "ex": "La bossa de mà és marró",
+     "exEs": "El bolso es marrón",
+     "cloze": "La bossa de mà"
+    },
+    {
+     "id": "qué",
+     "kind": "word",
+     "text": "què",
+     "es": "qué",
+     "emoji": "❓",
+     "ex": "Què és això?",
+     "exEs": "¿Qué es esto?",
+     "cloze": "Què"
+    },
+    {
+     "id": "f-puedo-probármelo",
+     "kind": "phrase",
+     "text": "Me'l puc emprovar?",
+     "es": "¿Puedo probármelo?",
+     "alt": [
+      "Me la puc emprovar?"
+     ]
+    },
+    {
+     "id": "f-lo-tiene-en-negro",
+     "kind": "phrase",
+     "text": "El té en negre?",
+     "es": "¿Lo tiene en negro?",
+     "alt": [
+      "La té en negre?"
+     ]
+    },
+    {
+     "id": "f-es-demasiado-grande",
+     "kind": "phrase",
+     "text": "És massa gran",
+     "es": "Es demasiado grande",
+     "alt": [
+      "M'és massa gran"
+     ]
+    },
+    {
+     "id": "f-de-qué-color-es",
+     "kind": "phrase",
+     "text": "De quin color és?",
+     "es": "¿De qué color es?"
+    },
+    {
+     "id": "f-te-queda-bien",
+     "kind": "phrase",
+     "text": "Et queda bé",
+     "es": "Te queda bien",
+     "alt": [
+      "Li queda bé"
+     ]
+    },
+    {
+     "id": "f-mi-color-favorito-es-el-azul",
+     "kind": "phrase",
+     "text": "El meu color preferit és el blau",
+     "es": "Mi color favorito es el azul"
+    }
+   ],
+   "lessons": [
+    [
+     "rojo",
+     "azul",
+     "verde",
+     "amarillo",
+     "negro",
+     "f-puedo-probármelo"
+    ],
+    [
+     "blanco",
+     "marrón",
+     "gris",
+     "el-color",
+     "la-camisa",
+     "f-lo-tiene-en-negro"
+    ],
+    [
+     "la-camiseta",
+     "los-pantalones",
+     "el-zapato",
+     "el-vestido",
+     "la-falda",
+     "f-es-demasiado-grande"
+    ],
+    [
+     "el-abrigo",
+     "el-sombrero",
+     "llevar-puesto",
+     "la-talla",
+     "corto",
+     "f-de-qué-color-es"
+    ],
+    [
+     "las-gafas",
+     "el-reloj",
+     "el-bolso",
+     "qué",
+     "f-te-queda-bien",
+     "f-mi-color-favorito-es-el-azul"
+    ]
+   ],
+   "story": {
+    "title": "El vestit",
+    "titleEs": "El vestido",
+    "lines": [
+     {
+      "text": "L'Ana busca un vestit.",
+      "es": "Ana busca un vestido."
+     },
+     {
+      "text": "El vestit vermell és bonic, però molt car.",
+      "es": "El vestido rojo es bonito, pero muy caro."
+     },
+     {
+      "text": "El vestit verd és massa curt.",
+      "es": "El vestido verde es demasiado corto."
+     },
+     {
+      "text": "El blau és barat i bonic.",
+      "es": "El azul es barato y bonito."
+     },
+     {
+      "text": "L'Ana compra el vestit blau.",
+      "es": "Ana compra el vestido azul."
+     }
+    ],
+    "questions": [
+     {
+      "q": "¿Cómo es el vestido rojo?",
+      "options": [
+       "Bonito y caro",
+       "Barato",
+       "Corto"
+      ]
+     },
+     {
+      "q": "¿Qué problema tiene el verde?",
+      "options": [
+       "Es corto",
+       "Es caro",
+       "Es viejo"
+      ]
+     },
+     {
+      "q": "¿Cuál compra?",
+      "options": [
+       "El azul",
+       "El rojo",
+       "El verde"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "u14",
+   "n": 14,
+   "level": "A1",
+   "title": "El tiempo y las estaciones",
+   "emoji": "☀️",
+   "tip": "El tiempo: «fa calor», «fa fred», «plou» (llueve), «neva».",
+   "items": [
+    {
+     "id": "el-sol",
+     "kind": "word",
+     "text": "el sol",
+     "es": "el sol",
+     "emoji": "☀️",
+     "gender": "m",
+     "ex": "El sol és calent",
+     "exEs": "El sol está caliente",
+     "cloze": "El sol"
+    },
+    {
+     "id": "la-lluvia",
+     "kind": "word",
+     "text": "la pluja",
+     "es": "la lluvia",
+     "emoji": "🌧️",
+     "gender": "f",
+     "note": "Suena como una «sh» con vibración.",
+     "ex": "La pluja és freda",
+     "exEs": "La lluvia está fría",
+     "cloze": "La pluja"
+    },
+    {
+     "id": "la-nieve",
+     "kind": "word",
+     "text": "la neu",
+     "es": "la nieve",
+     "emoji": "❄️",
+     "gender": "f",
+     "ex": "La neu és blanca",
+     "exEs": "La nieve es blanca",
+     "cloze": "La neu"
+    },
+    {
+     "id": "el-viento",
+     "kind": "word",
+     "text": "el vent",
+     "es": "el viento",
+     "emoji": "💨",
+     "gender": "m",
+     "ex": "El vent és fort",
+     "exEs": "El viento es fuerte",
+     "cloze": "El vent"
+    },
+    {
+     "id": "la-nube",
+     "kind": "word",
+     "text": "el núvol",
+     "es": "la nube",
+     "emoji": "☁️",
+     "gender": "m",
+     "ex": "El núvol és gris",
+     "exEs": "La nube es gris",
+     "cloze": "El núvol"
+    },
+    {
+     "id": "el-cielo",
+     "kind": "word",
+     "text": "el cel",
+     "es": "el cielo",
+     "emoji": "🌌",
+     "gender": "m",
+     "ex": "El cel és blau",
+     "exEs": "El cielo es azul",
+     "cloze": "El cel"
+    },
+    {
+     "id": "el-verano",
+     "kind": "word",
+     "text": "l'estiu",
+     "es": "el verano",
+     "emoji": "🏖️",
+     "gender": "m",
+     "ex": "L'estiu és calorós",
+     "exEs": "El verano es caliente",
+     "cloze": "L'estiu"
+    },
+    {
+     "id": "el-invierno",
+     "kind": "word",
+     "text": "l'hivern",
+     "es": "el invierno",
+     "emoji": "⛄",
+     "gender": "m",
+     "ex": "L'hivern és fred",
+     "exEs": "El invierno es frío",
+     "cloze": "L'hivern"
+    },
+    {
+     "id": "la-primavera",
+     "kind": "word",
+     "text": "la primavera",
+     "es": "la primavera",
+     "emoji": "🌸",
+     "gender": "f",
+     "ex": "La primavera és bonica",
+     "exEs": "La primavera es bonita",
+     "cloze": "La primavera"
+    },
+    {
+     "id": "el-otoño",
+     "kind": "word",
+     "text": "la tardor",
+     "es": "el otoño",
+     "emoji": "🍂",
+     "gender": "f",
+     "ex": "La tardor arriba aviat",
+     "exEs": "El otoño llega pronto",
+     "cloze": "La tardor"
+    },
+    {
+     "id": "el-paraguas",
+     "kind": "word",
+     "text": "el paraigua",
+     "es": "el paraguas",
+     "emoji": "☂️",
+     "gender": "m",
+     "ex": "Necessito un paraigua",
+     "exEs": "Necesito un paraguas",
+     "cloze": "paraigua"
+    },
+    {
+     "id": "fuerte",
+     "kind": "word",
+     "text": "fort",
+     "es": "fuerte",
+     "emoji": "💪",
+     "ex": "La pluja és forta",
+     "exEs": "La lluvia es fuerte",
+     "cloze": "forta"
+    },
+    {
+     "id": "el-mar",
+     "kind": "word",
+     "text": "el mar",
+     "es": "el mar",
+     "alt": [
+      "la mar"
+     ],
+     "emoji": "🌊",
+     "gender": "m",
+     "ex": "El mar és blau",
+     "exEs": "El mar es azul",
+     "cloze": "El mar"
+    },
+    {
+     "id": "la-playa",
+     "kind": "word",
+     "text": "la platja",
+     "es": "la playa",
+     "emoji": "🏖️",
+     "gender": "f",
+     "note": "Suena como una «sh» con vibración.",
+     "ex": "La platja és a prop",
+     "exEs": "La playa está cerca",
+     "cloze": "La platja"
+    },
+    {
+     "id": "la-montaña",
+     "kind": "word",
+     "text": "la muntanya",
+     "es": "la montaña",
+     "emoji": "⛰️",
+     "gender": "f",
+     "note": "«ny» suena «ñ».",
+     "ex": "La muntanya és alta",
+     "exEs": "La montaña es alta",
+     "cloze": "La muntanya"
+    },
+    {
+     "id": "el-río",
+     "kind": "word",
+     "text": "el riu",
+     "es": "el río",
+     "emoji": "🏞️",
+     "gender": "m",
+     "ex": "El riu és llarg",
+     "exEs": "El río es largo",
+     "cloze": "El riu"
+    },
+    {
+     "id": "el-árbol",
+     "kind": "word",
+     "text": "l'arbre",
+     "es": "el árbol",
+     "emoji": "🌳",
+     "gender": "m",
+     "ex": "L'arbre és vell",
+     "exEs": "El árbol es viejo",
+     "cloze": "L'arbre"
+    },
+    {
+     "id": "la-flor",
+     "kind": "word",
+     "text": "la flor",
+     "es": "la flor",
+     "emoji": "🌼",
+     "gender": "f",
+     "ex": "La flor és groga",
+     "exEs": "La flor es amarilla",
+     "cloze": "La flor"
+    },
+    {
+     "id": "pronto",
+     "kind": "word",
+     "text": "aviat",
+     "es": "pronto",
+     "emoji": "🔜",
+     "ex": "El tren arriba aviat",
+     "exEs": "El tren llega pronto",
+     "cloze": "aviat"
+    },
+    {
+     "id": "quizás",
+     "kind": "word",
+     "text": "potser",
+     "es": "quizás",
+     "emoji": "🤷",
+     "ex": "Potser demà",
+     "exEs": "Quizás mañana",
+     "cloze": "Potser"
+    },
+    {
+     "id": "cuando",
+     "kind": "word",
+     "text": "quan",
+     "es": "cuando",
+     "emoji": "⏰",
+     "ex": "Llegeixo quan tinc temps",
+     "exEs": "Leo cuando tengo tiempo",
+     "cloze": "quan"
+    },
+    {
+     "id": "el-tiempo-que-pasa",
+     "kind": "word",
+     "text": "el temps",
+     "es": "el tiempo (que pasa)",
+     "emoji": "⏳",
+     "gender": "m",
+     "ex": "No tinc temps",
+     "exEs": "No tengo tiempo",
+     "cloze": "temps"
+    },
+    {
+     "id": "porque",
+     "kind": "word",
+     "text": "perquè",
+     "es": "porque",
+     "emoji": "💡",
+     "ex": "Bec aigua perquè tinc set",
+     "exEs": "Bebo agua porque tengo sed",
+     "cloze": "perquè"
+    },
+    {
+     "id": "el-animal",
+     "kind": "word",
+     "text": "l'animal",
+     "es": "el animal",
+     "emoji": "🦁",
+     "gender": "m",
+     "ex": "El gat és un animal",
+     "exEs": "El gato es un animal",
+     "cloze": "animal"
+    },
+    {
+     "id": "f-hoy-hace-calor",
+     "kind": "phrase",
+     "text": "Avui fa calor",
+     "es": "Hoy hace calor"
+    },
+    {
+     "id": "f-hace-frío",
+     "kind": "phrase",
+     "text": "Fa fred",
+     "es": "Hace frío"
+    },
+    {
+     "id": "f-está-lloviendo",
+     "kind": "phrase",
+     "text": "Està plovent",
+     "es": "Está lloviendo",
+     "alt": [
+      "Plou"
+     ]
+    },
+    {
+     "id": "f-qué-tiempo-hace",
+     "kind": "phrase",
+     "text": "Quin temps fa?",
+     "es": "¿Qué tiempo hace?"
+    },
+    {
+     "id": "f-hace-buen-tiempo",
+     "kind": "phrase",
+     "text": "Fa bon temps",
+     "es": "Hace buen tiempo"
+    },
+    {
+     "id": "f-tengo-frío",
+     "kind": "phrase",
+     "text": "Tinc fred",
+     "es": "Tengo frío"
+    }
+   ],
+   "lessons": [
+    [
+     "el-sol",
+     "la-lluvia",
+     "la-nieve",
+     "el-viento",
+     "la-nube",
+     "f-hoy-hace-calor"
+    ],
+    [
+     "el-cielo",
+     "el-verano",
+     "el-invierno",
+     "la-primavera",
+     "el-otoño",
+     "f-hace-frío"
+    ],
+    [
+     "el-paraguas",
+     "fuerte",
+     "el-mar",
+     "la-playa",
+     "la-montaña",
+     "f-está-lloviendo"
+    ],
+    [
+     "el-río",
+     "el-árbol",
+     "la-flor",
+     "pronto",
+     "quizás",
+     "f-qué-tiempo-hace"
+    ],
+    [
+     "cuando",
+     "el-tiempo-que-pasa",
+     "porque",
+     "el-animal",
+     "f-hace-buen-tiempo",
+     "f-tengo-frío"
+    ]
+   ],
+   "story": {
+    "title": "A la platja",
+    "titleEs": "En la playa",
+    "lines": [
+     {
+      "text": "És estiu i fa calor.",
+      "es": "Es verano y hace calor."
+     },
+     {
+      "text": "L'Ana i en Leo van a la platja.",
+      "es": "Ana y Leo van a la playa."
+     },
+     {
+      "text": "El mar és blau i el cel també.",
+      "es": "El mar es azul y el cielo también."
+     },
+     {
+      "text": "A la tarda arriba un núvol gris.",
+      "es": "Por la tarde llega una nube gris."
+     },
+     {
+      "text": "L'Ana té un paraigua, però en Leo no.",
+      "es": "Ana tiene un paraguas, pero Leo no."
+     }
+    ],
+    "questions": [
+     {
+      "q": "¿Qué estación es?",
+      "options": [
+       "Verano",
+       "Invierno",
+       "Otoño"
+      ]
+     },
+     {
+      "q": "¿Adónde van?",
+      "options": [
+       "A la playa",
+       "A la montaña",
+       "Al río"
+      ]
+     },
+     {
+      "q": "¿Quién tiene paraguas?",
+      "options": [
+       "Ana",
+       "Leo",
+       "Nadie"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "u15",
+   "n": 15,
+   "level": "A1",
+   "title": "Tiempo libre",
+   "emoji": "⚽",
+   "tip": "«Jugar» es «jugar a»: «jugo a futbol». Tocar un instrumento: «tocar la guitarra».",
+   "items": [
+    {
+     "id": "el-juego",
+     "kind": "word",
+     "text": "el joc",
+     "es": "el juego",
+     "emoji": "🎲",
+     "gender": "m",
+     "note": "Suena como una «sh» con vibración.",
+     "ex": "El joc és fàcil",
+     "exEs": "El juego es fácil",
+     "cloze": "El joc"
+    },
+    {
+     "id": "jugar",
+     "kind": "word",
+     "text": "jugar",
+     "es": "jugar",
+     "emoji": "🎮",
+     "note": "Suena como una «sh» con vibración.",
+     "ex": "Els nens juguen al parc",
+     "exEs": "Los niños juegan en el parque",
+     "cloze": "juguen"
+    },
+    {
+     "id": "el-fútbol",
+     "kind": "word",
+     "text": "el futbol",
+     "es": "el fútbol",
+     "emoji": "⚽",
+     "gender": "m",
+     "ex": "Jugo a futbol",
+     "exEs": "Juego al fútbol",
+     "cloze": "futbol"
+    },
+    {
+     "id": "el-deporte",
+     "kind": "word",
+     "text": "l'esport",
+     "es": "el deporte",
+     "emoji": "🏅",
+     "gender": "m",
+     "ex": "El futbol és un esport",
+     "exEs": "El fútbol es un deporte",
+     "cloze": "esport"
+    },
+    {
+     "id": "nadar",
+     "kind": "word",
+     "text": "nedar",
+     "es": "nadar",
+     "emoji": "🏊",
+     "ex": "Nedo al mar",
+     "exEs": "Nado en el mar",
+     "cloze": "Nedo"
+    },
+    {
+     "id": "correr",
+     "kind": "word",
+     "text": "córrer",
+     "es": "correr",
+     "emoji": "🏃",
+     "ex": "Corro cada matí",
+     "exEs": "Corro cada mañana",
+     "cloze": "Corro"
+    },
+    {
+     "id": "caminar",
+     "kind": "word",
+     "text": "caminar",
+     "es": "caminar",
+     "emoji": "🚶",
+     "ex": "Caminem pel parc",
+     "exEs": "Caminamos en el parque",
+     "cloze": "Caminem"
+    },
+    {
+     "id": "bailar",
+     "kind": "word",
+     "text": "ballar",
+     "es": "bailar",
+     "emoji": "💃",
+     "ex": "Ella balla bé",
+     "exEs": "Ella baila bien",
+     "cloze": "balla"
+    },
+    {
+     "id": "cantar",
+     "kind": "word",
+     "text": "cantar",
+     "es": "cantar",
+     "emoji": "🎤",
+     "ex": "La meva germana canta",
+     "exEs": "Mi hermana canta",
+     "cloze": "canta"
+    },
+    {
+     "id": "el-cine",
+     "kind": "word",
+     "text": "el cinema",
+     "es": "el cine",
+     "emoji": "🎦",
+     "gender": "m",
+     "ex": "Anem al cinema",
+     "exEs": "Vamos al cine",
+     "cloze": "cinema"
+    },
+    {
+     "id": "la-fiesta",
+     "kind": "word",
+     "text": "la festa",
+     "es": "la fiesta",
+     "emoji": "🎉",
+     "gender": "f",
+     "ex": "La festa és avui",
+     "exEs": "La fiesta es hoy",
+     "cloze": "La festa"
+    },
+    {
+     "id": "divertido",
+     "kind": "word",
+     "text": "divertit",
+     "es": "divertido",
+     "emoji": "😄",
+     "ex": "El joc és divertit",
+     "exEs": "El juego es divertido",
+     "cloze": "divertit"
+    },
+    {
+     "id": "aburrido",
+     "kind": "word",
+     "text": "avorrit",
+     "es": "aburrido",
+     "emoji": "😑",
+     "ex": "La pel·lícula és avorrida",
+     "exEs": "La película es aburrida",
+     "cloze": "avorrida"
+    },
+    {
+     "id": "interesante",
+     "kind": "word",
+     "text": "interessant",
+     "es": "interesante",
+     "emoji": "🤓",
+     "ex": "El llibre és interessant",
+     "exEs": "El libro es interesante",
+     "cloze": "interessant"
+    },
+    {
+     "id": "gustar",
+     "kind": "word",
+     "text": "agradar",
+     "es": "gustar",
+     "emoji": "❤️",
+     "ex": "M'agrada la música",
+     "exEs": "Me gusta la música",
+     "cloze": "agrada"
+    },
+    {
+     "id": "preferir",
+     "kind": "word",
+     "text": "preferir",
+     "es": "preferir",
+     "emoji": "⭐",
+     "ex": "Prefereixo el te",
+     "exEs": "Prefiero el té",
+     "cloze": "Prefereixo"
+    },
+    {
+     "id": "poder",
+     "kind": "word",
+     "text": "poder",
+     "es": "poder",
+     "alt": [
+      "saber"
+     ],
+     "emoji": "💪",
+     "ex": "Puc nedar",
+     "exEs": "Puedo nadar",
+     "cloze": "Puc"
+    },
+    {
+     "id": "la-guitarra",
+     "kind": "word",
+     "text": "la guitarra",
+     "es": "la guitarra",
+     "emoji": "🎸",
+     "gender": "f",
+     "ex": "La guitarra és vella",
+     "exEs": "La guitarra es vieja",
+     "cloze": "La guitarra"
+    },
+    {
+     "id": "la-canción",
+     "kind": "word",
+     "text": "la cançó",
+     "es": "la canción",
+     "emoji": "🎶",
+     "gender": "f",
+     "note": "La «ç» suena «s».",
+     "ex": "La cançó és bonica",
+     "exEs": "La canción es bonita",
+     "cloze": "La cançó"
+    },
+    {
+     "id": "juntos",
+     "kind": "word",
+     "text": "junts",
+     "es": "juntos",
+     "emoji": "👫",
+     "note": "Suena como una «sh» con vibración.",
+     "ex": "Mengem junts",
+     "exEs": "Comemos juntos",
+     "cloze": "junts"
+    },
+    {
+     "id": "solo-sin-compañía",
+     "kind": "word",
+     "text": "sol",
+     "es": "solo (sin compañía)",
+     "emoji": "🧍",
+     "ex": "Viatjo sol",
+     "exEs": "Viajo solo",
+     "cloze": "sol"
+    },
+    {
+     "id": "fácil",
+     "kind": "word",
+     "text": "fàcil",
+     "es": "fácil",
+     "emoji": "🟢",
+     "ex": "El joc és fàcil",
+     "exEs": "El juego es fácil",
+     "cloze": "fàcil"
+    },
+    {
+     "id": "difícil",
+     "kind": "word",
+     "text": "difícil",
+     "es": "difícil",
+     "emoji": "🔴",
+     "ex": "El llibre és difícil",
+     "exEs": "El libro es difícil",
+     "cloze": "difícil"
+    },
+    {
+     "id": "feliz",
+     "kind": "word",
+     "text": "feliç",
+     "es": "feliz",
+     "emoji": "😊",
+     "note": "La «ç» suena «s».",
+     "ex": "El nen és feliç",
+     "exEs": "El niño es feliz",
+     "cloze": "feliç"
+    },
+    {
+     "id": "f-qué-te-gusta-hacer",
+     "kind": "phrase",
+     "text": "Què t'agrada fer?",
+     "es": "¿Qué te gusta hacer?"
+    },
+    {
+     "id": "f-me-gusta-viajar",
+     "kind": "phrase",
+     "text": "M'agrada viatjar",
+     "es": "Me gusta viajar",
+     "note": "Suena como una «sh» con vibración."
+    },
+    {
+     "id": "f-quieres-ir-al-cine",
+     "kind": "phrase",
+     "text": "Vols anar al cinema?",
+     "es": "¿Quieres ir al cine?"
+    },
+    {
+     "id": "f-qué-buena-idea",
+     "kind": "phrase",
+     "text": "Quina bona idea!",
+     "es": "¡Qué buena idea!",
+     "alt": [
+      "Bona idea!"
+     ]
+    },
+    {
+     "id": "f-vamos",
+     "kind": "phrase",
+     "text": "Som-hi!",
+     "es": "¡Vamos!",
+     "alt": [
+      "Anem!"
+     ]
+    },
+    {
+     "id": "f-lo-siento-no-puedo",
+     "kind": "phrase",
+     "text": "Ho sento, no puc",
+     "es": "Lo siento, no puedo",
+     "alt": [
+      "Em sap greu, no puc"
+     ]
+    }
+   ],
+   "lessons": [
+    [
+     "el-juego",
+     "jugar",
+     "el-fútbol",
+     "el-deporte",
+     "nadar",
+     "f-qué-te-gusta-hacer"
+    ],
+    [
+     "correr",
+     "caminar",
+     "bailar",
+     "cantar",
+     "el-cine",
+     "f-me-gusta-viajar"
+    ],
+    [
+     "la-fiesta",
+     "divertido",
+     "aburrido",
+     "interesante",
+     "gustar",
+     "f-quieres-ir-al-cine"
+    ],
+    [
+     "preferir",
+     "poder",
+     "la-guitarra",
+     "la-canción",
+     "juntos",
+     "f-qué-buena-idea"
+    ],
+    [
+     "solo-sin-compañía",
+     "fácil",
+     "difícil",
+     "feliz",
+     "f-vamos",
+     "f-lo-siento-no-puedo"
+    ]
+   ],
+   "story": {
+    "title": "La festa",
+    "titleEs": "La fiesta",
+    "lines": [
+     {
+      "text": "Avui hi ha una festa a casa d'en Leo.",
+      "es": "Hoy hay una fiesta en casa de Leo."
+     },
+     {
+      "text": "La música és bona i l'Ana balla.",
+      "es": "La música es buena y Ana baila."
+     },
+     {
+      "text": "En Leo prefereix cantar.",
+      "es": "Leo prefiere cantar."
+     },
+     {
+      "text": "Canta una cançó vella i divertida.",
+      "es": "Canta una canción vieja y divertida."
+     },
+     {
+      "text": "Tots són feliços.",
+      "es": "Todos son felices."
+     }
+    ],
+    "questions": [
+     {
+      "q": "¿Dónde es la fiesta?",
+      "options": [
+       "En casa de Leo",
+       "En el cine",
+       "En el parque"
+      ]
+     },
+     {
+      "q": "¿Qué hace Ana?",
+      "options": [
+       "Baila",
+       "Canta",
+       "Cocina"
+      ]
+     },
+     {
+      "q": "¿Cómo es la canción?",
+      "options": [
+       "Vieja y divertida",
+       "Nueva",
+       "Aburrida"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "u16",
+   "n": 16,
+   "level": "A1",
+   "title": "En el hotel",
+   "emoji": "🏨",
+   "tip": "Los ordinales: «primer, segon, tercer, quart, cinquè». En femenino: «primera, segona…, cinquena».",
+   "items": [
+    {
+     "id": "el-hotel",
+     "kind": "word",
+     "text": "l'hotel",
+     "es": "el hotel",
+     "emoji": "🏨",
+     "gender": "m",
+     "ex": "L'hotel és a prop",
+     "exEs": "El hotel está cerca",
+     "cloze": "L'hotel"
+    },
+    {
+     "id": "la-reserva",
+     "kind": "word",
+     "text": "la reserva",
+     "es": "la reserva",
+     "emoji": "📒",
+     "gender": "f",
+     "ex": "Tinc una reserva",
+     "exEs": "Tengo una reserva",
+     "cloze": "reserva"
+    },
+    {
+     "id": "la-recepción",
+     "kind": "word",
+     "text": "la recepció",
+     "es": "la recepción",
+     "emoji": "🛎️",
+     "gender": "f",
+     "ex": "La recepció és oberta",
+     "exEs": "La recepción está abierta",
+     "cloze": "La recepció"
+    },
+    {
+     "id": "el-huésped",
+     "kind": "word",
+     "text": "l'hoste",
+     "es": "el huésped",
+     "emoji": "🧳",
+     "gender": "m",
+     "ex": "L'hoste està cansat",
+     "exEs": "El huésped está cansado",
+     "cloze": "L'hoste"
+    },
+    {
+     "id": "el-ascensor",
+     "kind": "word",
+     "text": "l'ascensor",
+     "es": "el ascensor",
+     "emoji": "🛗",
+     "gender": "m",
+     "ex": "L'ascensor és lent",
+     "exEs": "El ascensor es lento",
+     "cloze": "L'ascensor"
+    },
+    {
+     "id": "la-escalera",
+     "kind": "word",
+     "text": "l'escala",
+     "es": "la escalera",
+     "emoji": "🪜",
+     "gender": "f",
+     "ex": "L'escala és llarga",
+     "exEs": "La escalera es larga",
+     "cloze": "L'escala"
+    },
+    {
+     "id": "la-planta-nivel",
+     "kind": "word",
+     "text": "la planta",
+     "es": "la planta (nivel)",
+     "alt": [
+      "el pis"
+     ],
+     "emoji": "🏢",
+     "gender": "f",
+     "ex": "L'habitació és a la segona planta",
+     "exEs": "La habitación está en la segunda planta",
+     "cloze": "planta"
+    },
+    {
+     "id": "la-toalla",
+     "kind": "word",
+     "text": "la tovallola",
+     "es": "la toalla",
+     "emoji": "🧺",
+     "gender": "f",
+     "ex": "Necessito una tovallola",
+     "exEs": "Necesito una toalla",
+     "cloze": "tovallola"
+    },
+    {
+     "id": "el-jabón",
+     "kind": "word",
+     "text": "el sabó",
+     "es": "el jabón",
+     "emoji": "🧼",
+     "gender": "m",
+     "ex": "No hi ha sabó",
+     "exEs": "No hay jabón",
+     "cloze": "sabó"
+    },
+    {
+     "id": "la-manta",
+     "kind": "word",
+     "text": "la manta",
+     "es": "la manta",
+     "emoji": "🛌",
+     "gender": "f",
+     "ex": "La manta és neta",
+     "exEs": "La manta está limpia",
+     "cloze": "La manta"
+    },
+    {
+     "id": "la-contraseña",
+     "kind": "word",
+     "text": "la contrasenya",
+     "es": "la contraseña",
+     "emoji": "🔐",
+     "gender": "f",
+     "note": "«ny» suena «ñ».",
+     "ex": "La contrasenya és llarga",
+     "exEs": "La contraseña es larga",
+     "cloze": "La contrasenya"
+    },
+    {
+     "id": "el-problema",
+     "kind": "word",
+     "text": "el problema",
+     "es": "el problema",
+     "emoji": "⚠️",
+     "gender": "m",
+     "ex": "Tinc un problema",
+     "exEs": "Tengo un problema",
+     "cloze": "problema"
+    },
+    {
+     "id": "funcionar",
+     "kind": "word",
+     "text": "funcionar",
+     "es": "funcionar",
+     "emoji": "⚙️",
+     "ex": "La dutxa no funciona",
+     "exEs": "La ducha no funciona",
+     "cloze": "funciona"
+    },
+    {
+     "id": "quedarse",
+     "kind": "word",
+     "text": "quedar-se",
+     "es": "quedarse",
+     "emoji": "🏨",
+     "ex": "Em quedo tres nits",
+     "exEs": "Me quedo tres noches",
+     "cloze": "quedo"
+    },
+    {
+     "id": "dejar",
+     "kind": "word",
+     "text": "deixar",
+     "es": "dejar",
+     "emoji": "📥",
+     "note": "Suena «sh».",
+     "ex": "Deixo la maleta aquí",
+     "exEs": "Dejo la maleta aquí",
+     "cloze": "Deixo"
+    },
+    {
+     "id": "primero",
+     "kind": "word",
+     "text": "primer",
+     "es": "primero",
+     "emoji": "🥇",
+     "ex": "És el primer dia",
+     "exEs": "Es el primer día",
+     "cloze": "primer"
+    },
+    {
+     "id": "segundo",
+     "kind": "word",
+     "text": "segon",
+     "es": "segundo",
+     "emoji": "🥈",
+     "ex": "És el segon dia",
+     "exEs": "Es el segundo día",
+     "cloze": "segon"
+    },
+    {
+     "id": "último",
+     "kind": "word",
+     "text": "últim",
+     "es": "último",
+     "alt": [
+      "darrer"
+     ],
+     "emoji": "🔚",
+     "ex": "És l'últim tren",
+     "exEs": "Es el último tren",
+     "cloze": "últim"
+    },
+    {
+     "id": "tranquilo",
+     "kind": "word",
+     "text": "tranquil",
+     "es": "tranquilo",
+     "emoji": "🤫",
+     "ex": "L'habitació és tranquil·la",
+     "exEs": "La habitación es tranquila",
+     "cloze": "tranquil·la"
+    },
+    {
+     "id": "ruidoso",
+     "kind": "word",
+     "text": "sorollós",
+     "es": "ruidoso",
+     "emoji": "🔊",
+     "ex": "El carrer és sorollós",
+     "exEs": "La calle es ruidosa",
+     "cloze": "sorollós"
+    },
+    {
+     "id": "gratis",
+     "kind": "word",
+     "text": "gratis",
+     "es": "gratis",
+     "alt": [
+      "gratuït"
+     ],
+     "emoji": "🆓",
+     "ex": "L'esmorzar és gratis",
+     "exEs": "El desayuno es gratis",
+     "cloze": "gratis"
+    },
+    {
+     "id": "incluido",
+     "kind": "word",
+     "text": "inclòs",
+     "es": "incluido",
+     "emoji": "✅",
+     "ex": "L'esmorzar està inclòs",
+     "exEs": "El desayuno está incluido",
+     "cloze": "inclòs"
+    },
+    {
+     "id": "la-vista",
+     "kind": "word",
+     "text": "la vista",
+     "es": "la vista",
+     "emoji": "🌅",
+     "gender": "f",
+     "ex": "La vista és bonica",
+     "exEs": "La vista es bonita",
+     "cloze": "La vista"
+    },
+    {
+     "id": "roto",
+     "kind": "word",
+     "text": "trencat",
+     "es": "roto",
+     "alt": [
+      "espatllat"
+     ],
+     "emoji": "💔",
+     "ex": "L'ascensor està espatllat",
+     "exEs": "El ascensor está roto",
+     "cloze": "espatllat"
+    },
+    {
+     "id": "f-tengo-una-reserva",
+     "kind": "phrase",
+     "text": "Tinc una reserva",
+     "es": "Tengo una reserva"
+    },
+    {
+     "id": "f-tiene-una-habitación-libre",
+     "kind": "phrase",
+     "text": "Té una habitació lliure?",
+     "es": "¿Tiene una habitación libre?",
+     "alt": [
+      "Teniu una habitació lliure?"
+     ]
+    },
+    {
+     "id": "f-para-dos-noches",
+     "kind": "phrase",
+     "text": "Per a dues nits",
+     "es": "Para dos noches",
+     "alt": [
+      "Per dues nits"
+     ]
+    },
+    {
+     "id": "f-el-desayuno-está-incluido",
+     "kind": "phrase",
+     "text": "L'esmorzar està inclòs?",
+     "es": "¿El desayuno está incluido?",
+     "alt": [
+      "L'esmorzar hi està inclòs?"
+     ]
+    },
+    {
+     "id": "f-cuál-es-la-contraseña-del-wifi",
+     "kind": "phrase",
+     "text": "Quina és la contrasenya del wifi?",
+     "es": "¿Cuál es la contraseña del wifi?",
+     "note": "«ny» suena «ñ»."
+    },
+    {
+     "id": "f-la-ducha-no-funciona",
+     "kind": "phrase",
+     "text": "La dutxa no funciona",
+     "es": "La ducha no funciona"
+    }
+   ],
+   "lessons": [
+    [
+     "el-hotel",
+     "la-reserva",
+     "la-recepción",
+     "el-huésped",
+     "el-ascensor",
+     "f-tengo-una-reserva"
+    ],
+    [
+     "la-escalera",
+     "la-planta-nivel",
+     "la-toalla",
+     "el-jabón",
+     "la-manta",
+     "f-tiene-una-habitación-libre"
+    ],
+    [
+     "la-contraseña",
+     "el-problema",
+     "funcionar",
+     "quedarse",
+     "dejar",
+     "f-para-dos-noches"
+    ],
+    [
+     "primero",
+     "segundo",
+     "último",
+     "tranquilo",
+     "ruidoso",
+     "f-el-desayuno-está-incluido"
+    ],
+    [
+     "gratis",
+     "incluido",
+     "la-vista",
+     "roto",
+     "f-cuál-es-la-contraseña-del-wifi",
+     "f-la-ducha-no-funciona"
+    ]
+   ],
+   "story": {
+    "title": "Un hotel tranquil",
+    "titleEs": "Un hotel tranquilo",
+    "lines": [
+     {
+      "text": "L'Ana arriba a l'hotel a la nit.",
+      "es": "Ana llega al hotel por la noche."
+     },
+     {
+      "text": "Té una reserva per a dues nits.",
+      "es": "Tiene una reserva para dos noches."
+     },
+     {
+      "text": "L'ascensor està espatllat i la maleta és gran.",
+      "es": "El ascensor está roto y la maleta es grande."
+     },
+     {
+      "text": "L'habitació és petita, però tranquil·la.",
+      "es": "La habitación es pequeña, pero tranquila."
+     },
+     {
+      "text": "La vista és molt bonica.",
+      "es": "La vista es muy bonita."
+     }
+    ],
+    "questions": [
+     {
+      "q": "¿Cuántas noches se queda?",
+      "options": [
+       "Dos",
+       "Tres",
+       "Una"
+      ]
+     },
+     {
+      "q": "¿Qué está roto?",
+      "options": [
+       "El ascensor",
+       "La ducha",
+       "La maleta"
+      ]
+     },
+     {
+      "q": "¿Cómo es la habitación?",
+      "options": [
+       "Pequeña y tranquila",
+       "Grande y ruidosa",
+       "Sucia"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "u17",
+   "n": 17,
+   "level": "A1",
+   "title": "El cuerpo y la salud",
+   "emoji": "🩺",
+   "tip": "«Me duele…» es «em fa mal…»: «em fa mal l'esquena».",
+   "items": [
+    {
+     "id": "el-cuerpo",
+     "kind": "word",
+     "text": "el cos",
+     "es": "el cuerpo",
+     "emoji": "🧍",
+     "gender": "m",
+     "ex": "El cos necessita aigua",
+     "exEs": "El cuerpo necesita agua",
+     "cloze": "El cos"
+    },
+    {
+     "id": "la-cabeza",
+     "kind": "word",
+     "text": "el cap",
+     "es": "la cabeza",
+     "emoji": "🗣️",
+     "gender": "m",
+     "ex": "El seu cap és gran",
+     "exEs": "Su cabeza es grande",
+     "cloze": "cap"
+    },
+    {
+     "id": "el-ojo",
+     "kind": "word",
+     "text": "l'ull",
+     "es": "el ojo",
+     "emoji": "👁️",
+     "gender": "m",
+     "ex": "El gat té un ull blau",
+     "exEs": "El gato tiene un ojo azul",
+     "cloze": "ull"
+    },
+    {
+     "id": "la-oreja",
+     "kind": "word",
+     "text": "l'orella",
+     "es": "la oreja",
+     "emoji": "👂",
+     "gender": "f",
+     "ex": "El gos té una orella blanca",
+     "exEs": "El perro tiene una oreja blanca",
+     "cloze": "orella"
+    },
+    {
+     "id": "la-nariz",
+     "kind": "word",
+     "text": "el nas",
+     "es": "la nariz",
+     "emoji": "👃",
+     "gender": "m",
+     "ex": "El seu nas és petit",
+     "exEs": "Su nariz es pequeña",
+     "cloze": "nas"
+    },
+    {
+     "id": "la-boca",
+     "kind": "word",
+     "text": "la boca",
+     "es": "la boca",
+     "emoji": "👄",
+     "gender": "f",
+     "ex": "Obre la boca",
+     "exEs": "Abre la boca",
+     "cloze": "la boca"
+    },
+    {
+     "id": "el-diente",
+     "kind": "word",
+     "text": "la dent",
+     "es": "el diente",
+     "emoji": "🦷",
+     "gender": "f",
+     "ex": "El bebè té una dent",
+     "exEs": "El bebé tiene un diente",
+     "cloze": "dent"
+    },
+    {
+     "id": "la-mano",
+     "kind": "word",
+     "text": "la mà",
+     "es": "la mano",
+     "emoji": "✋",
+     "gender": "f",
+     "ex": "La meva mà és freda",
+     "exEs": "Mi mano está fría",
+     "cloze": "mà"
+    },
+    {
+     "id": "el-pie",
+     "kind": "word",
+     "text": "el peu",
+     "es": "el pie",
+     "emoji": "🦶",
+     "gender": "m",
+     "ex": "El seu peu és gran",
+     "exEs": "Su pie es grande",
+     "cloze": "peu"
+    },
+    {
+     "id": "la-pierna",
+     "kind": "word",
+     "text": "la cama",
+     "es": "la pierna",
+     "emoji": "🦵",
+     "gender": "f",
+     "ex": "La meva cama està cansada",
+     "exEs": "Mi pierna está cansada",
+     "cloze": "cama"
+    },
+    {
+     "id": "el-brazo",
+     "kind": "word",
+     "text": "el braç",
+     "es": "el brazo",
+     "emoji": "💪",
+     "gender": "m",
+     "note": "La «ç» suena «s».",
+     "ex": "El seu braç és fort",
+     "exEs": "Su brazo es fuerte",
+     "cloze": "braç"
+    },
+    {
+     "id": "la-espalda",
+     "kind": "word",
+     "text": "l'esquena",
+     "es": "la espalda",
+     "emoji": "🔙",
+     "gender": "f",
+     "ex": "La seva esquena és forta",
+     "exEs": "Su espalda es fuerte",
+     "cloze": "esquena"
+    },
+    {
+     "id": "el-estómago",
+     "kind": "word",
+     "text": "l'estómac",
+     "es": "el estómago",
+     "emoji": "🤰",
+     "gender": "m",
+     "ex": "El meu estómac està malament",
+     "exEs": "Mi estómago está mal",
+     "cloze": "estómac"
+    },
+    {
+     "id": "el-corazón",
+     "kind": "word",
+     "text": "el cor",
+     "es": "el corazón",
+     "emoji": "❤️",
+     "gender": "m",
+     "ex": "Té un bon cor",
+     "exEs": "Tiene un buen corazón",
+     "cloze": "cor"
+    },
+    {
+     "id": "el-pelo",
+     "kind": "word",
+     "text": "els cabells",
+     "es": "el pelo",
+     "alt": [
+      "el cabell"
+     ],
+     "emoji": "💇",
+     "gender": "m",
+     "ex": "Els seus cabells són llargs",
+     "exEs": "Su pelo es largo",
+     "cloze": "cabells"
+    },
+    {
+     "id": "el-médico",
+     "kind": "word",
+     "text": "el metge",
+     "es": "el médico",
+     "alt": [
+      "el doctor"
+     ],
+     "emoji": "👨‍⚕️",
+     "gender": "m",
+     "note": "Suena como una «sh» con vibración.",
+     "ex": "Necessito un metge",
+     "exEs": "Necesito un médico",
+     "cloze": "metge"
+    },
+    {
+     "id": "la-farmacia",
+     "kind": "word",
+     "text": "la farmàcia",
+     "es": "la farmacia",
+     "emoji": "💊",
+     "gender": "f",
+     "ex": "La farmàcia és oberta",
+     "exEs": "La farmacia está abierta",
+     "cloze": "La farmàcia"
+    },
+    {
+     "id": "la-medicina",
+     "kind": "word",
+     "text": "la medicina",
+     "es": "la medicina",
+     "alt": [
+      "el medicament"
+     ],
+     "emoji": "💊",
+     "gender": "f",
+     "ex": "La medicina és cara",
+     "exEs": "La medicina es cara",
+     "cloze": "La medicina"
+    },
+    {
+     "id": "enfermo",
+     "kind": "word",
+     "text": "malalt",
+     "es": "enfermo",
+     "emoji": "🤒",
+     "ex": "El nen està malalt",
+     "exEs": "El niño está enfermo",
+     "cloze": "malalt"
+    },
+    {
+     "id": "el-dolor",
+     "kind": "word",
+     "text": "el dolor",
+     "es": "el dolor",
+     "emoji": "🤕",
+     "gender": "m",
+     "ex": "El dolor és fort",
+     "exEs": "El dolor es fuerte",
+     "cloze": "El dolor"
+    },
+    {
+     "id": "la-fiebre",
+     "kind": "word",
+     "text": "la febre",
+     "es": "la fiebre",
+     "emoji": "🌡️",
+     "gender": "f",
+     "ex": "Tinc febre",
+     "exEs": "Tengo fiebre",
+     "cloze": "febre"
+    },
+    {
+     "id": "la-ayuda",
+     "kind": "word",
+     "text": "l'ajuda",
+     "es": "la ayuda",
+     "emoji": "🆘",
+     "gender": "f",
+     "note": "Suena como una «sh» con vibración.",
+     "ex": "Necessito ajuda",
+     "exEs": "Necesito ayuda",
+     "cloze": "ajuda"
+    },
+    {
+     "id": "sano",
+     "kind": "word",
+     "text": "sa",
+     "es": "sano",
+     "emoji": "🍏",
+     "ex": "La fruita és sana",
+     "exEs": "La fruta es sana",
+     "cloze": "sana"
+    },
+    {
+     "id": "tomar-medicina",
+     "kind": "word",
+     "text": "prendre",
+     "es": "tomar (medicina)",
+     "emoji": "💊",
+     "ex": "Prenc la medicina cada dia",
+     "exEs": "Tomo la medicina cada día",
+     "cloze": "Prenc"
+    },
+    {
+     "id": "f-me-duele-la-cabeza",
+     "kind": "phrase",
+     "text": "Em fa mal el cap",
+     "es": "Me duele la cabeza",
+     "alt": [
+      "Tinc mal de cap"
+     ]
+    },
+    {
+     "id": "f-no-me-siento-bien",
+     "kind": "phrase",
+     "text": "No em trobo bé",
+     "es": "No me siento bien"
+    },
+    {
+     "id": "f-necesito-un-médico",
+     "kind": "phrase",
+     "text": "Necessito un metge",
+     "es": "Necesito un médico",
+     "note": "Suena como una «sh» con vibración."
+    },
+    {
+     "id": "f-dónde-hay-una-farmacia",
+     "kind": "phrase",
+     "text": "On hi ha una farmàcia?",
+     "es": "¿Dónde hay una farmacia?"
+    },
+    {
+     "id": "f-soy-alérgico-a-los-huevos",
+     "kind": "phrase",
+     "text": "Soc al·lèrgic als ous",
+     "es": "Soy alérgico a los huevos",
+     "alt": [
+      "Soc al·lèrgica als ous"
+     ],
+     "note": "«l·l» es una «l» larga."
+    },
+    {
+     "id": "f-que-te-mejores",
+     "kind": "phrase",
+     "text": "Que et milloris!",
+     "es": "¡Que te mejores!",
+     "alt": [
+      "Que et posis bo!",
+      "Que es millori!"
+     ]
+    }
+   ],
+   "lessons": [
+    [
+     "el-cuerpo",
+     "la-cabeza",
+     "el-ojo",
+     "la-oreja",
+     "la-nariz",
+     "f-me-duele-la-cabeza"
+    ],
+    [
+     "la-boca",
+     "el-diente",
+     "la-mano",
+     "el-pie",
+     "la-pierna",
+     "f-no-me-siento-bien"
+    ],
+    [
+     "el-brazo",
+     "la-espalda",
+     "el-estómago",
+     "el-corazón",
+     "el-pelo",
+     "f-necesito-un-médico"
+    ],
+    [
+     "el-médico",
+     "la-farmacia",
+     "la-medicina",
+     "enfermo",
+     "el-dolor",
+     "f-dónde-hay-una-farmacia"
+    ],
+    [
+     "la-fiebre",
+     "la-ayuda",
+     "sano",
+     "tomar-medicina",
+     "f-soy-alérgico-a-los-huevos",
+     "f-que-te-mejores"
+    ]
+   ],
+   "story": {
+    "title": "En Leo està malalt",
+    "titleEs": "Leo está enfermo",
+    "lines": [
+     {
+      "text": "Avui en Leo no va a la feina.",
+      "es": "Hoy Leo no va al trabajo."
+     },
+     {
+      "text": "Està malalt i té febre.",
+      "es": "Está enfermo y tiene fiebre."
+     },
+     {
+      "text": "L'Ana va a la farmàcia.",
+      "es": "Ana va a la farmacia."
+     },
+     {
+      "text": "Compra una medicina i fa una sopa calenta.",
+      "es": "Compra medicina y hace una sopa caliente."
+     },
+     {
+      "text": "A la nit en Leo està millor.",
+      "es": "Por la noche Leo está mejor."
+     }
+    ],
+    "questions": [
+     {
+      "q": "¿Por qué Leo no va al trabajo?",
+      "options": [
+       "Está enfermo",
+       "Está de viaje",
+       "Es domingo"
+      ]
+     },
+     {
+      "q": "¿Adónde va Ana?",
+      "options": [
+       "A la farmacia",
+       "Al hospital",
+       "Al restaurante"
+      ]
+     },
+     {
+      "q": "¿Qué hace Ana?",
+      "options": [
+       "Una sopa",
+       "Una ensalada",
+       "Un café"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "u18",
+   "n": 18,
+   "level": "A1",
+   "title": "El trabajo y la escuela",
+   "emoji": "💼",
+   "tip": "«Lo» neutro es «ho»: «no ho sé» (no lo sé), «ho entenc» (lo entiendo).",
+   "items": [
+    {
+     "id": "el-profesor",
+     "kind": "word",
+     "text": "el professor",
+     "es": "el profesor",
+     "emoji": "👨‍🏫",
+     "gender": "m",
+     "ex": "El professor és simpàtic",
+     "exEs": "El profesor es simpático",
+     "cloze": "El professor"
+    },
+    {
+     "id": "la-clase",
+     "kind": "word",
+     "text": "la classe",
+     "es": "la clase",
+     "emoji": "🏫",
+     "gender": "f",
+     "ex": "La classe comença ara",
+     "exEs": "La clase empieza ahora",
+     "cloze": "La classe"
+    },
+    {
+     "id": "la-oficina",
+     "kind": "word",
+     "text": "l'oficina",
+     "es": "la oficina",
+     "alt": [
+      "el despatx"
+     ],
+     "emoji": "🏢",
+     "gender": "f",
+     "ex": "L'oficina és a prop",
+     "exEs": "La oficina está cerca",
+     "cloze": "L'oficina"
+    },
+    {
+     "id": "la-empresa",
+     "kind": "word",
+     "text": "l'empresa",
+     "es": "la empresa",
+     "emoji": "🏭",
+     "gender": "f",
+     "ex": "L'empresa és gran",
+     "exEs": "La empresa es grande",
+     "cloze": "L'empresa"
+    },
+    {
+     "id": "el-jefe",
+     "kind": "word",
+     "text": "el cap",
+     "es": "el jefe",
+     "emoji": "👔",
+     "gender": "m",
+     "ex": "El meu cap és jove",
+     "exEs": "Mi jefe es joven",
+     "cloze": "cap"
+    },
+    {
+     "id": "el-compañero-de-trabajo",
+     "kind": "word",
+     "text": "el company de feina",
+     "es": "el compañero de trabajo",
+     "emoji": "🧑‍💼",
+     "gender": "m",
+     "note": "«ny» suena «ñ».",
+     "ex": "El meu company de feina és simpàtic",
+     "exEs": "Mi compañero de trabajo es simpático",
+     "cloze": "company de feina"
+    },
+    {
+     "id": "la-reunión",
+     "kind": "word",
+     "text": "la reunió",
+     "es": "la reunión",
+     "emoji": "📊",
+     "gender": "f",
+     "ex": "La reunió és llarga",
+     "exEs": "La reunión es larga",
+     "cloze": "La reunió"
+    },
+    {
+     "id": "la-pregunta",
+     "kind": "word",
+     "text": "la pregunta",
+     "es": "la pregunta",
+     "emoji": "❓",
+     "gender": "f",
+     "ex": "Tinc una pregunta",
+     "exEs": "Tengo una pregunta",
+     "cloze": "pregunta"
+    },
+    {
+     "id": "la-respuesta",
+     "kind": "word",
+     "text": "la resposta",
+     "es": "la respuesta",
+     "emoji": "💬",
+     "gender": "f",
+     "ex": "La resposta és fàcil",
+     "exEs": "La respuesta es fácil",
+     "cloze": "La resposta"
+    },
+    {
+     "id": "la-palabra",
+     "kind": "word",
+     "text": "la paraula",
+     "es": "la palabra",
+     "emoji": "🔤",
+     "gender": "f",
+     "ex": "És una paraula difícil",
+     "exEs": "Es una palabra difícil",
+     "cloze": "paraula"
+    },
+    {
+     "id": "la-frase",
+     "kind": "word",
+     "text": "la frase",
+     "es": "la frase",
+     "emoji": "📝",
+     "gender": "f",
+     "ex": "La frase és curta",
+     "exEs": "La frase es corta",
+     "cloze": "La frase"
+    },
+    {
+     "id": "el-papel",
+     "kind": "word",
+     "text": "el paper",
+     "es": "el papel",
+     "emoji": "📄",
+     "gender": "m",
+     "ex": "El paper és blanc",
+     "exEs": "El papel es blanco",
+     "cloze": "El paper"
+    },
+    {
+     "id": "el-bolígrafo",
+     "kind": "word",
+     "text": "el bolígraf",
+     "es": "el bolígrafo",
+     "emoji": "🖊️",
+     "gender": "m",
+     "ex": "Necessito un bolígraf",
+     "exEs": "Necesito un bolígrafo",
+     "cloze": "bolígraf"
+    },
+    {
+     "id": "el-examen",
+     "kind": "word",
+     "text": "l'examen",
+     "es": "el examen",
+     "emoji": "📝",
+     "gender": "m",
+     "ex": "L'examen és demà",
+     "exEs": "El examen es mañana",
+     "cloze": "L'examen"
+    },
+    {
+     "id": "aprender",
+     "kind": "word",
+     "text": "aprendre",
+     "es": "aprender",
+     "emoji": "🧠",
+     "ex": "Aprenc una llengua",
+     "exEs": "Aprendo un idioma",
+     "cloze": "Aprenc"
+    },
+    {
+     "id": "entender",
+     "kind": "word",
+     "text": "entendre",
+     "es": "entender",
+     "emoji": "💡",
+     "ex": "Entenc la pregunta",
+     "exEs": "Entiendo la pregunta",
+     "cloze": "Entenc"
+    },
+    {
+     "id": "saber",
+     "kind": "word",
+     "text": "saber",
+     "es": "saber",
+     "emoji": "🧠",
+     "ex": "No ho sé",
+     "exEs": "No lo sé",
+     "cloze": "sé"
+    },
+    {
+     "id": "preguntar",
+     "kind": "word",
+     "text": "preguntar",
+     "es": "preguntar",
+     "emoji": "🙋",
+     "ex": "Pregunto al professor",
+     "exEs": "Pregunto al profesor",
+     "cloze": "Pregunto"
+    },
+    {
+     "id": "responder",
+     "kind": "word",
+     "text": "respondre",
+     "es": "responder",
+     "alt": [
+      "contestar"
+     ],
+     "emoji": "💬",
+     "ex": "Ella respon ràpid",
+     "exEs": "Ella responde rápido",
+     "cloze": "respon"
+    },
+    {
+     "id": "ayudar",
+     "kind": "word",
+     "text": "ajudar",
+     "es": "ayudar",
+     "emoji": "🤝",
+     "note": "Suena como una «sh» con vibración.",
+     "ex": "Ajudo la meva mare",
+     "exEs": "Ayudo a mi madre",
+     "cloze": "Ajudo"
+    },
+    {
+     "id": "simpático",
+     "kind": "word",
+     "text": "simpàtic",
+     "es": "simpático",
+     "emoji": "😊",
+     "ex": "El meu cap és simpàtic",
+     "exEs": "Mi jefe es simpático",
+     "cloze": "simpàtic"
+    },
+    {
+     "id": "importante",
+     "kind": "word",
+     "text": "important",
+     "es": "importante",
+     "emoji": "❗",
+     "ex": "La reunió és important",
+     "exEs": "La reunión es importante",
+     "cloze": "important"
+    },
+    {
+     "id": "ocupado",
+     "kind": "word",
+     "text": "ocupat",
+     "es": "ocupado",
+     "emoji": "🐝",
+     "ex": "Avui estic ocupat",
+     "exEs": "Hoy estoy ocupado",
+     "cloze": "ocupat"
+    },
+    {
+     "id": "el-error",
+     "kind": "word",
+     "text": "l'error",
+     "es": "el error",
+     "emoji": "❌",
+     "gender": "m",
+     "ex": "Hi ha un error aquí",
+     "exEs": "Hay un error aquí",
+     "cloze": "error"
+    },
+    {
+     "id": "f-en-qué-trabajas",
+     "kind": "phrase",
+     "text": "De què treballes?",
+     "es": "¿En qué trabajas?",
+     "alt": [
+      "De què treballa?",
+      "En què treballes?"
+     ]
+    },
+    {
+     "id": "f-soy-profesor",
+     "kind": "phrase",
+     "text": "Soc professor",
+     "es": "Soy profesor",
+     "alt": [
+      "Soc professora"
+     ]
+    },
+    {
+     "id": "f-tengo-una-pregunta",
+     "kind": "phrase",
+     "text": "Tinc una pregunta",
+     "es": "Tengo una pregunta"
+    },
+    {
+     "id": "f-qué-significa-esta-palabra",
+     "kind": "phrase",
+     "text": "Què significa aquesta paraula?",
+     "es": "¿Qué significa esta palabra?",
+     "alt": [
+      "Què vol dir aquesta paraula?"
+     ]
+    },
+    {
+     "id": "f-cómo-se-dice-gracias",
+     "kind": "phrase",
+     "text": "Com es diu «gràcies»?",
+     "es": "¿Cómo se dice «gracias»?"
+    },
+    {
+     "id": "f-no-lo-sé",
+     "kind": "phrase",
+     "text": "No ho sé",
+     "es": "No lo sé"
+    }
+   ],
+   "lessons": [
+    [
+     "el-profesor",
+     "la-clase",
+     "la-oficina",
+     "la-empresa",
+     "el-jefe",
+     "f-en-qué-trabajas"
+    ],
+    [
+     "el-compañero-de-trabajo",
+     "la-reunión",
+     "la-pregunta",
+     "la-respuesta",
+     "la-palabra",
+     "f-soy-profesor"
+    ],
+    [
+     "la-frase",
+     "el-papel",
+     "el-bolígrafo",
+     "el-examen",
+     "aprender",
+     "f-tengo-una-pregunta"
+    ],
+    [
+     "entender",
+     "saber",
+     "preguntar",
+     "responder",
+     "ayudar",
+     "f-qué-significa-esta-palabra"
+    ],
+    [
+     "simpático",
+     "importante",
+     "ocupado",
+     "el-error",
+     "f-cómo-se-dice-gracias",
+     "f-no-lo-sé"
+    ]
+   ],
+   "story": {
+    "title": "L'examen",
+    "titleEs": "El examen",
+    "lines": [
+     {
+      "text": "Demà l'Ana té un examen important.",
+      "es": "Mañana Ana tiene un examen importante."
+     },
+     {
+      "text": "Estudia a casa i està cansada.",
+      "es": "Estudia en casa y está cansada."
+     },
+     {
+      "text": "No entén una paraula.",
+      "es": "No entiende una palabra."
+     },
+     {
+      "text": "Pregunta a en Leo, però ell no ho sap.",
+      "es": "Pregunta a Leo, pero él no lo sabe."
+     },
+     {
+      "text": "El professor és simpàtic i ajuda l'Ana.",
+      "es": "El profesor es simpático y ayuda a Ana."
+     }
+    ],
+    "questions": [
+     {
+      "q": "¿Cuándo es el examen?",
+      "options": [
+       "Mañana",
+       "Hoy",
+       "El lunes"
+      ]
+     },
+     {
+      "q": "¿Qué no entiende Ana?",
+      "options": [
+       "Una palabra",
+       "El libro entero",
+       "A Leo"
+      ]
+     },
+     {
+      "q": "¿Quién ayuda a Ana?",
+      "options": [
+       "El profesor",
+       "Leo",
+       "Su madre"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "u19",
+   "n": 19,
+   "level": "A1",
+   "title": "Gente y carácter",
+   "emoji": "😊",
+   "tip": "«Conocer» es «conèixer»: «conec la teva germana», sin «a» delante de la persona.",
+   "items": [
+    {
+     "id": "la-gente",
+     "kind": "word",
+     "text": "la gent",
+     "es": "la gente",
+     "emoji": "👥",
+     "gender": "f",
+     "note": "Suena como una «sh» con vibración.",
+     "ex": "La gent és simpàtica aquí",
+     "exEs": "La gente es simpática aquí",
+     "cloze": "La gent"
+    },
+    {
+     "id": "el-vecino",
+     "kind": "word",
+     "text": "el veí",
+     "es": "el vecino",
+     "emoji": "🏘️",
+     "gender": "m",
+     "ex": "El meu veí és sorollós",
+     "exEs": "Mi vecino es ruidoso",
+     "cloze": "veí"
+    },
+    {
+     "id": "guapo",
+     "kind": "word",
+     "text": "guapo",
+     "es": "guapo",
+     "alt": [
+      "maco"
+     ],
+     "emoji": "😎",
+     "ex": "El teu germà és guapo",
+     "exEs": "Tu hermano es guapo",
+     "cloze": "guapo"
+    },
+    {
+     "id": "feo",
+     "kind": "word",
+     "text": "lleig",
+     "es": "feo",
+     "emoji": "👹",
+     "note": "El final suena «ch».",
+     "ex": "El gos és lleig, però simpàtic",
+     "exEs": "El perro es feo, pero simpático",
+     "cloze": "lleig"
+    },
+    {
+     "id": "delgado",
+     "kind": "word",
+     "text": "prim",
+     "es": "delgado",
+     "emoji": "🧍",
+     "ex": "El gat és prim",
+     "exEs": "El gato es delgado",
+     "cloze": "prim"
+    },
+    {
+     "id": "triste",
+     "kind": "word",
+     "text": "trist",
+     "es": "triste",
+     "emoji": "😢",
+     "ex": "La nena està trista",
+     "exEs": "La niña está triste",
+     "cloze": "trista"
+    },
+    {
+     "id": "enfadado",
+     "kind": "word",
+     "text": "enfadat",
+     "es": "enfadado",
+     "emoji": "😠",
+     "ex": "El meu cap està enfadat",
+     "exEs": "Mi jefe está enfadado",
+     "cloze": "enfadat"
+    },
+    {
+     "id": "amable",
+     "kind": "word",
+     "text": "amable",
+     "es": "amable",
+     "emoji": "🤗",
+     "ex": "La veïna és amable",
+     "exEs": "La vecina es amable",
+     "cloze": "amable"
+    },
+    {
+     "id": "inteligente",
+     "kind": "word",
+     "text": "intel·ligent",
+     "es": "inteligente",
+     "emoji": "🧠",
+     "note": "«l·l» es una «l» larga.",
+     "ex": "És una nena intel·ligent",
+     "exEs": "Es una niña inteligente",
+     "cloze": "intel·ligent"
+    },
+    {
+     "id": "tímido",
+     "kind": "word",
+     "text": "tímid",
+     "es": "tímido",
+     "emoji": "😳",
+     "ex": "El nen és tímid",
+     "exEs": "El niño es tímido",
+     "cloze": "tímid"
+    },
+    {
+     "id": "rico",
+     "kind": "word",
+     "text": "ric",
+     "es": "rico",
+     "emoji": "🤑",
+     "ex": "L'home és ric",
+     "exEs": "El hombre es rico",
+     "cloze": "ric"
+    },
+    {
+     "id": "pobre",
+     "kind": "word",
+     "text": "pobre",
+     "es": "pobre",
+     "emoji": "🪙",
+     "ex": "L'home és pobre",
+     "exEs": "La familia es pobre",
+     "cloze": "pobre"
+    },
+    {
+     "id": "mismo",
+     "kind": "word",
+     "text": "mateix",
+     "es": "mismo",
+     "emoji": "🟰",
+     "note": "Suena «sh».",
+     "ex": "Vivim al mateix carrer",
+     "exEs": "Vivimos en la misma calle",
+     "cloze": "mateix"
+    },
+    {
+     "id": "diferente",
+     "kind": "word",
+     "text": "diferent",
+     "es": "diferente",
+     "emoji": "🔀",
+     "ex": "El meu germà és diferent",
+     "exEs": "Mi hermano es diferente",
+     "cloze": "diferent"
+    },
+    {
+     "id": "conocer",
+     "kind": "word",
+     "text": "conèixer",
+     "es": "conocer",
+     "emoji": "🤝",
+     "ex": "Conec la teva germana",
+     "exEs": "Conozco a tu hermana",
+     "cloze": "Conec"
+    },
+    {
+     "id": "encontrarse-con",
+     "kind": "word",
+     "text": "trobar-se amb",
+     "es": "encontrarse con",
+     "alt": [
+      "quedar amb"
+     ],
+     "emoji": "🤝",
+     "ex": "Avui em trobo amb els meus amics",
+     "exEs": "Me encuentro con mis amigos hoy",
+     "cloze": "trobo amb"
+    },
+    {
+     "id": "reír",
+     "kind": "word",
+     "text": "riure",
+     "es": "reír",
+     "emoji": "😂",
+     "ex": "El bebè riu",
+     "exEs": "El bebé ríe",
+     "cloze": "riu"
+    },
+    {
+     "id": "llorar",
+     "kind": "word",
+     "text": "plorar",
+     "es": "llorar",
+     "emoji": "😭",
+     "ex": "El nen plora",
+     "exEs": "El niño llora",
+     "cloze": "plora"
+    },
+    {
+     "id": "pensar",
+     "kind": "word",
+     "text": "pensar",
+     "es": "pensar",
+     "emoji": "🤔",
+     "ex": "Penso en tu",
+     "exEs": "Pienso en ti",
+     "cloze": "Penso"
+    },
+    {
+     "id": "creer",
+     "kind": "word",
+     "text": "creure",
+     "es": "creer",
+     "emoji": "🙏",
+     "ex": "Crec el meu amic",
+     "exEs": "Creo a mi amigo",
+     "cloze": "Crec"
+    },
+    {
+     "id": "la-vida",
+     "kind": "word",
+     "text": "la vida",
+     "es": "la vida",
+     "emoji": "🌱",
+     "gender": "f",
+     "ex": "La vida és bonica",
+     "exEs": "La vida es bonita",
+     "cloze": "La vida"
+    },
+    {
+     "id": "la-edad",
+     "kind": "word",
+     "text": "l'edat",
+     "es": "la edad",
+     "emoji": "🎂",
+     "gender": "f",
+     "ex": "Tenim la mateixa edat",
+     "exEs": "Tenemos la misma edad",
+     "cloze": "edat"
+    },
+    {
+     "id": "muchos",
+     "kind": "word",
+     "text": "molts",
+     "es": "muchos",
+     "emoji": "👥",
+     "ex": "Tinc molts amics",
+     "exEs": "Tengo muchos amigos",
+     "cloze": "molts"
+    },
+    {
+     "id": "algunos",
+     "kind": "word",
+     "text": "alguns",
+     "es": "algunos",
+     "emoji": "🔢",
+     "ex": "Algunes botigues són obertes",
+     "exEs": "Algunas tiendas están abiertas",
+     "cloze": "Algunes"
+    },
+    {
+     "id": "f-cómo-es-él",
+     "kind": "phrase",
+     "text": "Com és ell?",
+     "es": "¿Cómo es él?",
+     "alt": [
+      "Com és?"
+     ]
+    },
+    {
+     "id": "f-es-muy-simpático",
+     "kind": "phrase",
+     "text": "És molt simpàtic",
+     "es": "Es muy simpático",
+     "alt": [
+      "És molt simpàtica"
+     ]
+    },
+    {
+     "id": "f-estás-bien",
+     "kind": "phrase",
+     "text": "Estàs bé?",
+     "es": "¿Estás bien?",
+     "alt": [
+      "Et trobes bé?"
+     ]
+    },
+    {
+     "id": "f-no-te-preocupes",
+     "kind": "phrase",
+     "text": "No et preocupis",
+     "es": "No te preocupes",
+     "alt": [
+      "No es preocupi"
+     ]
+    },
+    {
+     "id": "f-felicidades",
+     "kind": "phrase",
+     "text": "Felicitats!",
+     "es": "¡Felicidades!",
+     "alt": [
+      "Enhorabona!"
+     ]
+    },
+    {
+     "id": "f-feliz-cumpleaños",
+     "kind": "phrase",
+     "text": "Feliç aniversari!",
+     "es": "¡Feliz cumpleaños!",
+     "alt": [
+      "Per molts anys!"
+     ],
+     "note": "La «ç» suena «s»."
+    }
+   ],
+   "lessons": [
+    [
+     "la-gente",
+     "el-vecino",
+     "guapo",
+     "feo",
+     "delgado",
+     "f-cómo-es-él"
+    ],
+    [
+     "triste",
+     "enfadado",
+     "amable",
+     "inteligente",
+     "tímido",
+     "f-es-muy-simpático"
+    ],
+    [
+     "rico",
+     "pobre",
+     "mismo",
+     "diferente",
+     "conocer",
+     "f-estás-bien"
+    ],
+    [
+     "encontrarse-con",
+     "reír",
+     "llorar",
+     "pensar",
+     "creer",
+     "f-no-te-preocupes"
+    ],
+    [
+     "la-vida",
+     "la-edad",
+     "muchos",
+     "algunos",
+     "f-felicidades",
+     "f-feliz-cumpleaños"
+    ]
+   ],
+   "story": {
+    "title": "El veí nou",
+    "titleEs": "El vecino nuevo",
+    "lines": [
+     {
+      "text": "L'Ana té un veí nou.",
+      "es": "Ana tiene un vecino nuevo."
+     },
+     {
+      "text": "És alt, jove i una mica tímid.",
+      "es": "Es alto, joven y un poco tímido."
+     },
+     {
+      "text": "Té un gos lleig, però molt simpàtic.",
+      "es": "Tiene un perro feo, pero muy simpático."
+     },
+     {
+      "text": "Avui l'Ana parla amb ell.",
+      "es": "Hoy Ana habla con él."
+     },
+     {
+      "text": "Tenen la mateixa edat i riuen molt.",
+      "es": "Tienen la misma edad y ríen mucho."
+     }
+    ],
+    "questions": [
+     {
+      "q": "¿Cómo es el vecino?",
+      "options": [
+       "Alto y tímido",
+       "Bajo y viejo",
+       "Enfadado"
+      ]
+     },
+     {
+      "q": "¿Qué animal tiene?",
+      "options": [
+       "Un perro",
+       "Un gato",
+       "Ninguno"
+      ]
+     },
+     {
+      "q": "¿Qué tienen en común?",
+      "options": [
+       "La edad",
+       "El trabajo",
+       "El apellido"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "u20",
+   "n": 20,
+   "level": "A1",
+   "title": "Hacer planes",
+   "emoji": "📅",
+   "tip": "Ojo: «vaig visitar» NO es «voy a visitar», sino «visité». El plan se dice «visitaré» o «aniré a visitar».",
+   "items": [
+    {
+     "id": "el-plan",
+     "kind": "word",
+     "text": "el pla",
+     "es": "el plan",
+     "emoji": "🗒️",
+     "gender": "m",
+     "ex": "Tinc un pla",
+     "exEs": "Tengo un plan",
+     "cloze": "pla"
+    },
+    {
+     "id": "la-idea",
+     "kind": "word",
+     "text": "la idea",
+     "es": "la idea",
+     "emoji": "💡",
+     "gender": "f",
+     "ex": "És una bona idea",
+     "exEs": "Es una buena idea",
+     "cloze": "idea"
+    },
+    {
+     "id": "llamar-por-teléfono",
+     "kind": "word",
+     "text": "trucar a",
+     "es": "llamar (por teléfono)",
+     "alt": [
+      "telefonar a"
+     ],
+     "emoji": "📞",
+     "ex": "Truco a la meva mare",
+     "exEs": "Llamo a mi madre",
+     "cloze": "Truco a"
+    },
+    {
+     "id": "el-mensaje",
+     "kind": "word",
+     "text": "el missatge",
+     "es": "el mensaje",
+     "emoji": "💬",
+     "gender": "m",
+     "note": "Suena como una «sh» con vibración.",
+     "ex": "Escric un missatge",
+     "exEs": "Escribo un mensaje",
+     "cloze": "missatge"
+    },
+    {
+     "id": "invitar",
+     "kind": "word",
+     "text": "convidar",
+     "es": "invitar",
+     "alt": [
+      "invitar"
+     ],
+     "emoji": "💌",
+     "ex": "Convido els meus amics",
+     "exEs": "Invito a mis amigos",
+     "cloze": "Convido"
+    },
+    {
+     "id": "visitar",
+     "kind": "word",
+     "text": "visitar",
+     "es": "visitar",
+     "emoji": "🏛️",
+     "ex": "Visitem el museu",
+     "exEs": "Visitamos el museo",
+     "cloze": "Visitem"
+    },
+    {
+     "id": "traer",
+     "kind": "word",
+     "text": "portar",
+     "es": "traer",
+     "alt": [
+      "dur"
+     ],
+     "emoji": "🎁",
+     "ex": "Porto les postres",
+     "exEs": "Traigo el postre",
+     "cloze": "Porto"
+    },
+    {
+     "id": "dar",
+     "kind": "word",
+     "text": "donar",
+     "es": "dar",
+     "emoji": "🤲",
+     "ex": "Li dono un llibre",
+     "exEs": "Le doy un libro",
+     "cloze": "dono"
+    },
+    {
+     "id": "recibir",
+     "kind": "word",
+     "text": "rebre",
+     "es": "recibir",
+     "emoji": "📥",
+     "ex": "Rebo una carta",
+     "exEs": "Recibo una carta",
+     "cloze": "Rebo"
+    },
+    {
+     "id": "el-regalo",
+     "kind": "word",
+     "text": "el regal",
+     "es": "el regalo",
+     "emoji": "🎁",
+     "gender": "m",
+     "ex": "El regal és per a tu",
+     "exEs": "El regalo es para ti",
+     "cloze": "El regal"
+    },
+    {
+     "id": "el-cumpleaños",
+     "kind": "word",
+     "text": "l'aniversari",
+     "es": "el cumpleaños",
+     "emoji": "🎂",
+     "gender": "m",
+     "ex": "Avui és el meu aniversari",
+     "exEs": "Hoy es mi cumpleaños",
+     "cloze": "aniversari"
+    },
+    {
+     "id": "libre-disponible",
+     "kind": "word",
+     "text": "lliure",
+     "es": "libre (disponible)",
+     "emoji": "🆓",
+     "ex": "Demà estic lliure",
+     "exEs": "Mañana estoy libre",
+     "cloze": "lliure"
+    },
+    {
+     "id": "listo-preparado",
+     "kind": "word",
+     "text": "a punt",
+     "es": "listo (preparado)",
+     "alt": [
+      "llest"
+     ],
+     "emoji": "✅",
+     "ex": "El sopar està a punt",
+     "exEs": "La cena está lista",
+     "cloze": "a punt"
+    },
+    {
+     "id": "deber-tener-que",
+     "kind": "word",
+     "text": "haver de",
+     "es": "deber (tener que)",
+     "emoji": "❗",
+     "ex": "He d'estudiar avui",
+     "exEs": "Debo estudiar hoy",
+     "cloze": "He d'"
+    },
+    {
+     "id": "olvidar",
+     "kind": "word",
+     "text": "oblidar",
+     "es": "olvidar",
+     "emoji": "🤯",
+     "ex": "Sovint oblido les meves claus",
+     "exEs": "A menudo olvido mis llaves",
+     "cloze": "oblido"
+    },
+    {
+     "id": "recordar",
+     "kind": "word",
+     "text": "recordar",
+     "es": "recordar",
+     "emoji": "🧠",
+     "ex": "Recordo el teu nom",
+     "exEs": "Recuerdo tu nombre",
+     "cloze": "Recordo"
+    },
+    {
+     "id": "el-concierto",
+     "kind": "word",
+     "text": "el concert",
+     "es": "el concierto",
+     "emoji": "🎤",
+     "gender": "m",
+     "ex": "El concert comença a les vuit",
+     "exEs": "El concierto empieza a las ocho",
+     "cloze": "El concert"
+    },
+    {
+     "id": "la-entrada-ticket",
+     "kind": "word",
+     "text": "l'entrada",
+     "es": "la entrada (ticket)",
+     "emoji": "🎟️",
+     "gender": "f",
+     "ex": "Tinc dues entrades",
+     "exEs": "Tengo dos entradas",
+     "cloze": "entrades"
+    },
+    {
+     "id": "la-próxima-semana",
+     "kind": "word",
+     "text": "la setmana que ve",
+     "es": "la próxima semana",
+     "alt": [
+      "la propera setmana"
+     ],
+     "emoji": "⏭️",
+     "gender": "f",
+     "ex": "La setmana que ve viatjo",
+     "exEs": "La próxima semana viajo",
+     "cloze": "La setmana que ve"
+    },
+    {
+     "id": "esta-noche",
+     "kind": "word",
+     "text": "aquesta nit",
+     "es": "esta noche",
+     "alt": [
+      "aquest vespre"
+     ],
+     "emoji": "🌃",
+     "ex": "Aquesta nit anem al cinema",
+     "exEs": "Esta noche vamos al cine",
+     "cloze": "Aquesta nit"
+    },
+    {
+     "id": "ya",
+     "kind": "word",
+     "text": "ja",
+     "es": "ya",
+     "emoji": "✔️",
+     "note": "Suena como una «sh» con vibración.",
+     "ex": "Ja soc aquí",
+     "exEs": "Ya estoy aquí",
+     "cloze": "Ja"
+    },
+    {
+     "id": "todavía",
+     "kind": "word",
+     "text": "encara",
+     "es": "todavía",
+     "emoji": "⏳",
+     "ex": "Encara soc a casa",
+     "exEs": "Todavía estoy en casa",
+     "cloze": "Encara"
+    },
+    {
+     "id": "solamente",
+     "kind": "word",
+     "text": "només",
+     "es": "solamente",
+     "alt": [
+      "solament"
+     ],
+     "emoji": "☝️",
+     "ex": "Només tinc cinc minuts",
+     "exEs": "Solamente tengo cinco minutos",
+     "cloze": "Només"
+    },
+    {
+     "id": "casi",
+     "kind": "word",
+     "text": "gairebé",
+     "es": "casi",
+     "alt": [
+      "quasi"
+     ],
+     "emoji": "🤏",
+     "ex": "Estic gairebé a punt",
+     "exEs": "Estoy casi listo",
+     "cloze": "gairebé"
+    },
+    {
+     "id": "f-estás-libre-mañana",
+     "kind": "phrase",
+     "text": "Estàs lliure demà?",
+     "es": "¿Estás libre mañana?",
+     "alt": [
+      "Demà estàs lliure?"
+     ]
+    },
+    {
+     "id": "f-a-qué-hora-quedamos",
+     "kind": "phrase",
+     "text": "A quina hora quedem?",
+     "es": "¿A qué hora quedamos?"
+    },
+    {
+     "id": "f-llámame",
+     "kind": "phrase",
+     "text": "Truca'm",
+     "es": "Llámame",
+     "alt": [
+      "Truqui'm"
+     ]
+    },
+    {
+     "id": "f-nos-vemos-a-las-ocho",
+     "kind": "phrase",
+     "text": "Ens veiem a les vuit",
+     "es": "Nos vemos a las ocho"
+    },
+    {
+     "id": "f-voy-a-visitar-a-mis-padres",
+     "kind": "phrase",
+     "text": "Aniré a visitar els meus pares",
+     "es": "Voy a visitar a mis padres",
+     "alt": [
+      "Visitaré els meus pares"
+     ]
+    },
+    {
+     "id": "f-llego-tarde-lo-siento",
+     "kind": "phrase",
+     "text": "Faig tard, ho sento",
+     "es": "Llego tarde, lo siento",
+     "alt": [
+      "Arribo tard, ho sento",
+      "Ho sento, arribo tard"
+     ],
+     "note": "El final suena «ch»."
+    }
+   ],
+   "lessons": [
+    [
+     "el-plan",
+     "la-idea",
+     "llamar-por-teléfono",
+     "el-mensaje",
+     "invitar",
+     "f-estás-libre-mañana"
+    ],
+    [
+     "visitar",
+     "traer",
+     "dar",
+     "recibir",
+     "el-regalo",
+     "f-a-qué-hora-quedamos"
+    ],
+    [
+     "el-cumpleaños",
+     "libre-disponible",
+     "listo-preparado",
+     "deber-tener-que",
+     "olvidar",
+     "f-llámame"
+    ],
+    [
+     "recordar",
+     "el-concierto",
+     "la-entrada-ticket",
+     "la-próxima-semana",
+     "esta-noche",
+     "f-nos-vemos-a-las-ocho"
+    ],
+    [
+     "ya",
+     "todavía",
+     "solamente",
+     "casi",
+     "f-voy-a-visitar-a-mis-padres",
+     "f-llego-tarde-lo-siento"
+    ]
+   ],
+   "story": {
+    "title": "L'aniversari d'en Leo",
+    "titleEs": "El cumpleaños de Leo",
+    "lines": [
+     {
+      "text": "Demà és l'aniversari d'en Leo.",
+      "es": "Mañana es el cumpleaños de Leo."
+     },
+     {
+      "text": "L'Ana té un pla i truca als seus amics.",
+      "es": "Ana tiene un plan y llama a sus amigos."
+     },
+     {
+      "text": "Té dues entrades per a un concert.",
+      "es": "Tiene dos entradas para un concierto."
+     },
+     {
+      "text": "En Leo rep el regal i està molt feliç.",
+      "es": "Leo recibe el regalo y está muy feliz."
+     },
+     {
+      "text": "El concert comença a les vuit, però en Leo arriba tard.",
+      "es": "El concierto empieza a las ocho, pero Leo llega tarde."
+     }
+    ],
+    "questions": [
+     {
+      "q": "¿Qué celebran?",
+      "options": [
+       "El cumpleaños de Leo",
+       "Una boda",
+       "El fin de curso"
+      ]
+     },
+     {
+      "q": "¿Cuál es el regalo?",
+      "options": [
+       "Entradas para un concierto",
+       "Un libro",
+       "Un reloj"
+      ]
+     },
+     {
+      "q": "¿Qué hace Leo el día del concierto?",
+      "options": [
+       "Llega tarde",
+       "No va",
+       "Canta"
+      ]
+     }
+    ]
+   }
+  }
+ ],
+ "survival": [
+  {
+   "title": "Lo básico",
+   "emoji": "🙏",
+   "items": [
+    {
+     "id": "s-hola",
+     "kind": "phrase",
+     "text": "Hola",
+     "es": "Hola"
+    },
+    {
+     "id": "s-adiós",
+     "kind": "phrase",
+     "text": "Adeu",
+     "es": "Adiós",
+     "alt": [
+      "Adéu-siau"
+     ]
+    },
+    {
+     "id": "s-sí",
+     "kind": "phrase",
+     "text": "Sí",
+     "es": "Sí"
+    },
+    {
+     "id": "s-no",
+     "kind": "phrase",
+     "text": "No",
+     "es": "No"
+    },
+    {
+     "id": "s-por-favor",
+     "kind": "phrase",
+     "text": "Si us plau",
+     "es": "Por favor",
+     "alt": [
+      "Sisplau"
+     ]
+    },
+    {
+     "id": "s-gracias",
+     "kind": "phrase",
+     "text": "Gràcies",
+     "es": "Gracias"
+    },
+    {
+     "id": "s-de-nada",
+     "kind": "phrase",
+     "text": "De res",
+     "es": "De nada"
+    },
+    {
+     "id": "s-perdón-disculpe",
+     "kind": "phrase",
+     "text": "Perdó",
+     "es": "Perdón / Disculpe",
+     "alt": [
+      "Disculpi",
+      "Perdoni"
+     ],
+     "esAlt": [
+      "Perdón",
+      "Disculpe"
+     ]
+    },
+    {
+     "id": "s-no-hablo-bien-este-idioma",
+     "kind": "phrase",
+     "text": "No parlo bé aquesta llengua",
+     "es": "No hablo bien este idioma",
+     "alt": [
+      "No parlo bé aquest idioma"
+     ]
+    },
+    {
+     "id": "s-habla-inglés",
+     "kind": "phrase",
+     "text": "Parla anglès?",
+     "es": "¿Habla inglés?"
+    },
+    {
+     "id": "s-habla-español",
+     "kind": "phrase",
+     "text": "Parla espanyol?",
+     "es": "¿Habla español?",
+     "alt": [
+      "Parla castellà?"
+     ],
+     "note": "«ny» suena «ñ»."
+    },
+    {
+     "id": "s-no-entiendo-nada",
+     "kind": "phrase",
+     "text": "No entenc res",
+     "es": "No entiendo nada"
+    },
+    {
+     "id": "s-puede-hablar-más-despacio",
+     "kind": "phrase",
+     "text": "Pot parlar més a poc a poc?",
+     "es": "¿Puede hablar más despacio?"
+    },
+    {
+     "id": "s-puede-escribirlo",
+     "kind": "phrase",
+     "text": "Ho pot escriure?",
+     "es": "¿Puede escribirlo?",
+     "alt": [
+      "Pot escriure-ho?"
+     ]
+    },
+    {
+     "id": "s-puede-repetirlo-por-favor",
+     "kind": "phrase",
+     "text": "Ho pot repetir, si us plau?",
+     "es": "¿Puede repetirlo, por favor?",
+     "alt": [
+      "Pot repetir-ho, si us plau?"
+     ]
+    },
+    {
+     "id": "s-qué-es-esto",
+     "kind": "phrase",
+     "text": "Què és això?",
+     "es": "¿Qué es esto?",
+     "note": "Suena «sh»."
+    },
+    {
+     "id": "s-está-bien",
+     "kind": "phrase",
+     "text": "Està bé",
+     "es": "Está bien",
+     "alt": [
+      "D'acord"
+     ]
+    },
+    {
+     "id": "s-no-hay-problema",
+     "kind": "phrase",
+     "text": "Cap problema",
+     "es": "No hay problema",
+     "alt": [
+      "No hi ha problema"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Moverse",
+   "emoji": "🧭",
+   "items": [
+    {
+     "id": "s-dónde-está-la-estación",
+     "kind": "phrase",
+     "text": "On és l'estació?",
+     "es": "¿Dónde está la estación?"
+    },
+    {
+     "id": "s-dónde-está-el-hotel",
+     "kind": "phrase",
+     "text": "On és l'hotel?",
+     "es": "¿Dónde está el hotel?"
+    },
+    {
+     "id": "s-dónde-está-el-aeropuerto",
+     "kind": "phrase",
+     "text": "On és l'aeroport?",
+     "es": "¿Dónde está el aeropuerto?"
+    },
+    {
+     "id": "s-dónde-hay-un-cajero-automático",
+     "kind": "phrase",
+     "text": "On hi ha un caixer automàtic?",
+     "es": "¿Dónde hay un cajero automático?",
+     "alt": [
+      "On hi ha un caixer?"
+     ],
+     "note": "Suena «sh»."
+    },
+    {
+     "id": "s-puede-mostrármelo-en-el-mapa",
+     "kind": "phrase",
+     "text": "M'ho pot mostrar al mapa?",
+     "es": "¿Puede mostrármelo en el mapa?",
+     "alt": [
+      "M'ho pot ensenyar al mapa?"
+     ]
+    },
+    {
+     "id": "s-a-la-izquierda",
+     "kind": "phrase",
+     "text": "A l'esquerra",
+     "es": "A la izquierda"
+    },
+    {
+     "id": "s-a-la-derecha",
+     "kind": "phrase",
+     "text": "A la dreta",
+     "es": "A la derecha"
+    },
+    {
+     "id": "s-todo-recto",
+     "kind": "phrase",
+     "text": "Tot recte",
+     "es": "Todo recto"
+    },
+    {
+     "id": "s-está-cerca",
+     "kind": "phrase",
+     "text": "És a prop?",
+     "es": "¿Está cerca?"
+    },
+    {
+     "id": "s-puedo-ir-a-pie",
+     "kind": "phrase",
+     "text": "Hi puc anar a peu?",
+     "es": "¿Puedo ir a pie?",
+     "alt": [
+      "Puc anar-hi a peu?"
+     ]
+    },
+    {
+     "id": "s-me-he-perdido",
+     "kind": "phrase",
+     "text": "M'he perdut",
+     "es": "Me he perdido"
+    },
+    {
+     "id": "s-este-tren-va-al-centro",
+     "kind": "phrase",
+     "text": "Aquest tren va al centre?",
+     "es": "¿Este tren va al centro?"
+    },
+    {
+     "id": "s-cuánto-cuesta-el-billete",
+     "kind": "phrase",
+     "text": "Quant costa el bitllet?",
+     "es": "¿Cuánto cuesta el billete?",
+     "alt": [
+      "Quant val el bitllet?"
+     ]
+    },
+    {
+     "id": "s-un-billete-de-ida-y-vuelta",
+     "kind": "phrase",
+     "text": "Un bitllet d'anada i tornada",
+     "es": "Un billete de ida y vuelta"
+    },
+    {
+     "id": "s-de-qué-andén-sale",
+     "kind": "phrase",
+     "text": "De quina andana surt?",
+     "es": "¿De qué andén sale?"
+    },
+    {
+     "id": "s-cuál-es-la-próxima-parada",
+     "kind": "phrase",
+     "text": "Quina és la propera parada?",
+     "es": "¿Cuál es la próxima parada?",
+     "alt": [
+      "Quina és la pròxima parada?"
+     ]
+    },
+    {
+     "id": "s-lléveme-a-esta-dirección",
+     "kind": "phrase",
+     "text": "Porti'm a aquesta adreça",
+     "es": "Lléveme a esta dirección",
+     "note": "La «ç» suena «s»."
+    },
+    {
+     "id": "s-puede-llamar-a-un-taxi",
+     "kind": "phrase",
+     "text": "Pot trucar a un taxi?",
+     "es": "¿Puede llamar a un taxi?",
+     "alt": [
+      "Pot demanar un taxi?"
+     ]
+    },
+    {
+     "id": "s-quiero-alquilar-un-coche",
+     "kind": "phrase",
+     "text": "Vull llogar un cotxe",
+     "es": "Quiero alquilar un coche",
+     "alt": [
+      "Voldria llogar un cotxe"
+     ]
+    },
+    {
+     "id": "s-he-perdido-el-tren",
+     "kind": "phrase",
+     "text": "He perdut el tren",
+     "es": "He perdido el tren"
+    }
+   ]
+  },
+  {
+   "title": "Comer y beber",
+   "emoji": "🍽️",
+   "items": [
+    {
+     "id": "s-una-mesa-para-dos",
+     "kind": "phrase",
+     "text": "Una taula per a dos",
+     "es": "Una mesa para dos",
+     "alt": [
+      "Una taula per a dues persones"
+     ]
+    },
+    {
+     "id": "s-tienen-un-menú-en-inglés",
+     "kind": "phrase",
+     "text": "Tenen un menú en anglès?",
+     "es": "¿Tienen un menú en inglés?",
+     "alt": [
+      "Tenen la carta en anglès?"
+     ]
+    },
+    {
+     "id": "s-quiero-esto",
+     "kind": "phrase",
+     "text": "Vull això",
+     "es": "Quiero esto",
+     "alt": [
+      "Voldria això"
+     ],
+     "note": "Suena «sh»."
+    },
+    {
+     "id": "s-un-agua-por-favor",
+     "kind": "phrase",
+     "text": "Una aigua, si us plau",
+     "es": "Un agua, por favor"
+    },
+    {
+     "id": "s-una-cerveza-por-favor",
+     "kind": "phrase",
+     "text": "Una cervesa, si us plau",
+     "es": "Una cerveza, por favor"
+    },
+    {
+     "id": "s-un-café-con-leche-por-favor",
+     "kind": "phrase",
+     "text": "Un cafè amb llet, si us plau",
+     "es": "Un café con leche, por favor"
+    },
+    {
+     "id": "s-sin-carne-por-favor",
+     "kind": "phrase",
+     "text": "Sense carn, si us plau",
+     "es": "Sin carne, por favor"
+    },
+    {
+     "id": "s-lleva-nueces",
+     "kind": "phrase",
+     "text": "Porta nous?",
+     "es": "¿Lleva nueces?",
+     "alt": [
+      "Té nous?"
+     ]
+    },
+    {
+     "id": "s-soy-alérgico",
+     "kind": "phrase",
+     "text": "Soc al·lèrgic",
+     "es": "Soy alérgico",
+     "alt": [
+      "Soc al·lèrgica"
+     ],
+     "note": "«l·l» es una «l» larga."
+    },
+    {
+     "id": "s-es-picante",
+     "kind": "phrase",
+     "text": "És picant?",
+     "es": "¿Es picante?",
+     "alt": [
+      "Pica?"
+     ]
+    },
+    {
+     "id": "s-está-delicioso",
+     "kind": "phrase",
+     "text": "És deliciós",
+     "es": "Está delicioso",
+     "alt": [
+      "Està deliciós",
+      "És boníssim"
+     ]
+    },
+    {
+     "id": "s-dónde-puedo-comer-bien",
+     "kind": "phrase",
+     "text": "On puc menjar bé?",
+     "es": "¿Dónde puedo comer bien?",
+     "alt": [
+      "On es menja bé?"
+     ],
+     "note": "Suena como una «sh» con vibración."
+    },
+    {
+     "id": "s-la-cuenta",
+     "kind": "phrase",
+     "text": "El compte",
+     "es": "La cuenta"
+    },
+    {
+     "id": "s-para-llevar",
+     "kind": "phrase",
+     "text": "Per emportar",
+     "es": "Para llevar",
+     "alt": [
+      "Per endur-se"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Comprar y pagar",
+   "emoji": "💶",
+   "items": [
+    {
+     "id": "s-qué-precio-tiene",
+     "kind": "phrase",
+     "text": "Quin preu té?",
+     "es": "¿Qué precio tiene?"
+    },
+    {
+     "id": "s-aceptan-tarjeta",
+     "kind": "phrase",
+     "text": "Accepten targeta?",
+     "es": "¿Aceptan tarjeta?",
+     "note": "Suena como una «sh» con vibración."
+    },
+    {
+     "id": "s-solo-tengo-efectivo",
+     "kind": "phrase",
+     "text": "Només tinc efectiu",
+     "es": "Solo tengo efectivo"
+    },
+    {
+     "id": "s-es-muy-caro",
+     "kind": "phrase",
+     "text": "És molt car",
+     "es": "Es muy caro",
+     "alt": [
+      "És molt cara"
+     ]
+    },
+    {
+     "id": "s-tiene-una-talla-más-grande",
+     "kind": "phrase",
+     "text": "Té una talla més gran?",
+     "es": "¿Tiene una talla más grande?"
+    },
+    {
+     "id": "s-tiene-una-talla-más-pequeña",
+     "kind": "phrase",
+     "text": "Té una talla més petita?",
+     "es": "¿Tiene una talla más pequeña?"
+    },
+    {
+     "id": "s-quiero-comprar-esto",
+     "kind": "phrase",
+     "text": "Vull comprar això",
+     "es": "Quiero comprar esto",
+     "alt": [
+      "Voldria comprar això"
+     ],
+     "note": "Suena «sh»."
+    },
+    {
+     "id": "s-me-da-un-recibo",
+     "kind": "phrase",
+     "text": "Em dona un rebut?",
+     "es": "¿Me da un recibo?",
+     "alt": [
+      "Em pot donar un rebut?"
+     ]
+    },
+    {
+     "id": "s-a-qué-hora-cierran",
+     "kind": "phrase",
+     "text": "A quina hora tanquen?",
+     "es": "¿A qué hora cierran?"
+    },
+    {
+     "id": "s-está-abierto-hoy",
+     "kind": "phrase",
+     "text": "És obert avui?",
+     "es": "¿Está abierto hoy?",
+     "alt": [
+      "Està obert avui?",
+      "Obren avui?"
+     ]
+    },
+    {
+     "id": "s-quiero-devolver-esto",
+     "kind": "phrase",
+     "text": "Vull tornar això",
+     "es": "Quiero devolver esto",
+     "alt": [
+      "Voldria tornar això"
+     ],
+     "note": "Suena «sh»."
+    },
+    {
+     "id": "s-solo-miro-gracias",
+     "kind": "phrase",
+     "text": "Només miro, gràcies",
+     "es": "Solo miro, gracias",
+     "alt": [
+      "Només estic mirant, gràcies"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Alojamiento",
+   "emoji": "🏨",
+   "items": [
+    {
+     "id": "s-he-reservado-una-habitación",
+     "kind": "phrase",
+     "text": "He reservat una habitació",
+     "es": "He reservado una habitación"
+    },
+    {
+     "id": "s-tiene-habitaciones-libres",
+     "kind": "phrase",
+     "text": "Té habitacions lliures?",
+     "es": "¿Tiene habitaciones libres?",
+     "alt": [
+      "Tenen habitacions lliures?"
+     ]
+    },
+    {
+     "id": "s-cuánto-cuesta-por-noche",
+     "kind": "phrase",
+     "text": "Quant costa per nit?",
+     "es": "¿Cuánto cuesta por noche?",
+     "alt": [
+      "Quant val per nit?"
+     ]
+    },
+    {
+     "id": "s-a-qué-hora-es-el-desayuno",
+     "kind": "phrase",
+     "text": "A quina hora és l'esmorzar?",
+     "es": "¿A qué hora es el desayuno?"
+    },
+    {
+     "id": "s-hay-wifi",
+     "kind": "phrase",
+     "text": "Hi ha wifi?",
+     "es": "¿Hay wifi?"
+    },
+    {
+     "id": "s-puedo-dejar-mi-maleta-aquí",
+     "kind": "phrase",
+     "text": "Puc deixar la meva maleta aquí?",
+     "es": "¿Puedo dejar mi maleta aquí?",
+     "alt": [
+      "Puc deixar la maleta aquí?"
+     ],
+     "note": "Suena «sh»."
+    },
+    {
+     "id": "s-la-habitación-está-sucia",
+     "kind": "phrase",
+     "text": "L'habitació està bruta",
+     "es": "La habitación está sucia",
+     "alt": [
+      "L'habitació és bruta"
+     ]
+    },
+    {
+     "id": "s-no-hay-agua-caliente",
+     "kind": "phrase",
+     "text": "No hi ha aigua calenta",
+     "es": "No hay agua caliente"
+    },
+    {
+     "id": "s-el-aire-acondicionado-no-funciona",
+     "kind": "phrase",
+     "text": "L'aire condicionat no funciona",
+     "es": "El aire acondicionado no funciona"
+    },
+    {
+     "id": "s-he-perdido-la-llave",
+     "kind": "phrase",
+     "text": "He perdut la clau",
+     "es": "He perdido la llave"
+    },
+    {
+     "id": "s-a-qué-hora-hay-que-dejar-la-habitación",
+     "kind": "phrase",
+     "text": "A quina hora s'ha de deixar l'habitació?",
+     "es": "¿A qué hora hay que dejar la habitación?",
+     "alt": [
+      "A quina hora cal deixar l'habitació?"
+     ],
+     "note": "Suena «sh»."
+    }
+   ]
+  },
+  {
+   "title": "Emergencias",
+   "emoji": "🆘",
+   "items": [
+    {
+     "id": "s-ayuda",
+     "kind": "phrase",
+     "text": "Ajuda!",
+     "es": "¡Ayuda!",
+     "alt": [
+      "Auxili!",
+      "Socors!"
+     ],
+     "note": "Suena como una «sh» con vibración."
+    },
+    {
+     "id": "s-llame-a-la-policía",
+     "kind": "phrase",
+     "text": "Truqui a la policia!",
+     "es": "¡Llame a la policía!"
+    },
+    {
+     "id": "s-llame-a-una-ambulancia",
+     "kind": "phrase",
+     "text": "Truqui a una ambulància!",
+     "es": "¡Llame a una ambulancia!"
+    },
+    {
+     "id": "s-es-una-emergencia",
+     "kind": "phrase",
+     "text": "És una emergència",
+     "es": "Es una emergencia",
+     "note": "Suena como una «sh» con vibración."
+    },
+    {
+     "id": "s-me-han-robado",
+     "kind": "phrase",
+     "text": "M'han robat",
+     "es": "Me han robado"
+    },
+    {
+     "id": "s-he-perdido-mi-pasaporte",
+     "kind": "phrase",
+     "text": "He perdut el passaport",
+     "es": "He perdido mi pasaporte",
+     "alt": [
+      "He perdut el meu passaport"
+     ]
+    },
+    {
+     "id": "s-he-perdido-mi-teléfono",
+     "kind": "phrase",
+     "text": "He perdut el telèfon",
+     "es": "He perdido mi teléfono",
+     "alt": [
+      "He perdut el meu telèfon"
+     ]
+    },
+    {
+     "id": "s-estoy-enfermo",
+     "kind": "phrase",
+     "text": "Estic malalt",
+     "es": "Estoy enfermo",
+     "alt": [
+      "Estic malalta"
+     ]
+    },
+    {
+     "id": "s-me-duele-aquí",
+     "kind": "phrase",
+     "text": "Em fa mal aquí",
+     "es": "Me duele aquí"
+    },
+    {
+     "id": "s-necesito-un-hospital",
+     "kind": "phrase",
+     "text": "Necessito un hospital",
+     "es": "Necesito un hospital"
+    },
+    {
+     "id": "s-necesito-esta-medicina",
+     "kind": "phrase",
+     "text": "Necessito aquesta medicina",
+     "es": "Necesito esta medicina",
+     "alt": [
+      "Necessito aquest medicament"
+     ]
+    },
+    {
+     "id": "s-cuidado",
+     "kind": "phrase",
+     "text": "Compte!",
+     "es": "¡Cuidado!",
+     "alt": [
+      "Atenció!"
+     ]
+    },
+    {
+     "id": "s-déjeme-en-paz",
+     "kind": "phrase",
+     "text": "Deixi'm en pau!",
+     "es": "¡Déjeme en paz!",
+     "alt": [
+      "Deixa'm en pau!"
+     ],
+     "note": "Suena «sh»."
+    },
+    {
+     "id": "s-dónde-está-la-embajada",
+     "kind": "phrase",
+     "text": "On és l'ambaixada?",
+     "es": "¿Dónde está la embajada?",
+     "note": "Suena «sh»."
+    }
+   ]
+  },
+  {
+   "title": "Conversar",
+   "emoji": "💬",
+   "items": [
+    {
+     "id": "s-cómo-se-llama-usted",
+     "kind": "phrase",
+     "text": "Com es diu vostè?",
+     "es": "¿Cómo se llama usted?",
+     "alt": [
+      "Com es diu?"
+     ]
+    },
+    {
+     "id": "s-me-llamo-ana",
+     "kind": "phrase",
+     "text": "Em dic Ana",
+     "es": "Me llamo Ana"
+    },
+    {
+     "id": "s-encantado-de-conocerle",
+     "kind": "phrase",
+     "text": "Encantat de conèixer-lo",
+     "es": "Encantado de conocerle",
+     "alt": [
+      "Encantada de conèixer-lo",
+      "Encantat de conèixer-la"
+     ]
+    },
+    {
+     "id": "s-estoy-aquí-de-vacaciones",
+     "kind": "phrase",
+     "text": "Soc aquí de vacances",
+     "es": "Estoy aquí de vacaciones"
+    },
+    {
+     "id": "s-es-mi-primera-vez-aquí",
+     "kind": "phrase",
+     "text": "És la primera vegada que vinc",
+     "es": "Es mi primera vez aquí",
+     "alt": [
+      "És la meva primera vegada aquí",
+      "És el primer cop que vinc"
+     ]
+    },
+    {
+     "id": "s-me-gusta-mucho-este-país",
+     "kind": "phrase",
+     "text": "M'agrada molt aquest país",
+     "es": "Me gusta mucho este país"
+    },
+    {
+     "id": "s-puede-hacerme-una-foto",
+     "kind": "phrase",
+     "text": "Em pot fer una foto?",
+     "es": "¿Puede hacerme una foto?"
+    },
+    {
+     "id": "s-qué-me-recomienda-visitar",
+     "kind": "phrase",
+     "text": "Què em recomana visitar?",
+     "es": "¿Qué me recomienda visitar?"
+    },
+    {
+     "id": "s-salud-al-brindar",
+     "kind": "phrase",
+     "text": "Salut!",
+     "es": "¡Salud! (al brindar)"
+    },
+    {
+     "id": "s-buena-suerte",
+     "kind": "phrase",
+     "text": "Bona sort",
+     "es": "Buena suerte"
+    },
+    {
+     "id": "s-hasta-pronto",
+     "kind": "phrase",
+     "text": "Fins aviat!",
+     "es": "¡Hasta pronto!"
+    }
+   ]
+  }
+ ]
+}

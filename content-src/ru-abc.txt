@@ -1,0 +1,40 @@
+T El ruso se escribe con el alfabeto cirílico: 33 letras. Casi siempre se lee como se escribe. Ojo con las letras que parecen nuestras y suenan distinto.
+# Iguales que las nuestras
+А|a|Como la «a» de «casa».|мама (mama): mamá
+К|k|Como la «c» de «casa».|кот (kot): gato
+М|m|Como la «m».|мост (most): puente
+О|o|Como la «o». Sin acento suena casi «a».|он (on): él
+Т|t|Como la «t».|там (tam): allí
+# Parecen nuestras, pero no lo son
+В|v|Parece una B, pero es la «v» francesa o inglesa.|вода (vadá): agua
+Е|ye|Suena «ye»; tras consonante, casi «e».|нет (niet): no
+Н|n|Parece una H, pero es la «n».|нос (nos): nariz
+Р|r|Parece una P, pero es la «r» vibrante.|рис (ris): arroz
+С|s|Parece una C, pero es la «s».|сын (syn): hijo
+У|u|Parece una Y, pero es la «u».|утро (utra): mañana
+Х|j|Parece una X, pero es la «j» española.|хлеб (jlieb): pan
+# Formas nuevas, sonidos conocidos
+Б|b|Como la «b» de «barco».|брат (brat): hermano
+Г|g|Como la «g» de «gato».|город (górad): ciudad
+Д|d|Como la «d» de «dos».|дом (dom): casa
+Л|l|Como la «l», algo más oscura.|лето (lieta): verano
+П|p|Como la «p».|парк (park): parque
+Ф|f|Como la «f».|фото (foto): foto
+# Vocales nuevas
+И|i|Como la «i». Parece una N al revés.|игра (igrá): juego
+Э|e|Como la «e» de «mesa».|это (eta): esto
+Ё|yo|Siempre lleva el acento.|ёлка (yolka): abeto
+Ю|yu|Como «yu» en «yugo».|юбка (yubka): falda
+Я|ya|Parece una R al revés. También significa «yo».|яблоко (yáblaka): manzana
+Ы|y|Di «i» con la lengua hacia atrás.|сыр (syr): queso
+# Sonidos con silbido
+З|z|Una «s» que vibra, como un zumbido.|зима (zimá): invierno
+Ж|zh|Como la «j» francesa de «bonjour».|жена (zhená): esposa
+Ц|ts|Como «ts» en «pizza».|цена (tsená): precio
+Ч|ch|Como la «ch» de «chico».|чай (chai): té
+Ш|sh|Como «sh» en «show».|школа (shkola): escuela
+Щ|shch|Una «sh» más larga y suave.|борщ (borshch): sopa de remolacha
+# Los que no suenan solos
+Й|i corta|Una «i» breve, como en «hoy».|мой (moi): mío
+Ь|signo blando|No suena: ablanda la consonante anterior.|день (dien): día
+Ъ|signo duro|No suena: separa la consonante de la vocal.|объект (ab-yekt): objeto

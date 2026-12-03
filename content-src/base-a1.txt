@@ -1,0 +1,800 @@
+# 1|A1|Saludos|👋
+1 hola|👋|Hola, Ana
+2 adiós|👋|Adiós, Leo
+3 sí|✅|Sí, gracias
+4 no|❌|No, gracias
+5 gracias|🙏|Muchas gracias
+6 por favor|🤲|Un café, por favor
+7 perdón|😅|Perdón, no entiendo
+8 yo|🙋|Yo soy Ana
+9 tú|👉|¿Y tú?
+10 él|👦|Él es Leo
+11 ella|👧|Ella es Ana
+12 ser|🟰|Soy de España
+13 el nombre|🏷️|Mi nombre es Leo
+14 bien|👍|Estoy bien
+15 mal|👎|Estoy mal
+16 muy|💯|Muy bien, gracias
+17 y|➕|Ana y Leo
+18 el señor|👨|Buenos días, señor López
+19 la señora|👩|Buenos días, señora López
+20 el amigo|🧑‍🤝‍🧑|Leo es mi amigo
+21 mi|🫶|Mi amigo es de España
+22 de (origen)|📍|Soy de Madrid
+23 aquí|📌|Estoy aquí
+24 hoy|📅|Hoy estoy bien
+25 Buenos días
+26 Buenas tardes
+27 Buenas noches (al despedirse)
+28 ¿Cómo estás?
+29 ¿Cómo te llamas?
+30 Mucho gusto
+S Dos amigos
+s Hola, soy Ana.
+s Soy de España.
+s Él es Leo.
+s Leo es mi amigo.
+s Hoy estamos muy bien.
+q ¿De dónde es Ana?|De España|De Italia|De Francia
+q ¿Quién es Leo?|Un amigo|Un profesor|Un hermano
+q ¿Cómo están hoy?|Muy bien|Mal|Cansados
+# 2|A1|Presentarse|🙋
+1 nosotros|👥|Nosotros somos amigos
+2 ellos|👨‍👩‍👦|Ellos son de aquí
+3 el hombre|👨|El hombre es alto
+4 la mujer|👩|La mujer es joven
+5 el niño|👦|El niño es pequeño
+6 la niña|👧|La niña es pequeña
+7 la persona|🧍|Ella es una buena persona
+8 vivir|🏡|Vivo en Madrid
+9 en (lugar)|📍|Estoy en Madrid
+10 hablar|💬|Hablo español
+11 el idioma|🗣️|Es un idioma fácil
+12 un poco|🤏|Hablo un poco
+13 el país|🗺️|Es un país grande
+14 la ciudad|🏙️|Es una ciudad bonita
+15 grande|🐘|La ciudad es grande
+16 pequeño|🐭|El país es pequeño
+17 nuevo|✨|Mi amigo es nuevo aquí
+18 también|➕|Yo también
+19 pero|↔️|Es pequeño, pero bonito
+20 joven|🧒|Mi amigo es joven
+21 viejo|👴|El hombre es viejo
+22 tu|👉|¿Es tu amigo?
+23 bonito|🌸|Madrid es bonito
+24 el estudiante|🎓|Soy estudiante
+25 ¿De dónde eres?
+26 Soy de España
+27 ¿Hablas español?
+28 No entiendo
+29 ¿Dónde vives?
+30 Estoy aprendiendo
+S La nueva estudiante
+s Ana es una nueva estudiante.
+s Vive en una ciudad grande.
+s Habla español y un poco de inglés.
+s La ciudad es vieja, pero bonita.
+s Leo también vive aquí.
+q ¿Qué es Ana?|Estudiante|Médica|Cocinera
+q ¿Cómo es la ciudad?|Grande y bonita|Pequeña y fea|Nueva y pequeña
+q ¿Quién vive también allí?|Leo|La señora López|Un niño
+# 3|A1|Números|🔢
+1 uno|1️⃣|Uno, por favor
+2 dos|2️⃣|Dos cafés, por favor
+3 tres|3️⃣|Tengo tres amigos
+4 cuatro|4️⃣|Somos cuatro personas
+5 cinco|5️⃣|Tengo cinco euros
+6 seis|6️⃣|El niño tiene seis años
+7 siete|7️⃣|Siete días
+8 ocho|8️⃣|La niña tiene ocho años
+9 nueve|9️⃣|Nueve personas están aquí
+10 diez|🔟|Tengo diez euros
+11 once|🕚|Once estudiantes
+12 doce|🕛|Doce meses
+13 veinte|🔢|Tengo veinte años
+14 cien|💯|Cien personas viven aquí
+15 mil|🔢|Mil gracias
+16 tener|🤲|Tengo dos amigos
+17 el año|🗓️|Vivo aquí un año
+18 el número|#️⃣|Es un número grande
+19 el teléfono|☎️|Tengo un teléfono nuevo
+20 cuántos|❓|¿Cuántas personas hay aquí?
+21 más|➕|Uno más, por favor
+22 menos|➖|Cinco menos dos
+23 hay|👀|Hay dos niños aquí
+24 cero|0️⃣|Tengo cero euros
+25 ¿Cuántos años tienes?
+26 Tengo treinta años
+27 ¿Cuál es tu número de teléfono?
+28 ¿Cuánto es?
+29 Más despacio, por favor
+30 ¿Puedes repetir?
+S El teléfono
+s Leo tiene un teléfono nuevo.
+s Tiene veinte años.
+s Ana tiene tres amigos aquí.
+s Hoy hay cuatro personas.
+s Uno más y somos cinco.
+q ¿Qué tiene Leo?|Un teléfono nuevo|Un coche|Diez euros
+q ¿Cuántos años tiene Leo?|Veinte|Doce|Cien
+q ¿Cuántas personas hay hoy?|Cuatro|Dos|Seis
+# 4|A1|La familia|👨‍👩‍👧
+1 la familia|👨‍👩‍👧‍👦|Mi familia es grande
+2 la madre|👩|Mi madre es de aquí
+3 el padre|👨|Mi padre es alto
+4 el hermano|👦|Tengo un hermano
+5 la hermana|👧|Mi hermana es joven
+6 el hijo|👦|Tienen un hijo
+7 la hija|👧|Mi hija tiene tres años
+8 los padres|👫|Mis padres viven en Madrid
+9 el abuelo|👴|Mi abuelo es viejo
+10 la abuela|👵|Mi abuela vive aquí
+11 el marido|🤵|Su marido es de Italia
+12 la esposa|👰|Mi esposa habla inglés
+13 el bebé|👶|El bebé es pequeño
+14 el perro|🐶|Tenemos un perro
+15 el gato|🐱|El gato es pequeño
+16 la casa|🏠|La casa es grande
+17 nuestro|👪|Nuestra casa es pequeña
+18 su (de él)|👉|Su hermano es alto
+19 su (de ella)|👉|Su madre es joven
+20 con|🤝|Vivo con mi familia
+21 alto|📏|Mi hermano es alto
+22 querer (amar)|❤️|Quiero a mi familia
+23 quién|❓|¿Quién es él?
+24 este|👇|Este perro es viejo
+25 ¿Tienes hermanos?
+26 Esta es mi familia
+27 Estoy casado
+28 No tengo hijos
+29 ¿Quién es?
+30 Te quiero
+S Mi familia
+s Esta es mi familia.
+s Mi madre y mi padre viven en una casa grande.
+s Tengo un hermano y una hermana.
+s Nuestro perro es viejo.
+s El gato es muy pequeño.
+q ¿Dónde viven los padres?|En una casa grande|En un hotel|En un piso pequeño
+q ¿Cuántos hermanos tiene en total?|Dos|Uno|Cuatro
+q ¿Cómo es el perro?|Viejo|Joven|Pequeño
+# 5|A1|Comida y bebida|🍎
+1 el agua|💧|Agua, por favor
+2 el pan|🍞|El pan es bueno
+3 el café|☕|Bebo café
+4 el té|🍵|El té está caliente
+5 la leche|🥛|Café con leche
+6 la manzana|🍎|Como una manzana
+7 el queso|🧀|Pan con queso
+8 el huevo|🥚|Como dos huevos
+9 la carne|🥩|No como carne
+10 el pescado|🐟|El pescado está bueno
+11 el arroz|🍚|Arroz con pollo
+12 la fruta|🍇|Como mucha fruta
+13 la verdura|🥦|La verdura es buena
+14 el pollo|🍗|El pollo está caliente
+15 la cerveza|🍺|Una cerveza, por favor
+16 el vino|🍷|El vino es de Italia
+17 comer|🍽️|Comemos pan
+18 beber|🥤|Bebo agua
+19 bueno|👍|El café es bueno
+20 caliente|🔥|El agua está caliente
+21 frío|🧊|El té está frío
+22 el azúcar|🍬|Café sin azúcar
+23 sin|🚫|Agua sin gas
+24 mucho|📈|Como mucho pan
+25 Tengo hambre
+26 Tengo sed
+27 Me gusta el café
+28 No me gusta la carne
+29 ¡Está muy bueno!
+30 ¿Quieres un café?
+S El desayuno
+s Ana tiene hambre.
+s Come pan con queso y una manzana.
+s Bebe un café con leche, sin azúcar.
+s Leo no bebe café.
+s Bebe té, pero el té está frío.
+q ¿Qué come Ana?|Pan con queso y una manzana|Arroz con pollo|Dos huevos
+q ¿Cómo es su café?|Con leche y sin azúcar|Con azúcar|Frío
+q ¿Qué bebe Leo?|Té|Café|Cerveza
+# 6|A1|En el restaurante|🍽️
+1 el restaurante|🍽️|El restaurante es nuevo
+2 la mesa|🪑|Una mesa para dos
+3 el menú|📋|El menú, por favor
+4 la cuenta|🧾|La cuenta, por favor
+5 el camarero|🤵|El camarero es simpático
+6 querer (desear)|💭|Quiero un café
+7 pedir (comida)|📝|Pedimos dos cafés
+8 pagar|💳|Pago yo
+9 el desayuno|🥐|El desayuno está bueno
+10 el almuerzo|🥗|El almuerzo está caliente
+11 la cena|🌙|La cena está en la mesa
+12 la sopa|🍲|La sopa está caliente
+13 la ensalada|🥗|Quiero una ensalada
+14 el postre|🍰|Quiero un postre
+15 el helado|🍨|El helado está frío
+16 el vaso|🥛|Un vaso de agua
+17 la botella|🍾|Una botella de vino
+18 el plato|🍽️|El plato está caliente
+19 el tenedor|🍴|Necesito un tenedor
+20 el cuchillo|🔪|El cuchillo es grande
+21 la sal|🧂|La sal, por favor
+22 para|🎁|El café es para mí
+23 o|🔀|¿Té o café?
+24 la patata|🥔|Pescado con patatas
+25 Una mesa para dos, por favor
+26 ¿Qué recomienda?
+27 Me gustaría una ensalada
+28 La cuenta, por favor
+29 Soy vegetariano
+30 ¡Buen provecho!
+S La cena
+s Ana y Leo están en un restaurante.
+s El camarero tiene el menú.
+s Ana quiere una ensalada y agua.
+s Leo pide pescado con patatas.
+s El postre es un helado para dos.
+q ¿Dónde están?|En un restaurante|En casa|En la escuela
+q ¿Qué pide Leo?|Pescado con patatas|Sopa|Carne
+q ¿Qué hay de postre?|Helado|Fruta|Queso
+# 7|A1|De compras|🛍️
+1 la tienda|🏪|La tienda es pequeña
+2 el dinero|💶|No tengo dinero
+3 el precio|🏷️|El precio es bueno
+4 comprar|🛒|Compro pan
+5 vender|💰|Venden fruta aquí
+6 caro|💎|Es muy caro
+7 barato|🪙|El pan es barato
+8 costar|💶|Cuesta diez euros
+9 abierto|🟢|La tienda está abierta
+10 cerrado|🔴|El restaurante está cerrado
+11 el mercado|🧺|El mercado es grande
+12 el supermercado|🛒|El supermercado está abierto
+13 la bolsa|🛍️|Necesito una bolsa
+14 la tarjeta|💳|Pago con tarjeta
+15 el efectivo|💵|No tengo efectivo
+16 necesitar|❗|Necesito ayuda
+17 buscar|🔍|Busco un supermercado
+18 la cosa|📦|Compro muchas cosas
+19 algo|❔|Quiero algo frío
+20 nada|⭕|No quiero nada
+21 todo|💯|Todo es barato aquí
+22 otro|🔄|Quiero otro café
+23 demasiado|😬|Es demasiado caro
+24 el libro|📖|Compro un libro
+25 ¿Cuánto cuesta?
+26 Es demasiado caro
+27 Solo estoy mirando
+28 Me lo llevo
+29 ¿Puedo pagar con tarjeta?
+30 ¿Tiene algo más barato?
+S En el mercado
+s Hoy Ana compra en el mercado.
+s Necesita fruta y queso.
+s El queso es caro, pero muy bueno.
+s Paga con tarjeta.
+s Leo busca un libro barato.
+q ¿Qué necesita Ana?|Fruta y queso|Pan y leche|Un libro
+q ¿Cómo paga?|Con tarjeta|En efectivo|No paga
+q ¿Qué busca Leo?|Un libro barato|Una bolsa|Vino
+# 8|A1|Lugares y direcciones|🧭
+1 la calle|🛣️|La calle es larga
+2 izquierda|⬅️|El hotel está a la izquierda
+3 derecha|➡️|La tienda está a la derecha
+4 recto|⬆️|Siga recto
+5 cerca|📍|El banco está cerca
+6 lejos|🔭|El mercado está lejos
+7 dónde|❓|¿Dónde está el hotel?
+8 allí|👉|El restaurante está allí
+9 el banco (dinero)|🏦|El banco está cerrado
+10 el hospital|🏥|El hospital está lejos
+11 la escuela|🏫|La escuela está cerca
+12 el parque|🌳|El parque es bonito
+13 la plaza|⛲|La plaza es vieja
+14 la iglesia|⛪|La iglesia es muy vieja
+15 el museo|🏛️|El museo está abierto
+16 el baño|🚻|¿Dónde está el baño?
+17 el mapa|🗺️|Necesito un mapa
+18 ir|🚶|Voy al parque
+19 venir|👋|Viene de la escuela
+20 entre|↔️|Está entre el banco y la tienda
+21 delante de|🔜|Estoy delante de la iglesia
+22 detrás de|🔙|El parque está detrás del museo
+23 largo|📏|Es una calle larga
+24 el puente|🌉|El puente es largo
+25 ¿Dónde está el baño?
+26 Estoy perdido
+27 ¿Está lejos?
+28 Está a la derecha
+29 ¿Cómo llego al museo?
+30 ¿Me puede ayudar?
+S ¿Dónde está el museo?
+s Leo busca el museo.
+s Tiene un mapa, pero está perdido.
+s Una mujer habla con él.
+s El museo está cerca, detrás de la iglesia.
+s Hoy el museo está cerrado.
+q ¿Qué busca Leo?|El museo|El banco|El hotel
+q ¿Dónde está?|Detrás de la iglesia|Delante del parque|En la plaza
+q ¿Qué pasa con el museo?|Está cerrado|Es caro|Está lejos
+# 9|A1|Transporte|🚆
+1 el tren|🚆|El tren es rápido
+2 el autobús|🚌|El autobús está aquí
+3 el coche|🚗|Tengo un coche viejo
+4 el avión|✈️|El avión es grande
+5 la bicicleta|🚲|Voy en bicicleta
+6 el taxi|🚕|Necesito un taxi
+7 el metro|🚇|El metro está cerca
+8 el barco|⛴️|El barco es lento
+9 la estación|🚉|La estación está lejos
+10 el aeropuerto|🛫|Voy al aeropuerto
+11 el billete|🎫|Compro un billete
+12 la parada|🚏|La parada está cerca
+13 rápido|⚡|El coche es rápido
+14 lento|🐢|El autobús es lento
+15 el viaje|🧳|El viaje es largo
+16 viajar|🌍|Viajo con mi familia
+17 la maleta|🧳|Mi maleta es pequeña
+18 el pasaporte|🛂|Necesito mi pasaporte
+19 tomar (transporte)|🚌|Tomo el autobús
+20 esperar|⏳|Espero el tren
+21 llegar|🏁|El tren llega hoy
+22 salir (partir)|🛫|El tren sale ahora
+23 ahora|⏰|Ahora estoy en la estación
+24 tarde (con retraso)|⌛|El tren llega tarde
+25 Un billete, por favor
+26 ¿A qué hora sale el tren?
+27 Al aeropuerto, por favor
+28 ¿Dónde está la parada?
+29 Pare aquí, por favor
+30 ¡Buen viaje!
+S El tren de Leo
+s Leo viaja hoy.
+s Tiene una maleta pequeña y su pasaporte.
+s Espera el tren en la estación.
+s El tren llega tarde.
+s Ahora Leo toma un taxi.
+q ¿Cómo es la maleta?|Pequeña|Grande|Vieja
+q ¿Qué pasa con el tren?|Llega tarde|Es caro|Es rápido
+q ¿Qué toma Leo al final?|Un taxi|Un barco|Un avión
+# 10|A1|La hora y los días|⏰
+1 el día|☀️|Es un buen día
+2 la noche|🌙|La noche es larga
+3 la mañana|🌅|Bebo café por la mañana
+4 la tarde|🌇|Por la tarde voy al parque
+5 la hora|🕐|Espero una hora
+6 el minuto|⏱️|Cinco minutos más
+7 la semana|🗓️|La semana tiene siete días
+8 el mes|📆|Vivo aquí un mes
+9 mañana (día siguiente)|➡️|Mañana voy a la escuela
+10 ayer|⬅️|Ayer fue lunes
+11 lunes|📅|Hoy es lunes
+12 martes|📅|Mañana es martes
+13 miércoles|📅|El miércoles voy al mercado
+14 jueves|📅|El jueves está cerrado
+15 viernes|📅|Hoy es viernes
+16 sábado|📅|El sábado viajamos
+17 domingo|📅|El domingo está cerrado
+18 cuándo|❓|¿Cuándo llega el tren?
+19 siempre|♾️|Siempre bebo café
+20 nunca|🚫|Nunca bebo vino
+21 temprano|🌄|Es muy temprano
+22 después|⏭️|Después voy a casa
+23 antes|⏮️|Antes vivía aquí
+24 el fin de semana|🎉|El fin de semana voy al parque
+25 ¿Qué hora es?
+26 Son las tres
+27 Hasta mañana
+28 Hasta luego
+29 ¿Qué día es hoy?
+30 ¿A qué hora abre?
+S El fin de semana
+s Hoy es viernes.
+s Mañana Ana va al mercado, temprano.
+s Por la tarde va al parque con Leo.
+s El domingo las tiendas están cerradas.
+s Ana siempre come con su familia.
+q ¿Qué día es hoy?|Viernes|Lunes|Domingo
+q ¿Adónde va Ana mañana temprano?|Al mercado|Al hospital|A la escuela
+q ¿Con quién come Ana siempre?|Con su familia|Con Leo|Sola
+# 11|A1|La casa|🏠
+1 la habitación|🚪|La habitación es grande
+2 la cocina|🍳|Mi madre está en la cocina
+3 el dormitorio|🛏️|El dormitorio es pequeño
+4 la cama|🛏️|La cama es nueva
+5 la silla|🪑|La silla es vieja
+6 la puerta|🚪|La puerta está abierta
+7 la ventana|🪟|La ventana está cerrada
+8 la llave|🔑|Busco mi llave
+9 el piso (vivienda)|🏢|Vivo en un piso
+10 el jardín|🌷|El gato está en el jardín
+11 la ducha|🚿|La ducha está fría
+12 la luz|💡|La luz es buena aquí
+13 el suelo|🧹|El perro está en el suelo
+14 la pared|🧱|La pared es blanca
+15 la televisión|📺|La televisión es grande
+16 el ordenador|💻|Mi ordenador es nuevo
+17 abrir|🔓|Abro la puerta
+18 cerrar|🔒|Cierro la ventana
+19 sobre (encima)|⬆️|El libro está sobre la mesa
+20 debajo de|⬇️|El gato está debajo de la cama
+21 limpio|✨|La cocina está limpia
+22 sucio|💩|El suelo está sucio
+23 la foto|🖼️|La foto es de mi familia
+24 el sofá|🛋️|El perro está en el sofá
+25 Estoy en casa
+26 ¿Dónde están mis llaves?
+27 Abre la ventana, por favor
+28 Pasa, por favor
+29 Vivo solo
+30 ¡Bienvenido!
+S Las llaves de Leo
+s Leo busca sus llaves.
+s No están sobre la mesa.
+s No están en la cocina.
+s El gato está debajo de la cama.
+s ¡Las llaves también están allí!
+q ¿Qué busca Leo?|Sus llaves|Su teléfono|Su libro
+q ¿Dónde está el gato?|Debajo de la cama|En el sofá|En el jardín
+q ¿Dónde están las llaves?|Debajo de la cama|Sobre la mesa|En la cocina
+# 12|A1|Rutina diaria|🪥
+1 despertarse|⏰|Me despierto temprano
+2 levantarse|🧍|Me levanto a las siete
+3 dormir|😴|El bebé duerme
+4 trabajar|💼|Trabajo en un hospital
+5 estudiar|📚|Estudio inglés
+6 hacer|🛠️|¿Qué haces hoy?
+7 cocinar|👩‍🍳|Mi padre cocina bien
+8 leer|📖|Leo un libro
+9 escribir|✍️|Escribo una carta
+10 escuchar|🎧|Escucho música
+11 mirar|👀|Miro la televisión
+12 lavar|🧼|Lavo el coche
+13 empezar|▶️|La escuela empieza a las ocho
+14 terminar|🏁|La película termina tarde
+15 el trabajo|💼|Voy al trabajo
+16 cada|🔁|Estudio cada día
+17 a menudo|🔂|A menudo como pescado
+18 a veces|🎲|A veces bebo vino
+19 cansado|🥱|Hoy estoy cansado
+20 la ropa|👕|Lavo la ropa
+21 la música|🎵|La música es buena
+22 la carta|✉️|La carta es para ti
+23 la película|🎬|La película es larga
+24 normalmente|📊|Normalmente como en casa
+25 Me levanto a las siete
+26 ¿Qué haces hoy?
+27 Estoy cansado
+28 Voy a trabajar
+29 Tengo que irme
+30 Que duermas bien
+S Un día de Ana
+s Ana se levanta a las siete.
+s Bebe café y lee un poco.
+s Después va al trabajo en bicicleta.
+s Por la tarde estudia idiomas.
+s Por la noche está cansada y duerme bien.
+q ¿A qué hora se levanta Ana?|A las siete|A las ocho|A las diez
+q ¿Cómo va al trabajo?|En bicicleta|En coche|En metro
+q ¿Qué hace por la tarde?|Estudia|Cocina|Mira la televisión
+# 13|A1|Colores y ropa|👕
+1 rojo|🔴|El coche es rojo
+2 azul|🔵|La puerta es azul
+3 verde|🟢|El parque es verde
+4 amarillo|🟡|El autobús es amarillo
+5 negro|⚫|El gato es negro
+6 blanco|⚪|La casa es blanca
+7 marrón|🟤|El perro es marrón
+8 gris|🩶|La pared es gris
+9 el color|🎨|Es un color bonito
+10 la camisa|👔|La camisa es blanca
+11 la camiseta|👕|La camiseta es barata
+12 los pantalones|👖|Los pantalones son largos
+13 el zapato|👞|El zapato es negro
+14 el vestido|👗|El vestido es rojo
+15 la falda|👗|La falda es verde
+16 el abrigo|🧥|El abrigo es caro
+17 el sombrero|👒|El sombrero es viejo
+18 llevar puesto|🧍|Ella lleva un vestido rojo
+19 la talla|📐|¿Qué talla es?
+20 corto|✂️|La falda es corta
+21 las gafas|👓|Busco mis gafas
+22 el reloj|⌚|El reloj es caro
+23 el bolso|👜|El bolso es marrón
+24 qué|❓|¿Qué es esto?
+25 ¿Puedo probármelo?
+26 ¿Lo tiene en negro?
+27 Es demasiado grande
+28 ¿De qué color es?
+29 Te queda bien
+30 Mi color favorito es el azul
+S El vestido
+s Ana busca un vestido.
+s El vestido rojo es bonito, pero muy caro.
+s El vestido verde es demasiado corto.
+s El azul es barato y bonito.
+s Ana compra el vestido azul.
+q ¿Cómo es el vestido rojo?|Bonito y caro|Barato|Corto
+q ¿Qué problema tiene el verde?|Es corto|Es caro|Es viejo
+q ¿Cuál compra?|El azul|El rojo|El verde
+# 14|A1|El tiempo y las estaciones|☀️
+1 el sol|☀️|El sol está caliente
+2 la lluvia|🌧️|La lluvia está fría
+3 la nieve|❄️|La nieve es blanca
+4 el viento|💨|El viento es fuerte
+5 la nube|☁️|La nube es gris
+6 el cielo|🌌|El cielo es azul
+7 el verano|🏖️|El verano es caliente
+8 el invierno|⛄|El invierno es frío
+9 la primavera|🌸|La primavera es bonita
+10 el otoño|🍂|El otoño llega pronto
+11 el paraguas|☂️|Necesito un paraguas
+12 fuerte|💪|La lluvia es fuerte
+13 el mar|🌊|El mar es azul
+14 la playa|🏖️|La playa está cerca
+15 la montaña|⛰️|La montaña es alta
+16 el río|🏞️|El río es largo
+17 el árbol|🌳|El árbol es viejo
+18 la flor|🌼|La flor es amarilla
+19 pronto|🔜|El tren llega pronto
+20 quizás|🤷|Quizás mañana
+21 cuando|⏰|Leo cuando tengo tiempo
+22 el tiempo (que pasa)|⏳|No tengo tiempo
+23 porque|💡|Bebo agua porque tengo sed
+24 el animal|🦁|El gato es un animal
+25 Hoy hace calor
+26 Hace frío
+27 Está lloviendo
+28 ¿Qué tiempo hace?
+29 Hace buen tiempo
+30 Tengo frío
+S En la playa
+s Es verano y hace calor.
+s Ana y Leo van a la playa.
+s El mar es azul y el cielo también.
+s Por la tarde llega una nube gris.
+s Ana tiene un paraguas, pero Leo no.
+q ¿Qué estación es?|Verano|Invierno|Otoño
+q ¿Adónde van?|A la playa|A la montaña|Al río
+q ¿Quién tiene paraguas?|Ana|Leo|Nadie
+# 15|A1|Tiempo libre|⚽
+1 el juego|🎲|El juego es fácil
+2 jugar|🎮|Los niños juegan en el parque
+3 el fútbol|⚽|Juego al fútbol
+4 el deporte|🏅|El fútbol es un deporte
+5 nadar|🏊|Nado en el mar
+6 correr|🏃|Corro cada mañana
+7 caminar|🚶|Caminamos en el parque
+8 bailar|💃|Ella baila bien
+9 cantar|🎤|Mi hermana canta
+10 el cine|🎦|Vamos al cine
+11 la fiesta|🎉|La fiesta es hoy
+12 divertido|😄|El juego es divertido
+13 aburrido|😑|La película es aburrida
+14 interesante|🤓|El libro es interesante
+15 gustar|❤️|Me gusta la música
+16 preferir|⭐|Prefiero el té
+17 poder|💪|Puedo nadar
+18 la guitarra|🎸|La guitarra es vieja
+19 la canción|🎶|La canción es bonita
+20 juntos|👫|Comemos juntos
+21 solo (sin compañía)|🧍|Viajo solo
+22 fácil|🟢|El juego es fácil
+23 difícil|🔴|El libro es difícil
+24 feliz|😊|El niño es feliz
+25 ¿Qué te gusta hacer?
+26 Me gusta viajar
+27 ¿Quieres ir al cine?
+28 ¡Qué buena idea!
+29 ¡Vamos!
+30 Lo siento, no puedo
+S La fiesta
+s Hoy hay una fiesta en casa de Leo.
+s La música es buena y Ana baila.
+s Leo prefiere cantar.
+s Canta una canción vieja y divertida.
+s Todos son felices.
+q ¿Dónde es la fiesta?|En casa de Leo|En el cine|En el parque
+q ¿Qué hace Ana?|Baila|Canta|Cocina
+q ¿Cómo es la canción?|Vieja y divertida|Nueva|Aburrida
+# 16|A1|En el hotel|🏨
+1 el hotel|🏨|El hotel está cerca
+2 la reserva|📒|Tengo una reserva
+3 la recepción|🛎️|La recepción está abierta
+4 el huésped|🧳|El huésped está cansado
+5 el ascensor|🛗|El ascensor es lento
+6 la escalera|🪜|La escalera es larga
+7 la planta (nivel)|🏢|La habitación está en la segunda planta
+8 la toalla|🧺|Necesito una toalla
+9 el jabón|🧼|No hay jabón
+10 la manta|🛌|La manta está limpia
+11 la contraseña|🔐|La contraseña es larga
+12 el problema|⚠️|Tengo un problema
+13 funcionar|⚙️|La ducha no funciona
+14 quedarse|🏨|Me quedo tres noches
+15 dejar|📥|Dejo la maleta aquí
+16 primero|🥇|Es el primer día
+17 segundo|🥈|Es el segundo día
+18 último|🔚|Es el último tren
+19 tranquilo|🤫|La habitación es tranquila
+20 ruidoso|🔊|La calle es ruidosa
+21 gratis|🆓|El desayuno es gratis
+22 incluido|✅|El desayuno está incluido
+23 la vista|🌅|La vista es bonita
+24 roto|💔|El ascensor está roto
+25 Tengo una reserva
+26 ¿Tiene una habitación libre?
+27 Para dos noches
+28 ¿El desayuno está incluido?
+29 ¿Cuál es la contraseña del wifi?
+30 La ducha no funciona
+S Un hotel tranquilo
+s Ana llega al hotel por la noche.
+s Tiene una reserva para dos noches.
+s El ascensor está roto y la maleta es grande.
+s La habitación es pequeña, pero tranquila.
+s La vista es muy bonita.
+q ¿Cuántas noches se queda?|Dos|Tres|Una
+q ¿Qué está roto?|El ascensor|La ducha|La maleta
+q ¿Cómo es la habitación?|Pequeña y tranquila|Grande y ruidosa|Sucia
+# 17|A1|El cuerpo y la salud|🩺
+1 el cuerpo|🧍|El cuerpo necesita agua
+2 la cabeza|🗣️|Su cabeza es grande
+3 el ojo|👁️|El gato tiene un ojo azul
+4 la oreja|👂|El perro tiene una oreja blanca
+5 la nariz|👃|Su nariz es pequeña
+6 la boca|👄|Abre la boca
+7 el diente|🦷|El bebé tiene un diente
+8 la mano|✋|Mi mano está fría
+9 el pie|🦶|Su pie es grande
+10 la pierna|🦵|Mi pierna está cansada
+11 el brazo|💪|Su brazo es fuerte
+12 la espalda|🔙|Su espalda es fuerte
+13 el estómago|🤰|Mi estómago está mal
+14 el corazón|❤️|Tiene un buen corazón
+15 el pelo|💇|Su pelo es largo
+16 el médico|👨‍⚕️|Necesito un médico
+17 la farmacia|💊|La farmacia está abierta
+18 la medicina|💊|La medicina es cara
+19 enfermo|🤒|El niño está enfermo
+20 el dolor|🤕|El dolor es fuerte
+21 la fiebre|🌡️|Tengo fiebre
+22 la ayuda|🆘|Necesito ayuda
+23 sano|🍏|La fruta es sana
+24 tomar (medicina)|💊|Tomo la medicina cada día
+25 Me duele la cabeza
+26 No me siento bien
+27 Necesito un médico
+28 ¿Dónde hay una farmacia?
+29 Soy alérgico a los huevos
+30 ¡Que te mejores!
+S Leo está enfermo
+s Hoy Leo no va al trabajo.
+s Está enfermo y tiene fiebre.
+s Ana va a la farmacia.
+s Compra medicina y hace una sopa caliente.
+s Por la noche Leo está mejor.
+q ¿Por qué Leo no va al trabajo?|Está enfermo|Está de viaje|Es domingo
+q ¿Adónde va Ana?|A la farmacia|Al hospital|Al restaurante
+q ¿Qué hace Ana?|Una sopa|Una ensalada|Un café
+# 18|A1|El trabajo y la escuela|💼
+1 el profesor|👨‍🏫|El profesor es simpático
+2 la clase|🏫|La clase empieza ahora
+3 la oficina|🏢|La oficina está cerca
+4 la empresa|🏭|La empresa es grande
+5 el jefe|👔|Mi jefe es joven
+6 el compañero de trabajo|🧑‍💼|Mi compañero de trabajo es simpático
+7 la reunión|📊|La reunión es larga
+8 la pregunta|❓|Tengo una pregunta
+9 la respuesta|💬|La respuesta es fácil
+10 la palabra|🔤|Es una palabra difícil
+11 la frase|📝|La frase es corta
+12 el papel|📄|El papel es blanco
+13 el bolígrafo|🖊️|Necesito un bolígrafo
+14 el examen|📝|El examen es mañana
+15 aprender|🧠|Aprendo un idioma
+16 entender|💡|Entiendo la pregunta
+17 saber|🧠|No lo sé
+18 preguntar|🙋|Pregunto al profesor
+19 responder|💬|Ella responde rápido
+20 ayudar|🤝|Ayudo a mi madre
+21 simpático|😊|Mi jefe es simpático
+22 importante|❗|La reunión es importante
+23 ocupado|🐝|Hoy estoy ocupado
+24 el error|❌|Hay un error aquí
+25 ¿En qué trabajas?
+26 Soy profesor
+27 Tengo una pregunta
+28 ¿Qué significa esta palabra?
+29 ¿Cómo se dice «gracias»?
+30 No lo sé
+S El examen
+s Mañana Ana tiene un examen importante.
+s Estudia en casa y está cansada.
+s No entiende una palabra.
+s Pregunta a Leo, pero él no lo sabe.
+s El profesor es simpático y ayuda a Ana.
+q ¿Cuándo es el examen?|Mañana|Hoy|El lunes
+q ¿Qué no entiende Ana?|Una palabra|El libro entero|A Leo
+q ¿Quién ayuda a Ana?|El profesor|Leo|Su madre
+# 19|A1|Gente y carácter|😊
+1 la gente|👥|La gente es simpática aquí
+2 el vecino|🏘️|Mi vecino es ruidoso
+3 guapo|😎|Tu hermano es guapo
+4 feo|👹|El perro es feo, pero simpático
+5 delgado|🧍|El gato es delgado
+6 triste|😢|La niña está triste
+7 enfadado|😠|Mi jefe está enfadado
+8 amable|🤗|La vecina es amable
+9 inteligente|🧠|Es una niña inteligente
+10 tímido|😳|El niño es tímido
+11 rico|🤑|El hombre es rico
+12 pobre|🪙|La familia es pobre
+13 mismo|🟰|Vivimos en la misma calle
+14 diferente|🔀|Mi hermano es diferente
+15 conocer|🤝|Conozco a tu hermana
+16 encontrarse con|🤝|Me encuentro con mis amigos hoy
+17 reír|😂|El bebé ríe
+18 llorar|😭|El niño llora
+19 pensar|🤔|Pienso en ti
+20 creer|🙏|Creo a mi amigo
+21 la vida|🌱|La vida es bonita
+22 la edad|🎂|Tenemos la misma edad
+23 muchos|👥|Tengo muchos amigos
+24 algunos|🔢|Algunas tiendas están abiertas
+25 ¿Cómo es él?
+26 Es muy simpático
+27 ¿Estás bien?
+28 No te preocupes
+29 ¡Felicidades!
+30 ¡Feliz cumpleaños!
+S El vecino nuevo
+s Ana tiene un vecino nuevo.
+s Es alto, joven y un poco tímido.
+s Tiene un perro feo, pero muy simpático.
+s Hoy Ana habla con él.
+s Tienen la misma edad y ríen mucho.
+q ¿Cómo es el vecino?|Alto y tímido|Bajo y viejo|Enfadado
+q ¿Qué animal tiene?|Un perro|Un gato|Ninguno
+q ¿Qué tienen en común?|La edad|El trabajo|El apellido
+# 20|A1|Hacer planes|📅
+1 el plan|🗒️|Tengo un plan
+2 la idea|💡|Es una buena idea
+3 llamar (por teléfono)|📞|Llamo a mi madre
+4 el mensaje|💬|Escribo un mensaje
+5 invitar|💌|Invito a mis amigos
+6 visitar|🏛️|Visitamos el museo
+7 traer|🎁|Traigo el postre
+8 dar|🤲|Le doy un libro
+9 recibir|📥|Recibo una carta
+10 el regalo|🎁|El regalo es para ti
+11 el cumpleaños|🎂|Hoy es mi cumpleaños
+12 libre (disponible)|🆓|Mañana estoy libre
+13 listo (preparado)|✅|La cena está lista
+14 deber (tener que)|❗|Debo estudiar hoy
+15 olvidar|🤯|A menudo olvido mis llaves
+16 recordar|🧠|Recuerdo tu nombre
+17 el concierto|🎤|El concierto empieza a las ocho
+18 la entrada (ticket)|🎟️|Tengo dos entradas
+19 la próxima semana|⏭️|La próxima semana viajo
+20 esta noche|🌃|Esta noche vamos al cine
+21 ya|✔️|Ya estoy aquí
+22 todavía|⏳|Todavía estoy en casa
+23 solamente|☝️|Solamente tengo cinco minutos
+24 casi|🤏|Estoy casi listo
+25 ¿Estás libre mañana?
+26 ¿A qué hora quedamos?
+27 Llámame
+28 Nos vemos a las ocho
+29 Voy a visitar a mis padres
+30 Llego tarde, lo siento
+S El cumpleaños de Leo
+s Mañana es el cumpleaños de Leo.
+s Ana tiene un plan y llama a sus amigos.
+s Tiene dos entradas para un concierto.
+s Leo recibe el regalo y está muy feliz.
+s El concierto empieza a las ocho, pero Leo llega tarde.
+q ¿Qué celebran?|El cumpleaños de Leo|Una boda|El fin de curso
+q ¿Cuál es el regalo?|Entradas para un concierto|Un libro|Un reloj
+q ¿Qué hace Leo el día del concierto?|Llega tarde|No va|Canta

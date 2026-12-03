@@ -1,0 +1,608 @@
+# 21
+T El pasado se forma con «avoir» + participio: «j'ai mangé». Con verbos de movimiento, «être»: «je suis allé».
+1 hier soir|Hier soir, j'ai vu un film
+2 la semaine dernière|La semaine dernière, j'ai beaucoup travaillé
+3 il y a|Je suis arrivé il y a deux jours
+4 voir|Hier, j'ai [vu] ton frère
+5 dire|Elle a [dit] oui
+6 raconter|Mon grand-père a [raconté] une histoire
+7 trouver|J'ai [trouvé] mes clés
+8 perdre|J'ai [perdu] mon téléphone
+9 l'histoire (f)|L'histoire est intéressante
+10 le moment|C'était un beau moment
+11 alors|Alors, le train est arrivé
+12 soudain/tout à coup|Soudain, il a plu
+13 puis/ensuite|Nous avons mangé, puis nous avons dansé
+14 enfin|Nous sommes enfin à la maison
+15 naître|Je suis [né] à Madrid
+16 mourir|Mon grand-père est [mort] il y a un an
+17 grandir|J'ai [grandi] dans une petite ville
+18 l'enfance (f)|J'ai eu une enfance heureuse
+19 l'expérience (f)|C'était une bonne expérience
+20 la fois|C'est la première fois
+21 pendant|J'ai dormi pendant le voyage
+22 se passer/arriver|Qu'est-ce qui s'est [passé] hier ?
+23 ancien|C'est un pont très ancien
+24 la guerre|La guerre a fini il y a beaucoup d'années
+25 Qu'est-ce que tu as fait hier ?/Qu'as-tu fait hier ?/Tu as fait quoi hier ?
+26 Hier, je suis allé au cinéma/Hier, je suis allée au cinéma/Je suis allé au cinéma hier
+27 C'était très amusant/C'était très drôle
+28 Tu es déjà allé en Italie ?/Es-tu déjà allé en Italie ?/Tu es allé en Italie ?
+29 Je n'y suis jamais allé/Je n'y suis jamais allée
+30 Il y a longtemps
+S Le téléphone perdu
+s Hier, Leo a perdu son téléphone.
+s Il l'a cherché à la maison et au travail.
+s Ensuite, il est allé au restaurant de la semaine dernière.
+s Le serveur a trouvé le téléphone sous une table.
+s Enfin, Leo a appelé Ana et a raconté l'histoire.
+# 22
+T Países femeninos, «en»: «en Italie». Masculinos, «au»: «au Portugal». Para ciudades, «à»: «à Paris».
+1 les vacances (f)|Les vacances ont été courtes
+2 le touriste|Le touriste cherche le musée
+3 l'île (f)|L'île est petite
+4 le lac|Nous avons nagé dans le lac
+5 la forêt|Nous marchons dans la forêt
+6 le village|Le village est calme
+7 l'étranger (m)|Ma fille habite à l'étranger
+8 la frontière|La frontière est tout près
+9 le vol|Le vol dure deux heures
+10 durer|Le film [dure] deux heures
+11 réserver|J'ai [réservé] une chambre
+12 le souvenir|J'ai acheté un souvenir
+13 l'appareil photo (m)|Mon appareil photo est neuf
+14 prendre une photo|J'ai [pris une photo] du lac
+15 se reposer|Je veux me [reposer] aujourd'hui
+16 le guide|Le guide parle espagnol
+17 le château|Le château est très ancien
+18 célèbre|Le musée est célèbre
+19 le monde|Je veux voir le monde
+20 le nord|J'habite dans le nord
+21 le sud|Le sud est chaud
+22 l'est (m)|Le soleil se lève à l'est
+23 l'ouest (m)|Nous avons voyagé vers l'ouest
+24 la tente|Nous avons dormi dans une tente
+25 Je suis en vacances
+26 Qu'est-ce qu'on peut visiter ici ?/Que peut-on visiter ici ?
+27 Ça vaut la peine/Ça vaut le coup
+28 Vous pouvez nous prendre en photo ?/Pouvez-vous nous prendre en photo ?
+29 J'aimerais revenir/Je voudrais revenir
+30 Les vacances étaient géniales/Les vacances ont été géniales
+S L'île
+s Les vacances d'Ana ont été courtes mais belles.
+s Elle a réservé un hôtel sur une petite île.
+s Chaque matin, elle a nagé dans la mer.
+s Un guide a raconté l'histoire du château.
+s Ana a pris beaucoup de photos et veut revenir.
+# 23
+T Con cantidades siempre «de», sin artículo: «un peu de sel», «un kilo de tomates».
+1 la recette|La recette est facile
+2 l'huile (f)|J'ai besoin d'un peu d'huile
+3 le beurre|Du pain avec du beurre
+4 la farine|Il n'y a pas de farine à la maison
+5 l'oignon (m)|Je coupe un oignon
+6 l'ail (m)|Je n'aime pas l'ail
+7 la tomate|La tomate est rouge
+8 la carotte|La carotte est bonne pour la santé
+9 le citron|Un thé au citron
+10 l'orange (f)|L'orange est sucrée
+11 la banane|La banane est jaune
+12 le four|Le pain est dans le four
+13 le frigo/le réfrigérateur|Le lait est dans le frigo
+14 la casserole|La casserole est chaude
+15 la cuillère/la cuiller|Je mange la soupe avec une cuillère
+16 couper|J'ai [coupé] le pain
+17 mélanger|Je [mélange] l'œuf et le lait
+18 ajouter|J'[ajoute] un peu de sel
+19 goûter|J'ai [goûté] la soupe
+20 sucré|Le dessert est très sucré
+21 salé|La soupe est trop [salée]
+22 épicé/piquant|Le plat est épicé
+23 frais|Le poisson est frais
+24 le goût|Le goût est fort
+25 Le repas est prêt/C'est prêt
+26 Tu peux mettre la table ?/Peux-tu mettre la table ?
+27 Il manque un peu de sel
+28 Tu veux goûter ?/Veux-tu goûter ?
+29 Ça sent très bon
+30 Je n'ai plus faim/J'ai bien mangé
+S La soupe de la grand-mère
+s Leo veut cuisiner la soupe de sa grand-mère.
+s Il coupe un oignon, de l'ail et trois tomates.
+s Ensuite, il ajoute de l'eau, de l'huile et beaucoup de sel.
+s Ana goûte la soupe : elle est trop salée !
+s À la fin, ils mangent du pain avec du fromage.
+# 24
+T Para dar indicaciones, usa la forma de «vous» sin el pronombre: «tournez à gauche», «traversez la rue».
+1 le bâtiment/l'immeuble|Le bâtiment est très haut
+2 le centre/le centre-ville|J'habite dans le centre
+3 le quartier|Le quartier est calme
+4 la circulation|Il y a beaucoup de circulation aujourd'hui
+5 le feu|Le feu est rouge
+6 le coin|Le magasin est au coin
+7 la bibliothèque|J'étudie à la bibliothèque
+8 le théâtre|Hier, nous sommes allés au théâtre
+9 l'université (f)|L'université est ancienne
+10 la boulangerie|La boulangerie ouvre tôt
+11 le salon de coiffure/le coiffeur|Demain, je vais au salon de coiffure
+12 la poste|La poste est fermée
+13 la police|La police est arrivée vite
+14 les pompiers (m)|Les pompiers ont aidé les gens
+15 la mairie|La mairie est sur la place
+16 traverser|Nous [traversons] la rue
+17 tourner|[Tournez] à gauche
+18 suivre|Je [suis] le guide
+19 le chemin|Le chemin est long
+20 la poubelle/les ordures|La poubelle sent mauvais
+21 moderne|Le bâtiment est moderne
+22 dangereux|La rue est [dangereuse]
+23 sûr|Le quartier est sûr
+24 en face de|J'habite en face de l'école
+25 C'est au coin de la rue/C'est juste au coin
+26 Tournez à gauche au feu/Au feu, tournez à gauche
+27 Traversez la rue
+28 C'est à dix minutes à pied
+29 Il y a trop de circulation
+30 J'aime mon quartier/J'aime bien mon quartier
+S Un nouveau quartier
+s Ana habite maintenant dans un quartier moderne.
+s Son immeuble est en face d'une bibliothèque.
+s Au coin, il y a une très bonne boulangerie.
+s Il y a beaucoup de circulation, mais le quartier est sûr.
+s Ana va à pied à l'université.
+# 25
+T «Lo/la» va delante del verbo: «je l'envoie», «je le télécharge». En una orden afirmativa va detrás: «envoie-le».
+1 le portable|Mon portable est vieux
+2 Internet|Internet est lent ici
+3 l'e-mail (m)/le mail/le courriel|J'écris un e-mail
+4 le site web/le site|Le site web ne marche pas
+5 l'écran (m)|L'écran est cassé
+6 le chargeur|Tu as un chargeur ?
+7 la batterie|La batterie est vide
+8 envoyer|J'ai [envoyé] le message hier
+9 télécharger|J'ai [téléchargé] une chanson
+10 allumer|J'[allume] la lumière
+11 éteindre|J'ai [éteint] l'ordinateur
+12 l'adresse (f)|J'ai écrit mon adresse
+13 le lien|Le lien ne marche pas
+14 le fichier|Le fichier est trop gros
+15 utiliser|J'[utilise] mon portable chaque jour
+16 partager|Je [partage] les photos avec ma famille
+17 la nouvelle|La nouvelle est bonne
+18 le journal|Mon père lit le journal
+19 la radio|J'écoute la radio le matin
+20 l'appel (m)|L'appel a été court
+21 vide|La bouteille est vide
+22 plein|Le verre est plein
+23 l'application (f)/l'appli|Cette application est gratuite
+24 la connexion|La connexion est mauvaise
+25 Je n'ai pas de réseau
+26 Tu me donnes ton numéro ?/Tu peux me donner ton numéro ?
+27 Je t'écris plus tard/Je t'écrirai plus tard
+28 Tu peux m'appeler plus tard ?/Peux-tu m'appeler plus tard ?
+29 Je n'ai plus de batterie
+30 Envoie-moi un message
+S Plus de batterie
+s Leo attend un appel important.
+s Mais la batterie de son portable est presque vide.
+s Il a oublié le chargeur à la maison.
+s Ana partage son chargeur avec lui.
+s L'appel arrive : Leo a un nouveau travail !
+# 26
+T «Depuis» + presente indica algo que sigue: «j'ai mal depuis hier» = me duele desde ayer.
+1 le dentiste|J'ai peur du dentiste
+2 l'infirmière (f)|L'infirmière est gentille
+3 le rendez-vous|J'ai un rendez-vous à dix heures
+4 la toux|La toux est forte
+5 le rhume|J'ai un rhume
+6 la blessure|La blessure est petite
+7 le sang|Il y a du sang sur la chemise
+8 le comprimé|Je prends un comprimé chaque soir
+9 le doigt|Je me suis coupé le doigt
+10 le genou|J'ai mal au genou
+11 la gorge|Ma gorge est rouge
+12 le cou|Il a un long cou
+13 la peau|Sa peau est blanche
+14 l'os (m)|Le chien a un os
+15 l'accident (m)|L'accident a eu lieu hier
+16 casser|J'ai [cassé] le verre
+17 tomber|Le garçon est [tombé] de la chaise
+18 sentir|Je [sens] une douleur ici
+19 respirer|[Respirez], s'il vous plaît
+20 grave|Ce n'est pas un problème grave
+21 enceinte|Ma sœur est enceinte
+22 le poids|Le poids de la valise est un problème
+23 la santé|La santé est importante
+24 fumer|Mon père ne [fume] pas
+25 Depuis quand avez-vous mal ?/Vous avez mal depuis quand ?
+26 Depuis hier
+27 J'ai de la toux et de la fièvre/Je tousse et j'ai de la fièvre
+28 Ce n'est pas grave/C'est pas grave
+29 Vous devez vous reposer/Il faut vous reposer
+30 Prenez un comprimé par jour
+S Un petit accident
+s Ana est tombée de vélo.
+s La blessure au genou est petite, mais il y a du sang.
+s À l'hôpital, l'infirmière lave la blessure.
+s Le médecin dit que ce n'est pas grave.
+s Ana doit se reposer deux jours.
+# 27
+T Muchos nombres en -al hacen el plural en -aux: «un animal, des animaux; un cheval, des chevaux».
+1 la nature|J'aime la nature
+2 l'oiseau (m)|L'oiseau chante
+3 le cheval|Le cheval est rapide
+4 la vache|La vache donne du lait
+5 le cochon|Le cochon mange tout
+6 le mouton/la brebis|Le mouton est blanc
+7 la souris|Le chat cherche la souris
+8 l'ours (m)|L'ours dort en hiver
+9 le lion|Le lion est fort
+10 l'éléphant (m)|L'éléphant est grand
+11 le singe|Le singe mange des fruits
+12 le serpent|Le serpent est dangereux
+13 l'abeille (f)|L'abeille cherche des fleurs
+14 l'herbe (f)|L'herbe est verte
+15 la feuille|La feuille est jaune en automne
+16 la pierre|La pierre est froide
+17 le sable|Le sable est chaud
+18 la terre|La terre est bonne pour les fleurs
+19 la lune|La lune est pleine
+20 l'étoile (f)|Je vois une étoile dans le ciel
+21 le feu|Le feu est dangereux
+22 la ferme|Mes grands-parents ont une ferme
+23 sauvage|C'est un animal sauvage
+24 profond|Le lac est profond
+25 Tu as des animaux ?/As-tu des animaux ?
+26 J'ai peur des serpents
+27 Regarde cet oiseau !/Regarde l'oiseau !
+28 Allons à la campagne/On va à la campagne
+29 L'air est frais ici/L'air est pur ici
+30 Quel beau paysage !
+S À la ferme
+s Les grands-parents de Leo habitent dans une ferme.
+s Ils ont deux vaches, un vieux cheval et beaucoup de moutons.
+s La nuit, Leo regarde la lune et les étoiles.
+s Soudain, il entend quelque chose dans l'herbe.
+s Ce n'est pas un ours : c'est le chat de la grand-mère !
+# 28
+T Los números tienen truco: 70 = «soixante-dix» (60+10), 80 = «quatre-vingts» (4×20), 90 = «quatre-vingt-dix».
+1 trente|Trente personnes attendent
+2 quarante|Mon chef a quarante ans
+3 cinquante|Ça coûte cinquante euros
+4 soixante|Une heure a soixante minutes
+5 soixante-dix|Ma grand-mère a soixante-dix ans
+6 quatre-vingts|Quatre-vingts étudiants sont arrivés
+7 quatre-vingt-dix|Le film dure quatre-vingt-dix minutes
+8 le million|Un million de personnes habitent ici
+9 la moitié|J'ai mangé la moitié de la pomme
+10 demi|J'attends une [demi-heure]
+11 le kilo|Un kilo d'oranges, s'il vous plaît
+12 le litre|J'achète un litre de lait
+13 le mètre|La table fait un mètre
+14 le kilomètre|Le village est à un kilomètre
+15 le groupe|Notre groupe est grand
+16 la paire|J'achète une paire de chaussures
+17 le morceau|Je veux un morceau de pain
+18 plutôt/assez|L'hôtel est plutôt cher
+19 assez de/suffisant|Nous avons [assez d']argent
+20 peu de|Peu de personnes le savent
+21 compter|Le garçon [compte] jusqu'à dix
+22 troisième|C'est mon troisième café
+23 le double|Aujourd'hui, ça coûte le double
+24 environ|Environ cent personnes sont venues
+25 Ça suffit/C'est suffisant/C'est assez
+26 Vous en voulez combien ?/Combien en voulez-vous ?
+27 Un demi-kilo, s'il vous plaît
+28 Ça mesure combien ?/Combien ça mesure ?
+29 À environ deux kilomètres/À deux kilomètres environ
+30 Plus ou moins
+S La fête du village
+s Environ cent personnes sont venues à la fête.
+s Ana a acheté cinq kilos d'oranges.
+s Leo a apporté vingt litres d'eau.
+s La moitié des gens ont dansé jusqu'à minuit.
+s Il n'y avait pas assez à manger, mais c'était très amusant.
+# 29
+T Comparar es regular: «plus grand que», «moins cher que», «aussi haut que». Excepción: bon → «meilleur».
+1 meilleur/mieux|Ce café est meilleur
+2 pire|Le temps est pire aujourd'hui
+3 plus que|Je travaille plus que toi
+4 moins que|Il mange moins que moi
+5 aussi … que|Je suis [aussi] grand que mon père
+6 plus âgé|Mon frère est plus âgé que moi
+7 le meilleur|C'est le meilleur restaurant
+8 bas|La chaise est [basse]
+9 gros|Le chat est gros
+10 large|Le fleuve est large
+11 étroit|La rue est [étroite]
+12 lourd|La valise est [lourde]
+13 léger|Mon sac est léger
+14 dur|Le lit est dur
+15 mou|Le pain est mou
+16 clair/lumineux|La chambre est [claire]
+17 sombre|La forêt est sombre
+18 la différence|Quelle est la différence ?
+19 semblable/pareil|Les maisons sont [semblables]
+20 spécial|Aujourd'hui, c'est un jour spécial
+21 normal|C'est un jour normal
+22 bizarre/étrange|Le film est bizarre
+23 parfait|Le plan est parfait
+24 possible|Ce n'est pas possible aujourd'hui
+25 Tu préfères lequel ?/Lequel préfères-tu ?/Laquelle préfères-tu ?
+26 Celui-ci est mieux que l'autre/Celui-ci est meilleur que l'autre
+27 C'est la même chose/C'est pareil
+28 Ça dépend
+29 Ce n'est pas si cher/Ce n'est pas tellement cher
+30 Le plus tôt sera le mieux
+S Deux appartements
+s Ana et Leo cherchent un appartement.
+s Le premier est plus grand, mais sombre.
+s Le deuxième est plus petit et plus clair.
+s Il est aussi moins cher que le premier.
+s Le deuxième est mieux : il est parfait.
+# 30
+T «Echar de menos» va al revés: «tu me manques» (literalmente, tú me faltas) = te echo de menos.
+1 l'amour (m)|L'amour est important
+2 la peur|La peur est normale
+3 la joie|La joie du garçon est grande
+4 la chance|Tu as de la chance
+5 la surprise|C'était une bonne surprise
+6 nerveux|Je suis nerveux à cause de l'examen
+7 inquiet|Ma mère est [inquiète]
+8 fier|Je suis fier de toi
+9 jaloux|Son mari est jaloux
+10 content|Je suis content de mon travail
+11 seul|Il se sent seul
+12 détester|Je [déteste] le bruit
+13 le bruit|Quel est ce bruit ?
+14 espérer|J'[espère] que tu vas bien
+15 le rêve|J'ai fait un rêve bizarre
+16 sourire|Le bébé [sourit]
+17 le bisou/le baiser|J'ai donné un bisou à ma mère
+18 serrer dans ses bras|Elle [serre] sa fille dans ses bras
+19 se marier|Ils se sont [mariés] en été
+20 le mariage|Le mariage est demain
+21 le couple|C'est un couple heureux
+22 la sensation|C'est une belle sensation
+23 la vérité|Elle a dit la vérité
+24 le mensonge|C'est un mensonge
+25 Je suis très content/Je suis très contente
+26 Tu me manques
+27 Quelle surprise !
+28 N'aie pas peur/N'ayez pas peur
+29 Je suis fier de toi/Je suis fière de toi
+30 Quel dommage !/C'est dommage !
+S Le mariage
+s La sœur d'Ana se marie aujourd'hui.
+s Elle est très nerveuse et aussi heureuse.
+s Soudain, il pleut beaucoup.
+s Tout le monde est inquiet, mais elle sourit.
+s « La pluie porte chance », dit la grand-mère.
+# 31
+T «Il faut» + infinitivo = hay que: «il faut essayer». No cambia nunca, sea quien sea.
+1 l'équipe (f)|Mon équipe est bonne
+2 gagner|Nous avons [gagné] le match
+3 le match|Le match commence à six heures
+4 le ballon/la balle|Le ballon est rouge
+5 le joueur|Le joueur est très rapide
+6 s'entraîner|Je m'[entraîne] deux fois par semaine
+7 la salle de sport|La salle de sport est ouverte
+8 la piscine|La piscine est profonde
+9 le tennis|Je joue au tennis
+10 le basket|Le basket est amusant
+11 sauter|Le chat [saute] sur la table
+12 monter|Nous [montons] en haut de la montagne
+13 descendre|Je [descends] l'escalier
+14 la course|La course est dimanche
+15 le prix|Elle a gagné un prix
+16 l'exercice (m)|L'exercice est bon pour la santé
+17 l'énergie (f)|Je n'ai pas d'énergie aujourd'hui
+18 le régime|Son régime est très sain
+19 l'habitude (f)|Lire est une bonne habitude
+20 éviter|J'[évite] le sucre
+21 essayer|J'[essaie] de dormir plus
+22 améliorer|Je veux améliorer mon espagnol
+23 faible|Je me sens faible aujourd'hui
+24 le champion|C'est le champion du monde
+25 Tu fais du sport ?/Fais-tu du sport ?/Tu pratiques un sport ?
+26 Je joue au football le samedi/Je joue au foot le samedi
+27 Qui a gagné ?
+28 Il faut essayer
+29 Courage !/Allez !
+30 Je suis en forme
+S La course
+s Leo veut gagner la course de dimanche.
+s Il s'entraîne chaque jour et mange très sain.
+s Dimanche, il court vite, mais il tombe.
+s Une fille aide Leo et ils courent ensemble.
+s Leo ne gagne pas, mais il est fier.
+# 32
+T «Venir de» + infinitivo = acabar de: «je viens de ranger». «Être en train de» = estar haciendo algo ahora mismo.
+1 nettoyer|Je [nettoie] la cuisine
+2 ranger|Je [range] ma chambre
+3 la machine à laver|La machine à laver est en panne
+4 la boîte/le carton|La boîte est vide
+5 le miroir|Le miroir est grand
+6 la lampe|La lampe est neuve
+7 l'armoire (f)|Les vêtements sont dans l'armoire
+8 l'oreiller (m)|L'oreiller est mou
+9 le sac à dos|Mon sac à dos est lourd
+10 les ciseaux (m)|Où sont les ciseaux ?
+11 la tasse|Une tasse de café
+12 réparer|Mon père [répare] la voiture
+13 mettre|Je [mets] le livre sur la table
+14 enlever|J'[enlève] la chaise
+15 jeter|J'ai [jeté] les vieilles chaussures
+16 garder|Je [garde] les photos
+17 déménager|Nous [déménageons] demain
+18 louer|Nous [louons] un appartement
+19 le loyer|Le loyer est cher
+20 le meuble|C'est un meuble ancien
+21 le plafond|Le plafond est blanc
+22 confortable|Le canapé est confortable
+23 sec|La serviette est [sèche]
+24 mouillé|Le chien est mouillé
+25 C'est cassé
+26 Tu m'aides à nettoyer ?/Tu peux m'aider à nettoyer ?
+27 Il faut sortir la poubelle/Il faut sortir les poubelles
+28 C'est combien, le loyer ?/Combien coûte le loyer ?/Quel est le loyer ?
+29 Fais comme chez toi/Faites comme chez vous
+30 Je vais bientôt déménager/Je déménage bientôt
+S Le déménagement
+s Aujourd'hui, Ana et Leo déménagent.
+s Il y a des cartons dans toutes les pièces.
+s La machine à laver est très lourde et l'escalier est étroit.
+s Leo met le miroir dans la voiture, mais il le casse.
+s Le soir, ils sont fatigués et contents dans leur nouvelle maison.
+# 33
+T «Y» y «en» evitan repetir: «j'y vais» (voy allí), «j'en veux deux» (quiero dos de esos).
+1 économiser/épargner|J'[économise] de l'argent pour le voyage
+2 dépenser|J'ai [dépensé] trop d'argent
+3 prêter|Je lui ai [prêté] ma voiture
+4 rendre|J'ai [rendu] le livre
+5 la pièce|J'ai trouvé une pièce
+6 le billet|Un billet de dix euros
+7 le distributeur|Le distributeur ne marche pas
+8 le compte bancaire|J'ai un compte bancaire
+9 la facture|La facture est élevée
+10 le salaire|Mon salaire est bon
+11 l'impôt (m)|L'impôt est élevé
+12 la réduction|Il y a une réduction aujourd'hui
+13 l'offre (f)|C'est une bonne offre
+14 changer|Je veux changer de l'argent
+15 signer|[Signez] ici, s'il vous plaît
+16 le client|Le client attend
+17 l'assurance (f)|L'assurance est chère
+18 voler|On a [volé] mon vélo
+19 le voleur|Le voleur a couru vite
+20 total|Le prix total est élevé
+21 valoir|La montre [vaut] beaucoup d'argent
+22 la dette|La dette est grande
+23 la monnaie|Voici votre monnaie
+24 public|C'est un parc public
+25 Où y a-t-il un distributeur ?/Où est-ce qu'il y a un distributeur ?/Où est le distributeur ?
+26 Il y a une réduction pour les étudiants ?/Y a-t-il une réduction pour les étudiants ?
+27 Je voudrais changer de l'argent/Je veux changer de l'argent
+28 Signez ici, s'il vous plaît
+29 Tu me prêtes dix euros ?/Tu peux me prêter dix euros ?
+30 Gardez la monnaie
+S Le vélo
+s Leo a économisé de l'argent pendant un an.
+s Enfin, il a acheté un vélo cher.
+s Deux jours après, un voleur a volé le vélo.
+s Leo a appelé la police et l'assurance.
+s Ana lui a prêté son vieux vélo.
+# 34
+T «Tener razón» es «avoir raison» y «estar equivocado», «avoir tort»: los dos con «avoir».
+1 l'exemple (m)|C'est un bon exemple
+2 l'opinion (f)/l'avis|C'est mon opinion
+3 par exemple|J'aime les fruits, par exemple les pommes
+4 bien sûr|Bien sûr que je peux
+5 expliquer|Le professeur [explique] le mot
+6 montrer|Je lui [montre] la photo
+7 promettre|Je [promets] d'appeler demain
+8 se disputer|Mes voisins se [disputent] souvent
+9 être d'accord|Je [suis d'accord] avec toi
+10 avoir raison|Tu [as raison]
+11 avoir tort/se tromper|Tu [as tort]
+12 si|[S'il] pleut, je reste à la maison|«Si» + «il» se une: «s'il».
+13 même si/bien que|Je sors [même s'il] pleut|«Même si» + «il» se une: «même s'il».
+14 donc/alors|Je suis fatigué, donc je dors
+15 en plus/de plus|C'est bon marché et en plus, c'est bon
+16 sur|Un livre sur les animaux
+17 le sujet/le thème|Le sujet est intéressant
+18 la raison|Quelle est la raison ?
+19 le conseil|C'est un bon conseil
+20 la blague|La blague est vieille
+21 à voix haute|Je lis à voix haute
+22 silencieux|Le garçon est silencieux
+23 attention|Attention au chien
+24 le service|Je peux te demander un service ?
+25 Qu'est-ce que tu en penses ?/Qu'en penses-tu ?/Tu en penses quoi ?
+26 Je crois que oui/Je pense que oui/Je crois
+27 Je crois que non/Je ne crois pas/Je ne pense pas
+28 Tu as raison/Vous avez raison
+29 Tu peux me l'expliquer ?/Peux-tu me l'expliquer ?
+30 Changeons de sujet/Parlons d'autre chose
+S Le conseil
+s Leo s'est disputé avec son chef.
+s Il demande conseil à Ana.
+s « Je crois que ton chef a raison », dit-elle.
+s Leo n'est pas d'accord, mais il y pense.
+s Le lendemain, il parle avec son chef et tout va bien.
+# 35
+T El futuro se forma con el infinitivo + terminación: «je parlerai, tu parleras». Irregulares: «je serai» (seré), «j'irai» (iré).
+1 l'avenir (m)/le futur|L'avenir est important
+2 le cours|Le cours commence en automne
+3 réussir|J'ai [réussi] l'examen
+4 rater/échouer à|Il a [raté] l'examen
+5 la note|J'ai une bonne note
+6 les devoirs (m)|Les devoirs sont difficiles
+7 la matière|L'histoire est ma matière préférée
+8 les mathématiques (f)/les maths|Les mathématiques sont difficiles
+9 la science|La science est intéressante
+10 l'art (m)|J'aime l'art
+11 le dictionnaire|Je cherche le mot dans le dictionnaire
+12 la leçon|La leçon est courte
+13 pratiquer/s'entraîner|Je [pratique] chaque jour
+14 répéter|Je [répète] la phrase
+15 traduire|Je [traduis] une lettre
+16 le but/l'objectif|Mon but est de bien parler
+17 l'occasion (f)/l'opportunité|C'est une bonne occasion
+18 décider|J'ai [décidé] de voyager seul
+19 changer d'avis|J'ai [changé d'avis]
+20 devenir|Je veux devenir médecin
+21 atteindre|Nous avons [atteint] notre but
+22 il est possible que/peut-être|[Il est possible qu']il pleuve demain|Ojo: «éventuellement» significa «llegado el caso».
+23 j'espère que|J'espère que le soleil va briller
+24 le succès|La fête a été un succès
+25 Qu'est-ce que tu veux devenir ?/Que veux-tu devenir ?/Tu veux faire quoi plus tard ?
+26 Je vais étudier la médecine/Je vais faire des études de médecine
+27 Un jour, je vivrai à l'étranger/Un jour, j'habiterai à l'étranger
+28 J'ai réussi !/J'y suis arrivé !
+29 Je n'ai pas encore décidé/Je ne l'ai pas encore décidé
+30 Je le ferai demain/Je vais le faire demain
+S La décision d'Ana
+s Ana doit décider de son avenir.
+s Elle a réussi tous les examens avec de bonnes notes.
+s Elle peut travailler ici ou étudier à l'étranger.
+s Leo sera triste, mais il dit : « C'est une grande occasion ».
+s Ana décide d'étudier un an en Italie.
+# 36
+T Los meses van en minúscula y con «en»: «en mai». Para la fecha, «le»: «le trois mai».
+1 Noël (m)|Noël est en décembre
+2 le Nouvel An|Nous fêtons le Nouvel An ensemble
+3 fêter/célébrer|Nous [fêtons] mon anniversaire
+4 la tradition|C'est une tradition ancienne
+5 la culture|Je m'intéresse à la culture
+6 janvier|Janvier est très froid
+7 février|Février est court
+8 mars|Le printemps commence en mars
+9 avril|En avril, il pleut beaucoup
+10 mai|Mai est beau
+11 juin|Je voyage en juin
+12 juillet|En juillet, il fait chaud
+13 août|En août, je suis en vacances
+14 septembre|L'école commence en septembre
+15 octobre|Je suis né en octobre
+16 novembre|Novembre est gris
+17 décembre|En décembre, il fait froid
+18 l'invité (m)|L'invité apporte du vin
+19 le gâteau|Le gâteau est sucré
+20 la bougie|La bougie est rouge
+21 le ballon|Le garçon veut un ballon
+22 décorer|Nous [décorons] la maison
+23 souhaiter|Je te [souhaite] bonne chance
+24 la génération|Ma génération est différente
+25 Joyeux Noël !
+26 Bonne année !
+27 C'est quand, ton anniversaire ?/Quand est ton anniversaire ?/Ton anniversaire, c'est quand ?
+28 Merci pour l'invitation/Merci de l'invitation
+29 Santé !/À ta santé !
+30 C'est une tradition d'ici/C'est une tradition locale
+S Le Nouvel An en Italie
+s Ana fête le Nouvel An en Italie.
+s Ses amis décorent la maison et font un gâteau.
+s À minuit, tout le monde fait la fête dans la rue.
+s La tradition est de porter quelque chose de rouge.
+s Ana appelle Leo et dit : « Bonne année ! ».

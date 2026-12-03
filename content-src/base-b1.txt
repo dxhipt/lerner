@@ -1,0 +1,560 @@
+# 37|B1|Opiniones|💭
+1 opinar|💭|Opino que es demasiado caro
+2 en mi opinión|🗨️|En mi opinión, es una buena idea
+3 la ventaja|➕|La ventaja es el precio
+4 la desventaja|➖|La desventaja es el ruido
+5 el hecho|📌|Es un hecho conocido
+6 sin embargo|↔️|Es caro; sin embargo, lo compro
+7 por eso|➡️|Llueve, por eso me quedo en casa
+8 por un lado|👈|Por un lado es barato, pero es pequeño
+9 al menos|☝️|Al menos tenemos tiempo
+10 en general|🌐|En general estoy contento
+11 especialmente|⭐|Me gusta la fruta, especialmente las manzanas
+12 el punto de vista|🔭|Entiendo tu punto de vista
+13 criticar|👎|Siempre critica a su jefe
+14 convencer|🗣️|Ella me convenció
+15 dudar|🤔|Dudo de su historia
+16 claro (evidente)|💡|La respuesta es clara
+17 necesario|❗|No es necesario
+18 útil|🧰|El diccionario es útil
+19 inútil|🗑️|La discusión es inútil
+20 la discusión|🗯️|La discusión fue larga
+21 aceptar|👌|Acepto tu idea
+22 rechazar|✋|Rechazaron la oferta
+23 objetivo|⚖️|Un periódico debe ser objetivo
+24 el argumento|📣|Es un buen argumento
+25 Desde mi punto de vista
+26 No estoy seguro
+27 Estoy totalmente de acuerdo
+28 No tiene sentido
+29 ¿Qué opinas de eso?
+30 Por un lado sí, por otro no
+S ¿Ciudad o pueblo?
+s Ana y Leo discuten: ¿es mejor la ciudad o el pueblo?
+s En opinión de Leo, la ciudad tiene más ventajas.
+s Ana dice que el pueblo es más sano y tranquilo.
+s Al final, ninguno convence al otro.
+s Sin embargo, están de acuerdo en algo: viven bien juntos.
+q ¿Qué prefiere Leo?|La ciudad|El pueblo|La playa
+q ¿Por qué prefiere Ana el pueblo?|Es sano y tranquilo|Es barato|Es moderno
+q ¿En qué están de acuerdo?|En que viven bien juntos|En mudarse|En nada
+# 38|B1|Entrevista de trabajo|👔
+1 la entrevista|🎙️|La entrevista es mañana
+2 el puesto|💺|El puesto es interesante
+3 solicitar|📨|Solicité el puesto
+4 el contrato|📄|Firmé el contrato
+5 el currículum|📃|Envié mi currículum
+6 la habilidad|🛠️|Es una habilidad útil
+7 la responsabilidad|🎒|Tengo mucha responsabilidad
+8 el empleado|🧑‍💼|El empleado llegó tarde
+9 contratar|🤝|Contrataron a mi hermano
+10 despedir (del trabajo)|📦|Despidieron a diez personas
+11 el desempleo|📉|El desempleo es un problema
+12 el proyecto|📐|El proyecto es importante
+13 el éxito profesional|📈|Su éxito profesional es grande
+14 la tarea|✅|La tarea es difícil
+15 organizar|🗂️|Organizo las reuniones
+16 el horario|🕘|Mi horario es bueno
+17 la jornada completa|🕗|Trabajo a jornada completa
+18 la formación|🎓|La formación dura un año
+19 la profesión|👷|Es una profesión interesante
+20 el ingeniero|👷|Mi hermana es ingeniera
+21 el abogado|⚖️|Necesito un abogado
+22 el cocinero|👨‍🍳|El cocinero es famoso
+23 puntual|⏰|Siempre soy puntual
+24 la ventaja laboral|🎁|El coche es una ventaja laboral
+25 Tengo tres años de experiencia
+26 ¿Por qué quiere trabajar aquí?
+27 ¿Cuándo puede empezar?
+28 Trabajo bien en equipo
+29 Estoy buscando trabajo
+30 Le llamaremos pronto
+S La entrevista
+s Leo tiene una entrevista en una empresa grande.
+s Está nervioso, pero llega puntual.
+s «¿Por qué quiere este puesto?», pregunta la jefa.
+s «Porque me gusta organizar proyectos», responde Leo.
+s Una semana después, firma el contrato.
+q ¿Cómo llega Leo?|Puntual|Tarde|Enfermo
+q ¿Qué le gusta?|Organizar proyectos|Viajar|Cocinar
+q ¿Qué pasa una semana después?|Firma el contrato|Lo rechazan|Tiene otra entrevista
+# 39|B1|Medio ambiente|🌍
+1 el medio ambiente|🌿|Protegemos el medio ambiente
+2 el clima|🌡️|El clima es seco aquí
+3 el cambio climático|🔥|El cambio climático es peligroso
+4 la contaminación|🏭|La contaminación es un problema grave
+5 proteger|🛡️|Queremos proteger el bosque
+6 destruir|💣|El fuego destruyó la casa
+7 reciclar|♻️|Reciclamos el papel
+8 el plástico|🥤|La botella es de plástico
+9 el vidrio|🍾|La mesa es de vidrio
+10 la electricidad|⚡|La electricidad es cara
+11 la temperatura|🌡️|La temperatura es alta hoy
+12 la tormenta|⛈️|La tormenta llegó de noche
+13 la inundación|🌊|La inundación destruyó el puente
+14 la sequía|🏜️|La sequía duró dos años
+15 el planeta|🪐|Solo tenemos un planeta
+16 la especie|🦎|Es una especie rara
+17 reducir|📉|Debemos reducir la basura
+18 aumentar|📈|Los precios aumentan
+19 desperdiciar|🚰|No debemos desperdiciar agua
+20 la solución|🔑|Buscamos una solución
+21 la causa|🎯|La causa es clara
+22 la consecuencia|➡️|Es una consecuencia grave
+23 el combustible|⛽|El combustible es caro
+24 natural|🍃|Es un producto natural
+25 Hay que proteger la naturaleza
+26 Usamos demasiado plástico
+27 Debemos cambiar algo
+28 El agua es vida
+29 Cada pequeño paso cuenta
+30 Voy en bicicleta para contaminar menos
+S El río limpio
+s El río del pueblo estaba lleno de plástico.
+s La contaminación era un problema grave para los animales.
+s Ana organizó un grupo de cincuenta vecinos.
+s Cada sábado limpiaron una parte del río.
+s Hoy el agua está limpia y hay peces otra vez.
+q ¿Cuál era el problema?|El plástico en el río|La sequía|El ruido
+q ¿Cuándo limpiaban?|Cada sábado|Cada noche|En verano
+q ¿Cómo está el río hoy?|Limpio y con peces|Seco|Peor que antes
+# 40|B1|Noticias y sociedad|📰
+1 la sociedad|👥|La sociedad cambia rápido
+2 el gobierno|🏛️|El gobierno tiene un plan
+3 el presidente|🎖️|El presidente habló ayer
+4 la ley|⚖️|La nueva ley es importante
+5 el derecho|📜|Es nuestro derecho
+6 votar|🗳️|Voté el domingo
+7 las elecciones|🗳️|Las elecciones son en mayo
+8 el ciudadano|🪪|Cada ciudadano puede votar
+9 la política|🏛️|No me interesa la política
+10 la economía|💹|La economía está mejor
+11 la libertad|🕊️|La libertad es un derecho
+12 la paz|☮️|Queremos la paz
+13 la violencia|🚫|Odio la violencia
+14 la pobreza|🏚️|La pobreza es un problema grave
+15 la igualdad|🟰|Luchamos por la igualdad
+16 luchar|✊|Ella lucha por sus derechos
+17 la manifestación|📢|La manifestación fue tranquila
+18 el periodista|🎤|El periodista hace muchas preguntas
+19 el crimen|🕵️|El crimen fue en el parque
+20 la cárcel|🔒|El ladrón está en la cárcel
+21 la víctima|🩹|La víctima está en el hospital
+22 el testigo|👁️|El testigo vio el accidente
+23 la encuesta|📊|La encuesta es interesante
+24 extranjero (de otro país)|🌍|Aprendo un idioma extranjero
+25 ¿Has oído las noticias?
+26 Lo leí en el periódico
+27 Es un tema complicado
+28 Todos tienen los mismos derechos
+29 ¿A quién vas a votar?
+30 La situación está mejorando
+S La periodista
+s Ana trabaja ahora para un periódico pequeño.
+s Escribe sobre una nueva ley del gobierno.
+s Habla con vecinos, estudiantes y un abogado.
+s Algunos están a favor y otros en contra.
+s Su artículo es objetivo y mucha gente lo lee.
+q ¿Sobre qué escribe Ana?|Una ley nueva|Un crimen|Un concierto
+q ¿Qué opina la gente?|Hay opiniones diferentes|Todos a favor|Todos en contra
+q ¿Cómo es el artículo?|Objetivo|Corto y malo|Divertido
+# 41|B1|Cultura, libros y cine|🎬
+1 la novela|📚|La novela es muy larga
+2 el escritor|✍️|El escritor vive en una isla
+3 el autor|🖋️|¿Quién es el autor?
+4 el personaje|🎭|Es un personaje divertido
+5 el actor|🎬|El actor es guapo
+6 el director|🎥|El director es joven
+7 la escena|🎞️|La escena es triste
+8 el final|🔚|No me gusta el final
+9 el cuadro|🖼️|El cuadro es muy caro
+10 el pintor|👨‍🎨|El pintor usa muchos colores
+11 pintar|🖌️|Pinto la pared
+12 dibujar|✏️|Mi hija dibuja un caballo
+13 la exposición|🖼️|La exposición abre hoy
+14 el público|👏|El público está contento
+15 el escenario|🎤|La cantante está en el escenario
+16 el poema|📜|El poema es corto
+17 el cuento|🧚|Leo un cuento a mi hijo
+18 el título|🏷️|El título es raro
+19 la obra de teatro|🎭|La obra de teatro dura dos horas
+20 el éxito de ventas|📈|Su novela es un éxito de ventas
+21 emocionante|🤩|El partido fue emocionante
+22 conocido|🌟|Es un actor conocido
+23 recomendar|👍|Recomiendo este libro
+24 describir|📝|Describa a la persona
+25 ¿De qué trata?
+26 Trata de una familia
+27 Te lo recomiendo
+28 El final me sorprendió
+29 Me encanta leer
+30 Está basada en una historia real
+S El cuadro olvidado
+s Leo encontró un cuadro viejo en casa de su abuela.
+s Describía un lago con una luna grande.
+s Un pintor conocido vio el cuadro y sonrió.
+s «Yo pinté esto hace cincuenta años», dijo.
+s «Fue un regalo para tu abuela».
+q ¿Qué encontró Leo?|Un cuadro|Un poema|Una novela
+q ¿Quién lo pintó?|Un pintor conocido|La abuela|Leo
+q ¿Para quién era?|Para la abuela|Para un museo|Para Ana
+# 42|B1|Tecnología y ciencia|🔬
+1 la tecnología|🤖|La tecnología cambia rápido
+2 la máquina|⚙️|La máquina hace café
+3 el robot|🤖|El robot limpia el suelo
+4 inventar|💡|¿Quién inventó el teléfono?
+5 descubrir|🔭|Descubrieron un planeta nuevo
+6 investigar|🔬|Ella investiga el clima
+7 el científico|👩‍🔬|El científico tiene una idea
+8 el experimento|🧪|El experimento funcionó
+9 el resultado|📊|El resultado es bueno
+10 el espacio|🚀|El robot está en el espacio
+11 el cohete|🚀|El cohete sale mañana
+12 los datos|💾|Los datos están en el ordenador
+13 la red|🕸️|La red no funciona hoy
+14 la herramienta|🔧|Es una herramienta útil
+15 el botón|🔘|El botón rojo es para apagar
+16 la pila|🔋|La radio necesita una pila
+17 automático|⚙️|La puerta es automática
+18 desarrollar|📈|Desarrollamos una aplicación
+19 el método|🧭|El método es simple
+20 simple|🟢|La solución es simple
+21 complicado|🧩|La máquina es complicada
+22 medir|📏|Mido la mesa
+23 comparar|⚖️|Comparo los precios
+24 la inteligencia|🧠|La inteligencia no es todo
+25 ¿Cómo funciona?
+26 Aprieta este botón
+27 Ha dejado de funcionar
+28 Hay que actualizarlo
+29 La tecnología nos ayuda
+30 No me acuerdo de la contraseña
+S El robot de cocina
+s Leo compró una máquina que cocina sola.
+s Leyó las instrucciones, pero eran complicadas.
+s Apretó el botón equivocado y la máquina empezó a hablar chino.
+s Ana investigó el problema y encontró la solución en dos minutos.
+s «La tecnología es simple», dijo, «si lees hasta el final».
+q ¿Qué compró Leo?|Una máquina para cocinar|Un coche|Un cohete
+q ¿Qué hizo mal?|Apretó el botón equivocado|No la encendió|La rompió
+q ¿Quién lo solucionó?|Ana|Un ingeniero|Nadie
+# 43|B1|Relaciones|👫
+1 la relación|💞|Su relación es buena
+2 la amistad|🤝|La amistad es importante
+3 confiar|🫱|Confío en ti
+4 la confianza|🔐|La confianza es necesaria
+5 respetar|🙇|Respeto tu opinión
+6 perdonar|🕊️|Ella me perdonó
+7 disculparse|😔|Me disculpé con mi madre
+8 el secreto|🤫|Es un secreto
+9 mentir|🤥|Él nunca miente
+10 el novio|👦|Su novio es simpático
+11 la novia|👧|Mi novia vive en París
+12 enamorarse|😍|Me enamoré en verano
+13 separarse|💔|Mis padres se separaron
+14 el divorcio|📄|El divorcio fue difícil
+15 apoyar|🫂|Mi familia me apoya
+16 echar de menos|🥺|Echo de menos a mi familia
+17 el compañero de piso|🏠|Mi compañero de piso cocina bien
+18 el pariente|👪|Visitamos a un pariente
+19 el primo|👦|Mi primo vive en el norte
+20 el tío|👨|Mi tío tiene una granja
+21 la tía|👩|Mi tía es enfermera
+22 el sobrino|👶|Mi sobrino tiene dos años
+23 honesto|😇|Es un hombre honesto
+24 paciente|🧘|El profesor es paciente
+25 Nos llevamos bien
+26 Puedes confiar en mí
+27 Lo siento mucho
+28 No fue mi culpa
+29 ¿Me perdonas?
+30 Nos conocemos desde hace años
+S Un secreto
+s El primo de Leo le contó un secreto.
+s Leo, sin pensar, se lo dijo a Ana.
+s El primo perdió la confianza en él.
+s Leo se disculpó y prometió no mentir nunca.
+s Un mes después, su primo lo perdonó.
+q ¿Quién contó el secreto a Leo?|Su primo|Ana|Su tío
+q ¿Qué hizo Leo mal?|Contó el secreto|Mintió sobre dinero|Olvidó una cita
+q ¿Cómo termina?|El primo lo perdona|No se hablan más|Leo se muda
+# 44|B1|Problemas y soluciones|🧩
+1 solucionar|🔧|Solucionamos el problema
+2 la situación|🌐|La situación es difícil
+3 la dificultad|🧗|Es una dificultad pequeña
+4 quejarse|😤|El cliente se queja
+5 la queja|📝|Tengo una queja
+6 el retraso|⌛|El retraso es de una hora
+7 cancelar|❌|Cancelaron el vuelo
+8 el equipaje|🧳|Mi equipaje no llegó
+9 la culpa|👉|Es mi culpa
+10 el peligro|☠️|No hay peligro
+11 la emergencia|🚨|Es una emergencia
+12 urgente|⏰|Es un mensaje urgente
+13 imposible|🚫|Es imposible hoy
+14 la posibilidad|🚪|Hay otra posibilidad
+15 el intento|🔁|Es mi segundo intento
+16 fracasar|📉|El plan fracasó
+17 reemplazar|🔄|Reemplacé la batería
+18 avisar|📢|Avísame mañana
+19 el permiso|🪪|Tengo un permiso de trabajo
+20 prohibido|🚭|Fumar está prohibido
+21 permitido|✅|Está permitido nadar aquí
+22 la regla|📏|La regla es simple
+23 la multa|💸|Pagué una multa
+24 la paciencia|🧘|No tengo paciencia
+25 Quiero hacer una reclamación
+26 Debe de haber un error
+27 ¿Qué podemos hacer?
+28 No es tan grave
+29 Es urgente
+30 Vamos a encontrar una solución
+S El vuelo cancelado
+s Cancelaron el vuelo de Ana por una tormenta.
+s Además, su equipaje estaba en otro aeropuerto.
+s Muchos clientes se quejaron en voz alta.
+s Ana esperó con paciencia y habló con una empleada.
+s Media hora después, tenía un vuelo nuevo y un hotel gratis.
+q ¿Por qué cancelaron el vuelo?|Por una tormenta|Por un accidente|Por falta de gente
+q ¿Cómo reaccionó Ana?|Con paciencia|Gritó|Lloró
+q ¿Qué consiguió?|Un vuelo y un hotel|Solo una disculpa|Nada
+# 45|B1|Viajar a fondo|🧳
+1 el viajero|🎒|El viajero está cansado
+2 la aventura|🧗|Fue una gran aventura
+3 el destino (lugar)|📍|Nuestro destino es una isla
+4 la costa|🏖️|La costa es muy bonita
+5 el valle|🏞️|El pueblo está en un valle
+6 el desierto|🏜️|El desierto es seco
+7 la selva|🌴|La selva es peligrosa
+8 el puerto|⚓|El barco está en el puerto
+9 la autopista|🛣️|La autopista está cerrada
+10 la gasolinera|⛽|Busco una gasolinera
+11 conducir|🚗|Conduzco al trabajo
+12 el conductor|🧑‍✈️|El conductor es amable
+13 el carné de conducir|🪪|Tengo el carné de conducir
+14 aparcar|🅿️|No se puede aparcar aquí
+15 la rueda|🛞|La rueda está rota
+16 el pasajero|💺|Cada pasajero tiene un billete
+17 retrasarse|⌛|El tren se retrasa
+18 la aduana|🛃|Esperamos en la aduana
+19 el visado|🛂|Necesito un visado
+20 la embajada|🏛️|La embajada está en el centro
+21 la moneda (divisa)|💱|La moneda del país es el euro
+22 la costumbre|🏮|Es una costumbre rara
+23 explorar|🧭|Exploramos la selva
+24 perderse|🌀|Nos perdimos en el bosque
+25 ¿Dónde puedo aparcar?
+26 Se me ha pinchado una rueda
+27 ¿Necesito un visado?
+28 Lléneme el depósito, por favor
+29 ¿Cuánto se tarda?
+30 Viajar te abre la mente
+S Perdidos en el valle
+s Ana y Leo alquilaron un coche para explorar la costa.
+s Se perdieron en un valle sin conexión.
+s Además, una rueda se rompió de noche.
+s Un conductor de camión los ayudó y los invitó a cenar.
+s Fue la mejor aventura del viaje.
+q ¿Qué alquilaron?|Un coche|Un barco|Una casa
+q ¿Qué se rompió?|Una rueda|El mapa|El móvil
+q ¿Quién los ayudó?|Un conductor|La policía|Un guía
+# 46|B1|Mente y costumbres|🧠
+1 la mente|🧠|La mente necesita descansar
+2 la memoria|💾|Tengo mala memoria
+3 la atención|👀|Necesito tu atención
+4 concentrarse|🎯|No puedo concentrarme
+5 el estrés|😫|El estrés es malo para la salud
+6 relajarse|😌|Me relajo con música
+7 acostumbrarse|🔁|Me acostumbré al ruido
+8 el comportamiento|🧍|Su comportamiento es raro
+9 la personalidad|🎭|Tiene una personalidad fuerte
+10 la actitud|🙂|Tiene una buena actitud
+11 valiente|🦸|La niña es valiente
+12 perezoso|🦥|Mi gato es perezoso
+13 trabajador|🐜|Mi padre es muy trabajador
+14 egoísta|🙄|No seas egoísta
+15 generoso|🎁|Mi abuela es generosa
+16 curioso|🧐|El gato es curioso
+17 educado (cortés)|🎩|El camarero es educado
+18 grosero|😤|El cliente fue grosero
+19 darse cuenta|💡|Me di cuenta del error
+20 imaginar|🌈|Imagino una casa en la playa
+21 soñar|💭|Soñé con mi abuelo
+22 el pensamiento|💭|Es un pensamiento bonito
+23 la decisión|⚖️|Es una decisión difícil
+24 la voluntad|💪|Tiene una voluntad fuerte
+25 Estoy bajo mucho estrés
+26 Necesito un descanso
+27 Me he dado cuenta de algo
+28 No me importa
+29 Tómate tu tiempo
+30 Confía en ti mismo
+S Aprender a parar
+s Leo trabajaba demasiado y no podía concentrarse.
+s Tenía mala memoria y dormía poco por el estrés.
+s Ana se dio cuenta y le dio un consejo.
+s «Camina media hora cada día, sin móvil».
+s Al principio fue difícil, pero ahora Leo se siente mejor.
+q ¿Qué problema tenía Leo?|Estrés|Una herida|Deudas
+q ¿Cuál fue el consejo?|Caminar sin móvil|Tomar pastillas|Cambiar de casa
+q ¿Cómo está ahora?|Mejor|Igual|Peor
+# 47|B1|Historia y mundo|🏛️
+1 el siglo|💯|El puente es del siglo pasado
+2 el rey|🤴|El rey vivía en el castillo
+3 la reina|👸|La reina era inteligente
+4 el pueblo (gente)|👥|El pueblo quería libertad
+5 el soldado|🪖|El soldado volvió a casa
+6 el enemigo|⚔️|Mi enemigo es ahora mi amigo
+7 la batalla|🛡️|La batalla duró tres días
+8 la revolución|🚩|La revolución cambió el país
+9 la independencia|🗽|Celebramos la independencia
+10 la religión|🛐|La religión es importante para ella
+11 el dios|⚡|Era el dios del mar
+12 el monumento|🗿|El monumento está en la plaza
+13 construir|🏗️|Construyeron una iglesia
+14 fundar|🏙️|El rey fundó la ciudad
+15 la época|🕰️|Fue una época difícil
+16 el origen|🌱|El origen de la palabra es antiguo
+17 existir|✨|El castillo todavía existe
+18 desaparecer|💨|Mi gato desapareció
+19 aparecer|🌟|De repente apareció un oso
+20 el descubrimiento|🔭|Fue un descubrimiento importante
+21 el continente|🗺️|África es un continente
+22 la población|👨‍👩‍👧‍👦|La población aumenta
+23 mundial|🌐|Es un problema mundial
+24 el héroe|🦸|El soldado es un héroe
+25 ¿Cuándo se construyó?
+26 Se construyó hace cien años
+27 En aquella época
+28 Tiene una historia interesante
+29 Fue hace siglos
+30 Hay que aprender del pasado
+S La reina y el puente
+s Hace siglos, un río separaba dos pueblos enemigos.
+s Cada año había una batalla.
+s La reina decidió construir un puente en lugar de castillos.
+s La gente empezó a vender, hablar y casarse.
+s El puente todavía existe y es un símbolo de paz.
+q ¿Qué separaba los pueblos?|Un río|Una montaña|Un muro
+q ¿Qué construyó la reina?|Un puente|Un castillo|Una iglesia
+q ¿Qué simboliza hoy?|La paz|La guerra|La riqueza
+# 48|B1|Trámites y vida adulta|🗂️
+1 el formulario|📋|El formulario es largo
+2 rellenar|✍️|Relleno el formulario
+3 el documento|📄|El documento está en la mesa
+4 el carné de identidad|🪪|Mi carné de identidad es nuevo
+5 el apellido|🏷️|Mi apellido es López
+6 la fecha|📅|¿Cuál es la fecha de hoy?
+7 la firma|🖋️|Falta su firma
+8 el certificado|📜|Necesito un certificado médico
+9 la copia|🖨️|Necesito una copia
+10 imprimir|🖨️|Imprimí el documento
+11 el plazo|⏳|El plazo termina mañana
+12 el paquete|📦|El paquete llegó ayer
+13 el sello|📮|Compro un sello
+14 el sobre|✉️|El sobre está vacío
+15 el propietario|🔑|El propietario vive en el extranjero
+16 la reparación|🔧|La reparación es cara
+17 el préstamo|🏦|Pedimos un préstamo
+18 el recibo|🧾|Guardo el recibo
+19 disponible|🟢|La habitación está disponible
+20 válido|✅|Mi pasaporte es válido
+21 obligatorio|❗|El seguro es obligatorio
+22 la solicitud|📨|Envié la solicitud ayer
+23 la información|ℹ️|Necesito más información
+24 la cola (fila)|🧍|La cola es muy larga
+25 ¿Qué documentos necesito?
+26 Rellene este formulario
+27 ¿Puede darme una copia?
+28 ¿Dónde tengo que firmar?
+29 Quisiera pedir una cita
+30 Mi pasaporte ha caducado
+S Un día de cola
+s Leo necesitaba un certificado para el nuevo piso.
+s Esperó dos horas en una cola larguísima.
+s «Falta una copia de su pasaporte», dijo la empleada.
+s Leo volvió a casa, la imprimió y esperó otra vez.
+s Cuando llegó su turno, la oficina ya estaba cerrada.
+q ¿Qué necesitaba Leo?|Un certificado|Un préstamo|Un visado
+q ¿Qué faltaba?|Una copia del pasaporte|Una firma|Dinero
+q ¿Qué pasó al final?|La oficina cerró|Lo consiguió|Perdió el pasaporte
+# 49|B1|Matices y conectores|🔗
+1 en realidad|💡|En realidad, no es tan caro
+2 de hecho|📌|De hecho, vivo muy cerca
+3 por desgracia|😞|Por desgracia, no tengo tiempo
+4 por suerte|🍀|Por suerte, el tren llegó tarde
+5 a pesar de|💪|Salimos a pesar de la lluvia
+6 en lugar de|🔄|Bebo té en lugar de café
+7 mientras|⏳|Cocino mientras escucho la radio
+8 hasta|🔚|Trabajo hasta las seis
+9 desde|▶️|Vivo aquí desde enero
+10 excepto|➖|Todos vinieron, excepto Leo
+11 según|📰|Según el periódico, mañana llueve
+12 tanto|📈|No trabajes tanto
+13 apenas|🤏|Apenas duermo
+14 de todos modos|🤷|De todos modos, gracias
+15 al principio|🟢|Al principio fue difícil
+16 al final|🏁|Al final ganamos
+17 mientras tanto|⏱️|Mientras tanto, preparo la cena
+18 probablemente|📊|Probablemente llega mañana
+19 obviamente|👀|Obviamente, está cansado
+20 exactamente|🎯|Son exactamente las tres
+21 completamente|💯|Estoy completamente seguro
+22 recientemente|🆕|Recientemente compramos un coche
+23 a propósito|😏|Lo hizo a propósito
+24 cualquiera|🎲|Cualquiera puede hacerlo
+25 Por cierto
+26 Mejor tarde que nunca
+27 En otras palabras
+28 Eso depende del tiempo
+29 Que yo sepa, no
+30 Pase lo que pase
+S Mejor tarde que nunca
+s El abuelo de Ana siempre quiso aprender a nadar.
+s Por desgracia, nunca tuvo tiempo.
+s A pesar de sus ochenta años, empezó un curso.
+s Al principio apenas podía respirar en el agua.
+s Al final cruzó la piscina, y todos celebraron.
+q ¿Qué quería aprender el abuelo?|A nadar|A conducir|A pintar
+q ¿Cuántos años tiene?|Ochenta|Sesenta|Cien
+q ¿Qué logró al final?|Cruzar la piscina|Ganar un premio|Cruzar un río
+# 50|B1|Sueños y planes de vida|🌠
+1 el sueño (deseo)|🌠|Mi sueño es viajar
+2 cumplir (un sueño)|🎯|Cumplí mi sueño
+3 la esperanza|🕯️|Todavía hay esperanza
+4 el cambio|🦋|El cambio es bueno
+5 el paso|👣|Es un paso importante
+6 el riesgo|🎲|El riesgo es grande
+7 arriesgar|🧗|No quiero arriesgar mi dinero
+8 la jubilación|👵|La jubilación está lejos
+9 el negocio|🏪|Abrieron un negocio
+10 la inversión|💹|Es una buena inversión
+11 criar (hijos)|🧒|Criar hijos es difícil
+12 la felicidad|😊|El dinero no es la felicidad
+13 el esfuerzo|💪|El esfuerzo vale la pena
+14 el obstáculo|🚧|Es solo un obstáculo
+15 superar|⛰️|Superé mi miedo
+16 rendirse|🏳️|No quiero rendirme
+17 conseguir|🏆|Conseguí el puesto
+18 el objetivo|🎯|Nuestro objetivo es claro
+19 la edad adulta|🧑|La edad adulta trae responsabilidad
+20 el camino (vital)|🛤️|Cada persona busca su camino
+21 agradecido|🙏|Estoy agradecido por todo
+22 el orgullo|🦁|Siente orgullo por su hija
+23 la aventura de vivir|🌅|La aventura de vivir empieza hoy
+24 para siempre|♾️|Quiero vivir aquí para siempre
+25 Mi sueño es abrir un restaurante
+26 No te rindas
+27 Si pudiera, viajaría por el mundo
+28 Todo es posible
+29 Ha valido la pena
+30 ¿Dónde te ves en diez años?
+S Diez años después
+s Hace diez años, Ana y Leo tenían un sueño.
+s Querían abrir un pequeño hotel cerca del mar.
+s Hubo obstáculos, deudas y muchas noches sin dormir.
+s Pero nunca se rindieron, y hoy el hotel está lleno.
+s «Ha valido la pena», dice Ana, y Leo sonríe.
+q ¿Cuál era su sueño?|Abrir un hotel|Viajar|Comprar un barco
+q ¿Cómo fue el camino?|Difícil|Muy fácil|Corto
+q ¿Cómo está el hotel hoy?|Lleno|Cerrado|En venta

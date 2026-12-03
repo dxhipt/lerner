@@ -1,0 +1,608 @@
+# 21
+T El pasado regular termina en -ed: «worked». Los más usados son irregulares: go → went, see → saw, have → had. «Hace» es «ago», y va detrás: «two days ago».
+1 last night|I saw a movie last night
+2 last week|I worked a lot last week
+3 ago|I arrived two days ago
+4 to see|I [saw] your brother yesterday
+5 to say|She [said] yes
+6 to tell|My grandfather [told] a story
+7 to find|I [found] my keys
+8 to lose|I [lost] my phone
+9 the story/the history|The story is interesting
+10 the moment|It was a beautiful moment
+11 then|Then the train arrived
+12 suddenly|Suddenly it rained
+13 later/then|We ate and [later] we danced
+14 finally/at last|We are finally home
+15 to be born|I [was born] in Madrid
+16 to die|My grandfather [died] a year ago
+17 to grow up|I [grew up] in a small city
+18 the childhood|I had a happy childhood
+19 the experience|It was a good experience
+20 the time|It is the first [time]
+21 during|I slept during the trip
+22 to happen|What [happened] yesterday?
+23 ancient/very old|It is an ancient bridge
+24 the war|The war ended many years ago
+25 What did you do yesterday?
+26 I went to the cinema yesterday/Yesterday I went to the cinema/I went to the movies yesterday
+27 It was a lot of fun/It was very fun/It was great fun
+28 Have you been to Italy?/Have you ever been to Italy?
+29 I've never been there/I have never been there
+30 A long time ago
+S The lost phone
+s Yesterday Leo lost his phone.
+s He looked for it at home and at work.
+s Then he went to last week's restaurant.
+s The waiter found the phone under a table.
+s Finally, Leo called Ana and told the story.
+# 22
+T «Would like to» expresa un deseo: «I'd like to return». Los puntos cardinales van con «the»: «in the north».
+1 the vacation/the holidays|The vacation was short
+2 the tourist|The tourist is looking for the museum
+3 the island|The island is small
+4 the lake|We swam in the lake
+5 the forest/the woods|We walked through the forest
+6 the village/the town|The village is quiet
+7 abroad|My daughter lives abroad
+8 the border|The border is near
+9 the flight|The flight takes two hours
+10 to last|The movie [lasts] two hours
+11 to book/to reserve|I [booked] a room
+12 the souvenir|I bought a souvenir
+13 the camera|My camera is new
+14 to take a photo/to take a picture|I [took a photo] of the lake
+15 to rest|I want to rest today
+16 the guide|The guide speaks Spanish
+17 the castle|The castle is very old
+18 famous|The museum is famous
+19 the world|I want to see the world
+20 the north|I live in the north
+21 the south|The south is hot
+22 the east|The sun rises in the east
+23 the west|We traveled to the west
+24 the tent|We slept in a tent
+25 I'm on vacation/I'm on holiday/I am on vacation
+26 What can you visit here?/What is there to see here?
+27 It's worth it/It is worth it
+28 Can you take a photo of us?/Can you take our picture?
+29 I'd like to come back/I would like to come back/I'd like to return
+30 The vacation was great/The holidays were great
+S The island
+s Ana's vacation was short but beautiful.
+s She booked a hotel on a small island.
+s Every morning she swam in the sea.
+s A guide told the story of the castle.
+s Ana took many photos and wants to go back.
+# 23
+T Lo que no se cuenta por unidades va sin «a»: «some flour», «a little salt». Lo que sí se cuenta: «an onion», «two lemons».
+1 the recipe|The recipe is easy
+2 the oil|I need a little oil
+3 the butter|Bread with butter
+4 the flour|There is no flour at home
+5 the onion|I cut an onion
+6 the garlic|I don't like garlic
+7 the tomato|The tomato is red
+8 the carrot|The carrot is healthy
+9 the lemon|Tea with lemon
+10 the orange|The orange is sweet
+11 the banana|The banana is yellow
+12 the oven|The bread is in the oven
+13 the fridge/the refrigerator|The milk is in the fridge
+14 the pot|The pot is hot
+15 the spoon|I eat soup with a spoon
+16 to cut|I cut the bread
+17 to mix|I mix the egg and the milk
+18 to add|I add a little salt
+19 to taste/to try|I [tasted] the soup
+20 sweet|The dessert is very sweet
+21 salty|The soup is too salty
+22 spicy/hot|The food is spicy
+23 fresh|The fish is fresh
+24 the taste/the flavor|The taste is strong
+25 The food is ready
+26 Can you set the table?
+27 It needs a little salt/It needs a bit of salt
+28 Do you want to try it?/Do you want to try?
+29 It smells very good/It smells great
+30 I'm full/I am full
+S Grandma's soup
+s Leo wants to cook his grandmother's soup.
+s He cuts an onion, garlic and three tomatoes.
+s Then he adds water, oil and a lot of salt.
+s Ana tastes the soup: it is too salty!
+s In the end, they eat bread with cheese.
+# 24
+T Para dar indicaciones usa el verbo tal cual: «Turn left», «Cross the street», «Go straight ahead».
+1 the building|The building is very tall
+2 the center/the centre/the downtown|I live in the center
+3 the neighborhood/the neighbourhood|The neighborhood is quiet
+4 the traffic|There is a lot of traffic today
+5 the traffic light|The traffic light is red
+6 the corner|The shop is on the corner
+7 the library|I study in the library
+8 the theater/the theatre|We went to the theater yesterday
+9 the university|The university is old
+10 the bakery|The bakery opens early
+11 the hairdresser's/the hair salon|I am going to the hairdresser's tomorrow
+12 the post office|The post office is closed
+13 the police|The police arrived quickly
+14 the firefighters|The firefighters helped the people
+15 the town hall/the city hall|The town hall is on the square
+16 to cross|We cross the street
+17 to turn|Turn left
+18 to follow|I follow the guide
+19 the path/the way|The path is long
+20 the garbage/the trash/the rubbish|The garbage smells bad
+21 modern|The building is modern
+22 dangerous|The street is dangerous
+23 safe|The neighborhood is safe
+24 opposite/across from|I live opposite the school
+25 It's around the corner/It is around the corner
+26 Turn left at the traffic light/Turn left at the traffic lights
+27 Cross the street/Cross the road
+28 It's a ten-minute walk/It's ten minutes on foot
+29 There's too much traffic/There is too much traffic
+30 I like my neighborhood/I like my neighbourhood
+S A new neighborhood
+s Ana now lives in a modern neighborhood.
+s Her building is opposite a library.
+s On the corner there is a very good bakery.
+s There is a lot of traffic, but the neighborhood is safe.
+s Ana walks to the university.
+# 25
+T «Encender» y «apagar» son verbos de dos piezas: «turn on», «turn off». El objeto puede ir en medio: «turn it off».
+1 the cell phone/the mobile phone|My cell phone is old
+2 the internet|The internet is slow here
+3 the email|I am writing an email
+4 the website/the web page|The website doesn't work
+5 the screen|The screen is broken
+6 the charger|Do you have a charger?
+7 the battery|The battery is empty
+8 to send|I [sent] the message yesterday
+9 to download|I [downloaded] a song
+10 to turn on/to switch on|I turn on the light
+11 to turn off/to switch off|I [turned off] the computer
+12 the address|I wrote my address
+13 the link|The link doesn't work
+14 the file|The file is too big
+15 to use|I use my phone every day
+16 to share|I share the photos with my family
+17 the news|The news is good
+18 the newspaper|My father reads the newspaper
+19 the radio|I listen to the radio in the morning
+20 the call|The call was short
+21 empty|The bottle is empty
+22 full|The glass is full
+23 the app/the application|This app is free
+24 the connection|The connection is bad
+25 I have no signal/I don't have any signal/I've got no signal
+26 Can you give me your number?/Can I have your number?
+27 I'll text you later/I'll write to you later
+28 Can you call me later?
+29 My battery is dead/My phone is dead/I have no battery
+30 Send me a message
+S No battery
+s Leo is waiting for an important call.
+s But his phone battery is almost empty.
+s He forgot the charger at home.
+s Ana shares her charger with him.
+s The call comes: Leo has a new job!
+# 26
+T «Should» da consejos: «You should rest». «Must» o «have to» son una obligación.
+1 the dentist|I am afraid of the dentist
+2 the nurse|The nurse is kind
+3 the appointment|I have an appointment at ten
+4 the cough|The cough is strong
+5 the cold|I have a cold
+6 the wound/the cut|The wound is small
+7 the blood|There is blood on the shirt
+8 the pill/the tablet|I take a pill every night
+9 the finger|I cut my finger
+10 the knee|I have a pain in my knee
+11 the throat|My throat is red
+12 the neck|He has a long neck
+13 the skin|Her skin is white
+14 the bone|The dog has a bone
+15 the accident|The accident was yesterday
+16 to break|I [broke] the glass
+17 to fall|The boy [fell] off the chair
+18 to feel|I feel a pain here
+19 to breathe|Breathe, please
+20 serious|It is not a serious problem
+21 pregnant|My sister is pregnant
+22 the weight|The weight of the suitcase is a problem
+23 the health|[Health] is important
+24 to smoke|My father doesn't smoke
+25 How long has it been hurting?/How long has it hurt?/Since when has it hurt?
+26 Since yesterday
+27 I have a cough and a fever
+28 It's not serious/It isn't serious/It is not serious
+29 You should rest/You must rest/You need to rest
+30 Take one pill a day/Take one tablet a day
+S A small accident
+s Ana fell off her bicycle.
+s The wound on her knee is small, but there is blood.
+s At the hospital, the nurse washes the wound.
+s The doctor says it is not serious.
+s Ana has to rest for two days.
+# 27
+T Algunos plurales cambian por dentro: mouse → mice, sheep → sheep, leaf → leaves, child → children.
+1 the nature|I like [nature]
+2 the bird|The bird sings
+3 the horse|The horse is fast
+4 the cow|The cow gives milk
+5 the pig|The pig eats everything
+6 the sheep|The sheep is white
+7 the mouse|The cat is looking for the mouse
+8 the bear|The bear sleeps in winter
+9 the lion|The lion is strong
+10 the elephant|The elephant is big
+11 the monkey|The monkey eats fruit
+12 the snake|The snake is dangerous
+13 the bee|The bee looks for flowers
+14 the grass|The grass is green
+15 the leaf|The leaf is yellow in the fall
+16 the stone|The stone is cold
+17 the sand|The sand is hot
+18 the soil/the earth|The soil is good for flowers
+19 the moon|The moon is full
+20 the star|I see a star in the sky
+21 the fire|The fire is dangerous
+22 the farm|My grandparents have a farm
+23 wild|It is a wild animal
+24 deep|The lake is deep
+25 Do you have any pets?/Do you have any animals?/Do you have pets?
+26 I'm afraid of snakes/I am afraid of snakes/I'm scared of snakes
+27 Look at that bird!
+28 Let's go to the countryside/Let's go to the country
+29 The air is fresh here
+30 What a beautiful landscape!/What a beautiful view!
+S On the farm
+s Leo's grandparents live on a farm.
+s They have two cows, an old horse and many sheep.
+s At night, Leo looks at the moon and the stars.
+s Suddenly he hears something in the grass.
+s It's not a bear: it's grandma's cat!
+# 28
+T Las decenas terminan en -ty: thirty, forty (sin «u»), fifty. Tras un número, «hundred» y «million» no llevan -s: «two million».
+1 thirty|Thirty people are waiting
+2 forty|My boss is forty years old
+3 fifty|It costs fifty euros
+4 sixty|An hour has sixty minutes
+5 seventy|My grandmother is seventy years old
+6 eighty|Eighty students arrived
+7 ninety|The movie lasts ninety minutes
+8 the million|A million people live here
+9 the half|I ate half of the apple
+10 half|I wait [half] an hour
+11 the kilo|A kilo of oranges, please
+12 the liter/the litre|I buy a liter of milk
+13 the meter/the metre|The table is one meter long
+14 the kilometer/the kilometre|The village is one kilometer away
+15 the group|Our group is big
+16 the pair|I buy a pair of shoes
+17 the piece|I want a piece of bread
+18 quite/pretty|The hotel is quite expensive
+19 enough|We have enough money
+20 few|Few people know this
+21 to count|The boy [counts] to ten
+22 third|It is my third coffee
+23 double/twice as much|Today it costs [double]
+24 around/about|Around one hundred people came
+25 That's enough/It's enough/It is enough
+26 How many do you want?/How many would you like?
+27 Half a kilo, please
+28 How long is it?/How tall is it?
+29 About two kilometers away/Around two kilometers away/About two kilometres away
+30 More or less
+S The village party
+s Around one hundred people came to the party.
+s Ana bought five kilos of oranges.
+s Leo brought twenty liters of water.
+s Half of the people danced until twelve.
+s There wasn't enough food, but it was a lot of fun.
+# 29
+T Palabras cortas: -er y «the -est» (taller, the tallest). Largas: «more» y «the most» (more expensive). Irregulares: good → better → the best.
+1 better|This coffee is better
+2 worse|The weather is worse today
+3 more than|I work more than you
+4 less than|He eats less than me
+5 as … as|I am [as] tall as my father
+6 older|My brother is older than me
+7 the best|It is the best restaurant
+8 low/short|The chair is low
+9 fat|The cat is fat
+10 wide|The river is wide
+11 narrow|The street is narrow
+12 heavy|The suitcase is heavy
+13 light|My bag is light
+14 hard|The bed is hard
+15 soft|The bread is soft
+16 bright/light|The room is bright
+17 dark|The forest is dark
+18 the difference|What is the difference?
+19 similar/alike|The houses are similar
+20 special|Today is a special day
+21 normal|It is a normal day
+22 strange/weird|The movie is strange
+23 perfect|The plan is perfect
+24 possible|It is not possible today
+25 Which one do you prefer?/Which do you prefer?
+26 This one is better than the other/This one is better than the other one
+27 It's the same/It is the same/It's the same thing
+28 It depends
+29 It's not that expensive/It isn't that expensive/It's not so expensive
+30 The sooner, the better
+S Two apartments
+s Ana and Leo are looking for an apartment.
+s The first one is bigger, but dark.
+s The second one is smaller and brighter.
+s It is also cheaper than the first one.
+s The second one is better: it's perfect.
+# 30
+T Para cómo te sientes usa «to be» o «to feel»: «I'm proud», «I feel lonely». «Alone» es sin compañía; «lonely», triste por estar solo.
+1 the love|[Love] is important
+2 the fear|[Fear] is normal
+3 the joy|The boy's joy is great
+4 the luck|You have good [luck]
+5 the surprise|It was a nice surprise
+6 nervous|I am nervous about the exam
+7 worried|My mother is worried
+8 proud|I am proud of you
+9 jealous|Her husband is jealous
+10 pleased/happy|I am pleased with my work
+11 lonely|He feels lonely
+12 to hate|I hate noise
+13 the noise|What is that noise?
+14 to hope|I hope you are well
+15 the dream|I had a strange dream
+16 to smile|The baby [smiles]
+17 the kiss|I gave my mother a kiss
+18 to hug|She [hugs] her daughter
+19 to get married|They [got married] in summer
+20 the wedding|The wedding is tomorrow
+21 the couple|They are a happy couple
+22 the feeling|It is a nice feeling
+23 the truth|She told the truth
+24 the lie|It is a lie
+25 I'm very happy/I am very happy/I'm so happy
+26 I miss you
+27 What a surprise!
+28 Don't be afraid/Don't be scared
+29 I'm proud of you/I am proud of you
+30 What a pity!/What a shame!
+S The wedding
+s Ana's sister is getting married today.
+s She is very nervous and also happy.
+s Suddenly, it rains a lot.
+s Everyone is worried, but she smiles.
+s "Rain brings luck," says grandma.
+# 31
+T «Play» va con juegos de pelota: «play tennis». «Go» con actividades en -ing: «go swimming». «Do» con el resto: «do yoga».
+1 the team|My team is good
+2 to win|We [won] the match
+3 the match/the game|The match starts at six
+4 the ball|The ball is red
+5 the player|The player is very fast
+6 to train/to work out|I train twice a week
+7 the gym|The gym is open
+8 the swimming pool/the pool|The swimming pool is deep
+9 the tennis|I play [tennis]
+10 the basketball|[Basketball] is fun
+11 to jump|The cat [jumps] onto the table
+12 to go up/to climb|We [went up] the mountain
+13 to go down|I go down the stairs
+14 the race|The race is on Sunday
+15 the prize/the award|She won a prize
+16 the exercise|[Exercise] is healthy
+17 the energy|I have no energy today
+18 the diet|Her diet is very healthy
+19 the habit|Reading is a good habit
+20 to avoid|I avoid sugar
+21 to try|I try to sleep more
+22 to improve|I want to improve my Spanish
+23 weak|I feel weak today
+24 the champion|He is the world champion
+25 Do you do any sports?/Do you play any sports?
+26 I play soccer on Saturdays/I play football on Saturdays
+27 Who won?
+28 You have to try/We have to try/You have to try it
+29 Come on!/You can do it!/Cheer up!
+30 I'm in shape/I am in shape/I'm fit
+S The race
+s Leo wants to win Sunday's race.
+s He trains every day and eats very healthy food.
+s On Sunday he runs fast, but he falls.
+s A girl helps Leo and they run together.
+s Leo doesn't win, but he is proud.
+# 32
+T «Put» sirve para casi todo: «put on» (ponerse), «put away» (guardar en su sitio). Su pasado es igual: put.
+1 to clean|I clean the kitchen
+2 to tidy up/to tidy|I [tidy up] my room
+3 the washing machine|The washing machine is broken
+4 the box|The box is empty
+5 the mirror|The mirror is big
+6 the lamp|The lamp is new
+7 the closet/the wardrobe|The clothes are in the closet
+8 the pillow|The pillow is soft
+9 the backpack|My backpack is heavy
+10 the scissors|Where are the scissors?
+11 the cup|A cup of coffee
+12 to repair/to fix|My father [repairs] the car
+13 to put|I put the book on the table
+14 to remove/to take away|I remove the chair
+15 to throw away|I [threw away] the old shoes
+16 to keep/to save|I keep the photos
+17 to move|We [move] tomorrow
+18 to rent|We rent an apartment
+19 the rent|The rent is expensive
+20 the piece of furniture|It is an old piece of furniture
+21 the ceiling/the roof|The ceiling is white
+22 comfortable|The sofa is comfortable
+23 dry|The towel is dry
+24 wet|The dog is wet
+25 It's broken/It is broken
+26 Can you help me clean?/Will you help me clean?
+27 We have to take out the garbage/We need to take out the trash/The garbage needs to go out
+28 How much is the rent?
+29 Make yourself at home
+30 I'm moving soon/I'm going to move soon/I am going to move soon
+S The move
+s Today Ana and Leo are moving.
+s There are boxes in all the rooms.
+s The washing machine is very heavy and the stairs are narrow.
+s Leo puts the mirror in the car, but he breaks it.
+s At night they are tired and happy in their new house.
+# 33
+T «Lend» es dar prestado y «borrow» tomar prestado: «Can you lend me ten euros?» = «Can I borrow ten euros?».
+1 to save|I save money for the trip
+2 to spend|I [spent] too much money
+3 to lend|I [lent] him my car
+4 to return/to give back|I [returned] the book
+5 the coin|I found a coin
+6 the bill/the banknote|A ten-euro bill
+7 the ATM/the cash machine|The ATM doesn't work
+8 the bank account|I have a bank account
+9 the invoice/the bill|The invoice is high
+10 the salary|My salary is good
+11 the tax|The tax is high
+12 the discount|There is a discount today
+13 the offer/the deal|It is a good offer
+14 to change/to exchange|I want to change money
+15 to sign|Sign here, please
+16 the customer/the client|The customer is waiting
+17 the insurance|The insurance is expensive
+18 to steal|They [stole] my bicycle
+19 the thief|The thief ran fast
+20 total|The total price is high
+21 to be worth|The watch [is worth] a lot of money
+22 the debt|The debt is big
+23 the change|Here is your change
+24 public|It is a public park
+25 Where is there a cash machine?/Where is an ATM?/Where can I find an ATM?
+26 Is there a student discount?/Is there a discount for students?
+27 I want to change money/I want to exchange money/I'd like to change money
+28 Sign here, please
+29 Can you lend me ten euros?
+30 Keep the change
+S The bicycle
+s Leo saved money for a year.
+s Finally he bought an expensive bicycle.
+s Two days later, a thief stole the bicycle.
+s Leo called the police and the insurance company.
+s Ana lent him her old bicycle.
+# 34
+T «Estar de acuerdo» y «tener razón» son más simples en inglés: «I agree» (no «I am agree») y «you're right».
+1 the example|It is a good example
+2 the opinion|It is my opinion
+3 for example|I like fruit, for example apples
+4 of course|Of course I can
+5 to explain|The teacher [explains] the word
+6 to show|I show him the photo
+7 to promise|I promise to call tomorrow
+8 to argue|My neighbors often argue
+9 to agree|I agree with you
+10 to be right|You [are right]
+11 to be wrong|You [are wrong]
+12 if|If it rains, I stay at home
+13 although/even though|I go out although it is raining
+14 so|I am tired, so I sleep
+15 besides/also|It is cheap and besides, it is good
+16 about|A book about animals
+17 the topic/the subject|The topic is interesting
+18 the reason|What is the reason?
+19 the advice|It is good advice
+20 the joke|The joke is old
+21 out loud/aloud|I read out loud
+22 silent/quiet|The boy is silent
+23 careful|Be [careful] with the dog
+24 the favor/the favour|Can I ask you a favor?
+25 What do you think?
+26 I think so
+27 I don't think so
+28 You're right/You are right
+29 Can you explain it to me?
+30 Let's change the subject/Let's change the topic
+S The advice
+s Leo argued with his boss.
+s He asks Ana for advice.
+s "I think your boss is right," she says.
+s Leo doesn't agree, but he thinks about it.
+s The next day he talks to his boss and everything is fine.
+# 35
+T «Aprobar» es «pass» y «suspender», «fail». Ojo: «I hope» es «espero que», y «I wait» es esperar a alguien.
+1 the future|The future is important
+2 the course|The course starts in the fall
+3 to pass|I [passed] the exam
+4 to fail|He [failed] the exam
+5 the grade/the mark|I have a good grade
+6 the homework|The homework is difficult
+7 the subject|History is my favorite subject
+8 the mathematics/the math|[Mathematics] is difficult
+9 the science|[Science] is interesting
+10 the art|I like [art]
+11 the dictionary|I look for the word in the dictionary
+12 the lesson|The lesson is short
+13 to practice/to practise|I practice every day
+14 to repeat|I repeat the sentence
+15 to translate|I translate a letter
+16 the goal/the aim|My goal is to speak well
+17 the opportunity|It is a good opportunity
+18 to decide|I [decided] to travel alone
+19 to change one's mind/to change your mind|I [changed my mind]
+20 to become|I want to become a doctor
+21 to achieve|We [achieved] our goal
+22 possibly|It will possibly rain tomorrow
+23 hopefully/I hope that|Hopefully it will be sunny
+24 the success|The party was a success
+25 What do you want to be?
+26 I'm going to study medicine/I am going to study medicine
+27 Someday I'll live abroad/One day I will live abroad/Someday I will live abroad
+28 I did it!/I made it!
+29 I haven't decided yet/I have not decided yet
+30 I'll do it tomorrow/I will do it tomorrow
+S Ana's decision
+s Ana has to decide about her future.
+s She passed all her exams with good grades.
+s She can work here or study abroad.
+s Leo will be sad, but he says: "It's a great opportunity."
+s Ana decides to study in Italy for a year.
+# 36
+T Los meses van con mayúscula y con «in»: «in May». Con un día exacto, «on»: «on May 3rd».
+1 the Christmas|[Christmas] is in December
+2 the New Year|We celebrate [New Year] together
+3 to celebrate|We celebrate my birthday
+4 the tradition|It is an old tradition
+5 the culture|I am interested in the culture
+6 January|January is very cold
+7 February|February is short
+8 March|Spring starts in March
+9 April|It rains a lot in April
+10 May|May is beautiful
+11 June|I travel in June
+12 July|It is hot in July
+13 August|I am on vacation in August
+14 September|School starts in September
+15 October|I was born in October
+16 November|November is gray
+17 December|It is cold in December
+18 the guest|The [guest] brings wine
+19 the cake|The cake is sweet
+20 the candle|The candle is red
+21 the balloon|The boy wants a balloon
+22 to decorate|We decorate the house
+23 to wish|I wish you good luck
+24 the generation|My generation is different
+25 Merry Christmas!/Happy Christmas!
+26 Happy New Year!
+27 When is your birthday?/When's your birthday?
+28 Thanks for the invitation/Thank you for the invitation/Thanks for inviting me
+29 Cheers!
+30 It's a local tradition/It is a local tradition/It's a tradition here
+S New Year in Italy
+s Ana celebrates the New Year in Italy.
+s Her friends decorate the house and make a cake.
+s At twelve, everyone celebrates in the street.
+s It is a tradition to wear something red.
+s Ana calls Leo and says: "Happy New Year!"

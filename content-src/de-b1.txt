@@ -1,0 +1,532 @@
+# 37
+T Tras «dass» el verbo va al final: «Ich finde, dass es zu teuer ist». Sin «dass», orden normal: «Ich finde, es ist zu teuer».
+1 meinen/finden|Ich [meine], dass es zu teuer ist
+2 meiner Meinung nach|Meiner Meinung nach ist das eine gute Idee
+3 der Vorteil|Der Vorteil ist der Preis
+4 der Nachteil|Der Nachteil ist der Lärm
+5 die Tatsache|Es ist eine bekannte Tatsache
+6 jedoch/trotzdem|Es ist teuer, jedoch kaufe ich es
+7 deshalb/deswegen|Es regnet, deshalb bleibe ich zu Hause
+8 einerseits/auf der einen Seite|Einerseits ist es billig, aber es ist klein
+9 wenigstens/mindestens|Wenigstens haben wir Zeit
+10 im Allgemeinen/generell|Im Allgemeinen bin ich zufrieden
+11 besonders|Ich mag Obst, besonders Äpfel
+12 der Standpunkt/die Sichtweise|Ich verstehe deinen Standpunkt
+13 kritisieren|Er [kritisiert] immer seinen Chef
+14 überzeugen|Sie hat mich [überzeugt]
+15 zweifeln|Ich [zweifle] an seiner Geschichte
+16 klar/deutlich|Die Antwort ist klar
+17 nötig/notwendig|Das ist nicht nötig
+18 nützlich|Das Wörterbuch ist nützlich
+19 nutzlos|Die Diskussion ist nutzlos
+20 die Diskussion|Die Diskussion war lang
+21 akzeptieren/annehmen|Ich [akzeptiere] deine Idee
+22 ablehnen|Sie haben das Angebot [abgelehnt]
+23 objektiv|Eine Zeitung muss objektiv sein
+24 das Argument|Das ist ein gutes Argument
+25 Aus meiner Sicht/Von meinem Standpunkt aus
+26 Ich bin nicht sicher/Ich bin mir nicht sicher
+27 Ich bin ganz deiner Meinung/Ich bin völlig einverstanden/Ich stimme völlig zu
+28 Das ergibt keinen Sinn/Das macht keinen Sinn
+29 Was hältst du davon?/Was denkst du darüber?/Was meinst du dazu?
+30 Einerseits ja, andererseits nein
+S Stadt oder Dorf?
+s Ana und Leo diskutieren: Ist die Stadt oder das Dorf besser?
+s Leos Meinung nach hat die Stadt mehr Vorteile.
+s Ana sagt, das Dorf ist gesünder und ruhiger.
+s Am Ende überzeugt keiner den anderen.
+s Trotzdem sind sie sich in einer Sache einig: Sie leben gut zusammen.
+# 38
+T «Seit» + presente para lo que dura: «Ich arbeite seit drei Jahren hier».
+1 das Vorstellungsgespräch|Das Vorstellungsgespräch ist morgen
+2 die Stelle|Die Stelle ist interessant
+3 sich bewerben um|Ich habe mich um die Stelle [beworben]
+4 der Vertrag|Ich habe den Vertrag unterschrieben
+5 der Lebenslauf|Ich habe meinen Lebenslauf geschickt
+6 die Fähigkeit|Das ist eine nützliche Fähigkeit
+7 die Verantwortung|Ich habe viel Verantwortung
+8 der Angestellte/der Mitarbeiter|Der Angestellte kam zu spät
+9 einstellen/anstellen|Sie haben meinen Bruder [eingestellt]
+10 entlassen/kündigen|Sie haben zehn Leute entlassen
+11 die Arbeitslosigkeit|Die Arbeitslosigkeit ist ein Problem
+12 das Projekt|Das Projekt ist wichtig
+13 der berufliche Erfolg|[Ihr beruflicher Erfolg] ist groß
+14 die Aufgabe|Die Aufgabe ist schwierig
+15 organisieren|Ich [organisiere] die Besprechungen
+16 die Arbeitszeit/der Zeitplan|Meine Arbeitszeit ist gut
+17 die Vollzeit|Ich arbeite Vollzeit
+18 die Ausbildung|Die Ausbildung dauert ein Jahr
+19 der Beruf|Das ist ein interessanter Beruf
+20 der Ingenieur|Meine Schwester ist [Ingenieurin]
+21 der Anwalt/der Rechtsanwalt|Ich brauche einen Anwalt
+22 der Koch|Der Koch ist berühmt
+23 pünktlich|Ich bin immer pünktlich
+24 die Zusatzleistung|Das Auto ist eine Zusatzleistung
+25 Ich habe drei Jahre Erfahrung/Ich habe drei Jahre Berufserfahrung
+26 Warum möchten Sie hier arbeiten?/Warum wollen Sie hier arbeiten?
+27 Wann können Sie anfangen?/Wann können Sie beginnen?
+28 Ich arbeite gut im Team
+29 Ich suche Arbeit/Ich suche einen Job/Ich suche gerade Arbeit
+30 Wir rufen Sie bald an/Wir werden Sie bald anrufen
+S Das Vorstellungsgespräch
+s Leo hat ein Vorstellungsgespräch in einer großen Firma.
+s Er ist nervös, aber er kommt pünktlich.
+s «Warum möchten Sie diese Stelle?», fragt die Chefin.
+s «Weil ich gern Projekte organisiere», antwortet Leo.
+s Eine Woche später unterschreibt er den Vertrag.
+# 39
+T La pasiva se forma con «werden» + participio: «Das Papier wird recycelt» = el papel se recicla.
+1 die Umwelt|Wir schützen die Umwelt
+2 das Klima|Das Klima ist trocken hier
+3 der Klimawandel|Der Klimawandel ist gefährlich
+4 die Verschmutzung/die Umweltverschmutzung|Die Verschmutzung ist ein ernstes Problem
+5 schützen|Wir wollen den Wald schützen
+6 zerstören|Das Feuer hat das Haus [zerstört]
+7 recyceln|Wir recyceln das Papier
+8 das Plastik|Die Flasche ist aus Plastik
+9 das Glas|Der Tisch ist aus Glas
+10 der Strom/die Elektrizität|Der Strom ist teuer
+11 die Temperatur|Die Temperatur ist heute hoch
+12 der Sturm/das Gewitter|Der Sturm kam in der Nacht
+13 die Überschwemmung/das Hochwasser|Die Überschwemmung hat die Brücke zerstört
+14 die Dürre/die Trockenheit|Die Dürre dauerte zwei Jahre
+15 der Planet|Wir haben nur einen [Planeten]
+16 die Art/die Spezies|Das ist eine seltene Art
+17 reduzieren/verringern|Wir müssen den Müll reduzieren
+18 steigen/zunehmen|Die Preise steigen
+19 verschwenden|Wir dürfen kein Wasser verschwenden
+20 die Lösung|Wir suchen eine Lösung
+21 die Ursache|Die Ursache ist klar
+22 die Folge/die Konsequenz|Das ist eine ernste Folge
+23 der Kraftstoff/der Treibstoff|Der Kraftstoff ist teuer
+24 natürlich|Das ist ein [natürliches] Produkt
+25 Man muss die Natur schützen/Wir müssen die Natur schützen
+26 Wir benutzen zu viel Plastik/Wir verwenden zu viel Plastik
+27 Wir müssen etwas ändern/Wir müssen etwas verändern
+28 Wasser ist Leben
+29 Jeder kleine Schritt zählt
+30 Ich fahre Fahrrad, um die Umwelt zu schonen/Ich fahre mit dem Fahrrad, um weniger zu verschmutzen
+S Der saubere Fluss
+s Der Fluss des Dorfes war voller Plastik.
+s Die Verschmutzung war ein ernstes Problem für die Tiere.
+s Ana hat eine Gruppe von fünfzig Nachbarn organisiert.
+s Jeden Samstag haben sie einen Teil des Flusses sauber gemacht.
+s Heute ist das Wasser sauber und es gibt wieder Fische.
+# 40
+T En las noticias se usa el pretérito: «er sprach» (habló), «sie kam» (llegó), «es gab» (hubo).
+1 die Gesellschaft|Die Gesellschaft verändert sich schnell
+2 die Regierung|Die Regierung hat einen Plan
+3 der Präsident|Der Präsident hat gestern gesprochen
+4 das Gesetz|Das neue Gesetz ist wichtig
+5 das Recht|Das ist unser Recht
+6 wählen/abstimmen|Ich habe am Sonntag [gewählt]
+7 die Wahlen/die Wahl|Die Wahlen sind im Mai
+8 der Bürger|Jeder Bürger kann wählen
+9 die Politik|Politik interessiert mich nicht
+10 die Wirtschaft|Der Wirtschaft geht es besser
+11 die Freiheit|Freiheit ist ein Recht
+12 der Frieden|Wir wollen Frieden
+13 die Gewalt|Ich hasse Gewalt
+14 die Armut|Armut ist ein ernstes Problem
+15 die Gleichheit/die Gleichberechtigung|Wir kämpfen für Gleichheit
+16 kämpfen|Sie [kämpft] für ihre Rechte
+17 die Demonstration|Die Demonstration war ruhig
+18 der Journalist|Der Journalist stellt viele Fragen
+19 das Verbrechen|Das Verbrechen war im Park
+20 das Gefängnis|Der Dieb ist im Gefängnis
+21 das Opfer|Das Opfer ist im Krankenhaus
+22 der Zeuge|Der Zeuge hat den Unfall gesehen
+23 die Umfrage|Die Umfrage ist interessant
+24 fremd/ausländisch|Ich lerne eine [fremde] Sprache
+25 Hast du die Nachrichten gehört?/Haben Sie die Nachrichten gehört?
+26 Ich habe es in der Zeitung gelesen/Das habe ich in der Zeitung gelesen
+27 Das ist ein kompliziertes Thema/Es ist ein kompliziertes Thema
+28 Alle haben die gleichen Rechte/Alle haben dieselben Rechte
+29 Wen wirst du wählen?/Wen wählst du?
+30 Die Situation wird besser/Die Lage verbessert sich/Die Situation verbessert sich
+S Die Journalistin
+s Ana arbeitet jetzt für eine kleine Zeitung.
+s Sie schreibt über ein neues Gesetz der Regierung.
+s Sie spricht mit Nachbarn, Studenten und einem Anwalt.
+s Einige sind dafür und andere dagegen.
+s Ihr Artikel ist objektiv und viele Leute lesen ihn.
+# 41
+T «Ein Film, der…», «ein Buch, das…», «eine Frau, die…»: el relativo concuerda con el nombre y manda el verbo al final.
+1 der Roman|Der Roman ist sehr lang
+2 der Schriftsteller|Der Schriftsteller lebt auf einer Insel
+3 der Autor|Wer ist der Autor?
+4 die Figur|Es ist eine lustige Figur
+5 der Schauspieler|Der Schauspieler sieht gut aus
+6 der Regisseur|Der Regisseur ist jung
+7 die Szene|Die Szene ist traurig
+8 das Ende|Das Ende gefällt mir nicht
+9 das Gemälde/das Bild|Das Gemälde ist sehr teuer
+10 der Maler|Der Maler benutzt viele Farben
+11 malen/streichen|Ich [streiche] die Wand
+12 zeichnen|Meine Tochter [zeichnet] ein Pferd
+13 die Ausstellung|Die Ausstellung öffnet heute
+14 das Publikum|Das Publikum ist zufrieden
+15 die Bühne|Die Sängerin ist auf der Bühne
+16 das Gedicht|Das Gedicht ist kurz
+17 das Märchen/die Geschichte|Ich lese meinem Sohn ein Märchen vor
+18 der Titel|Der Titel ist seltsam
+19 das Theaterstück|Das Theaterstück dauert zwei Stunden
+20 der Bestseller|Ihr Roman ist ein Bestseller
+21 spannend/aufregend|Das Spiel war spannend
+22 bekannt|Er ist ein [bekannter] Schauspieler
+23 empfehlen|Ich [empfehle] dieses Buch
+24 beschreiben|Beschreiben Sie die Person
+25 Worum geht es?/Wovon handelt es?
+26 Es geht um eine Familie/Es handelt von einer Familie
+27 Ich empfehle es dir/Das empfehle ich dir/Das kann ich dir empfehlen
+28 Das Ende hat mich überrascht
+29 Ich liebe es zu lesen/Ich lese sehr gern/Ich liebe Lesen
+30 Es basiert auf einer wahren Geschichte/Sie basiert auf einer wahren Geschichte
+S Das vergessene Gemälde
+s Leo hat ein altes Gemälde im Haus seiner Großmutter gefunden.
+s Es zeigte einen See mit einem großen Mond.
+s Ein bekannter Maler sah das Gemälde und lächelte.
+s «Ich habe das vor fünfzig Jahren gemalt», sagte er.
+s «Es war ein Geschenk für deine Großmutter».
+# 42
+T Finalidad: «um … zu» + infinitivo: «Ich drücke den Knopf, um das Gerät auszuschalten».
+1 die Technologie/die Technik|Die Technologie verändert sich schnell
+2 die Maschine|Die Maschine macht Kaffee
+3 der Roboter|Der Roboter putzt den Boden
+4 erfinden|Wer hat das Telefon [erfunden]?
+5 entdecken|Sie haben einen neuen Planeten [entdeckt]
+6 erforschen/forschen|Sie [erforscht] das Klima
+7 der Wissenschaftler|Der Wissenschaftler hat eine Idee
+8 das Experiment|Das Experiment hat funktioniert
+9 das Ergebnis|Das Ergebnis ist gut
+10 der Weltraum/das Weltall|Der Roboter ist im Weltraum
+11 die Rakete|Die Rakete startet morgen
+12 die Daten|Die Daten sind im Computer
+13 das Netz/das Netzwerk|Das Netz funktioniert heute nicht
+14 das Werkzeug|Das ist ein nützliches Werkzeug
+15 der Knopf/die Taste|Der rote Knopf ist zum Ausschalten
+16 die Batterie|Das Radio braucht eine Batterie
+17 automatisch|Die Tür ist automatisch
+18 entwickeln|Wir entwickeln eine App
+19 die Methode|Die Methode ist einfach
+20 einfach|Die Lösung ist einfach
+21 kompliziert|Die Maschine ist kompliziert
+22 messen|Ich [messe] den Tisch
+23 vergleichen|Ich [vergleiche] die Preise
+24 die Intelligenz|Intelligenz ist nicht alles
+25 Wie funktioniert das?/Wie funktioniert es?
+26 Drück diesen Knopf/Drücken Sie diesen Knopf/Drück auf diesen Knopf
+27 Es funktioniert nicht mehr/Das funktioniert nicht mehr
+28 Man muss es aktualisieren/Es muss aktualisiert werden
+29 Die Technologie hilft uns/Die Technik hilft uns
+30 Ich erinnere mich nicht an das Passwort/Ich habe das Passwort vergessen
+S Der Küchenroboter
+s Leo hat eine Maschine gekauft, die allein kocht.
+s Er hat die [Anleitung=instrucciones] gelesen, aber sie war kompliziert.
+s Er drückte den falschen Knopf und die Maschine begann, Chinesisch zu sprechen.
+s Ana untersuchte das Problem und fand die Lösung in zwei Minuten.
+s «Technik ist einfach», sagte sie, «wenn man bis zum Ende liest».
+# 43
+T Verbos con preposición fija: «vertrauen auf», «sich verlieben in», «sich entschuldigen bei».
+1 die Beziehung|Ihre Beziehung ist gut
+2 die Freundschaft|Freundschaft ist wichtig
+3 vertrauen|Ich [vertraue] dir
+4 das Vertrauen|Vertrauen ist nötig
+5 respektieren|Ich [respektiere] deine Meinung
+6 verzeihen/vergeben|Sie hat mir [verziehen]
+7 sich entschuldigen|Ich habe mich bei meiner Mutter [entschuldigt]
+8 das Geheimnis|Das ist ein Geheimnis
+9 lügen|Er [lügt] nie
+10 der Freund|Ihr Freund ist nett|«Freund» es amigo y también novio: depende del contexto.
+11 die Freundin|Meine Freundin wohnt in Paris
+12 sich verlieben|Ich habe mich im Sommer [verliebt]
+13 sich trennen|Meine Eltern haben [sich getrennt]
+14 die Scheidung|Die Scheidung war schwierig
+15 unterstützen|Meine Familie [unterstützt] mich
+16 vermissen|Ich [vermisse] meine Familie
+17 der Mitbewohner|Mein Mitbewohner kocht gut
+18 der Verwandte|Wir haben einen [Verwandten] besucht
+19 der Cousin/der Vetter|Mein Cousin wohnt im Norden
+20 der Onkel|Mein Onkel hat einen Bauernhof
+21 die Tante|Meine Tante ist Krankenschwester
+22 der Neffe|Mein Neffe ist zwei Jahre alt
+23 ehrlich|Er ist ein [ehrlicher] Mann
+24 geduldig|Der Lehrer ist geduldig
+25 Wir verstehen uns gut/Wir kommen gut miteinander aus
+26 Du kannst mir vertrauen
+27 Es tut mir sehr leid/Tut mir sehr leid
+28 Es war nicht meine Schuld/Das war nicht meine Schuld
+29 Verzeihst du mir?/Vergibst du mir?
+30 Wir kennen uns seit Jahren/Wir kennen uns schon seit Jahren
+S Ein Geheimnis
+s Leos Cousin hat ihm ein Geheimnis erzählt.
+s Leo hat es, ohne zu denken, Ana gesagt.
+s Der Cousin verlor das Vertrauen in ihn.
+s Leo entschuldigte sich und versprach, nie zu lügen.
+s Einen Monat später verzieh ihm sein Cousin.
+# 44
+T «Lassen» = dejar o mandar hacer: «Ich lasse das Auto reparieren» = llevo el coche a arreglar.
+1 lösen|Wir haben das Problem [gelöst]
+2 die Situation/die Lage|Die Situation ist schwierig
+3 die Schwierigkeit|Das ist eine kleine Schwierigkeit
+4 sich beschweren|Der Kunde [beschwert sich]
+5 die Beschwerde|Ich habe eine Beschwerde
+6 die Verspätung|Die Verspätung beträgt eine Stunde
+7 absagen/stornieren/streichen|Sie haben den Flug [gestrichen]
+8 das Gepäck|Mein Gepäck ist nicht angekommen
+9 die Schuld|Es ist meine Schuld
+10 die Gefahr|Es besteht keine Gefahr
+11 der Notfall|Es ist ein Notfall
+12 dringend|Das ist eine [dringende] Nachricht
+13 unmöglich|Das ist heute unmöglich
+14 die Möglichkeit|Es gibt eine andere Möglichkeit
+15 der Versuch|Das ist mein zweiter Versuch
+16 scheitern|Der Plan ist [gescheitert]
+17 ersetzen/austauschen|Ich habe die Batterie [ersetzt]
+18 Bescheid sagen/benachrichtigen|Sag mir morgen [Bescheid]
+19 die Erlaubnis/die Genehmigung|Ich habe die Erlaubnis zu arbeiten
+20 verboten|Rauchen ist verboten
+21 erlaubt|Schwimmen ist hier erlaubt
+22 die Regel|Die Regel ist einfach
+23 die Geldstrafe/der Strafzettel|Ich musste eine Geldstrafe zahlen
+24 die Geduld|Ich habe keine Geduld
+25 Ich möchte mich beschweren/Ich möchte eine Beschwerde einreichen
+26 Da muss ein Fehler sein/Das muss ein Fehler sein/Da muss ein Irrtum vorliegen
+27 Was können wir tun?/Was können wir machen?
+28 Es ist nicht so schlimm/Das ist nicht so schlimm
+29 Es ist dringend/Das ist dringend
+30 Wir werden eine Lösung finden/Wir finden eine Lösung
+S Der gestrichene Flug
+s Anas Flug wurde wegen eines Sturms gestrichen.
+s Außerdem war ihr Gepäck auf einem anderen Flughafen.
+s Viele Kunden beschwerten sich laut.
+s Ana wartete mit Geduld und sprach mit einer Angestellten.
+s Eine halbe Stunde später hatte sie einen neuen Flug und ein kostenloses Hotel.
+# 45
+T «Gehen» es ir a pie; en cualquier vehículo, «fahren»: «Ich fahre nach Berlin».
+1 der Reisende|Der Reisende ist müde
+2 das Abenteuer|Es war ein großes Abenteuer
+3 das Reiseziel/das Ziel|Unser Reiseziel ist eine Insel
+4 die Küste|Die Küste ist sehr schön
+5 das Tal|Das Dorf liegt in einem Tal
+6 die Wüste|Die Wüste ist trocken
+7 der Dschungel/der Urwald|Der Dschungel ist gefährlich
+8 der Hafen|Das Schiff ist im Hafen
+9 die Autobahn|Die Autobahn ist gesperrt
+10 die Tankstelle|Ich suche eine Tankstelle
+11 fahren/Auto fahren|Ich [fahre] zur Arbeit
+12 der Fahrer|Der Fahrer ist freundlich
+13 der Führerschein|Ich habe den Führerschein
+14 parken|Man kann hier nicht parken
+15 das Rad/der Reifen|Das Rad ist kaputt
+16 der Passagier/der Fahrgast|Jeder Passagier hat ein Ticket
+17 sich verspäten|Der Zug [verspätet sich]
+18 der Zoll|Wir warten am Zoll
+19 das Visum|Ich brauche ein Visum
+20 die Botschaft|Die Botschaft ist im Zentrum
+21 die Währung|Die Währung des Landes ist der Euro
+22 der Brauch/die Sitte|Das ist ein seltsamer Brauch
+23 erkunden/erforschen|Wir haben den Dschungel [erkundet]
+24 sich verlaufen/sich verirren|Wir haben uns im Wald [verlaufen]
+25 Wo kann ich parken?
+26 Ich habe eine Reifenpanne/Ich habe einen Platten
+27 Brauche ich ein Visum?
+28 Volltanken, bitte/Bitte volltanken
+29 Wie lange dauert es?/Wie lange braucht man?/Wie lange dauert das?
+30 Reisen öffnet den Geist/Reisen erweitert den Horizont
+S Verirrt im Tal
+s Ana und Leo haben ein Auto gemietet, um die Küste zu erkunden.
+s Sie haben sich in einem Tal ohne Verbindung verirrt.
+s Außerdem ging in der Nacht ein Reifen kaputt.
+s Ein [Lkw-Fahrer=camionero] half ihnen und lud sie zum Abendessen ein.
+s Es war das beste Abenteuer der Reise.
+# 46
+T Verbos reflexivos: «ich konzentriere mich, du konzentrierst dich, er konzentriert sich».
+1 der Geist/der Verstand|Der Geist braucht Ruhe
+2 das Gedächtnis|Ich habe ein schlechtes Gedächtnis
+3 die Aufmerksamkeit|Ich brauche deine Aufmerksamkeit
+4 sich konzentrieren|Ich kann mich nicht [konzentrieren]
+5 der Stress|Stress ist schlecht für die Gesundheit
+6 sich entspannen|Ich [entspanne mich] mit Musik
+7 sich gewöhnen an|Ich habe mich an den Lärm [gewöhnt]
+8 das Verhalten/das Benehmen|Sein Verhalten ist seltsam
+9 die Persönlichkeit|Sie hat eine starke Persönlichkeit
+10 die Einstellung/die Haltung|Er hat eine gute Einstellung
+11 mutig/tapfer|Das Mädchen ist mutig
+12 faul|Meine Katze ist faul
+13 fleißig|Mein Vater ist sehr fleißig
+14 egoistisch|Sei nicht egoistisch
+15 großzügig|Meine Großmutter ist großzügig
+16 neugierig|Die Katze ist neugierig
+17 höflich|Der Kellner ist höflich
+18 unhöflich|Der Kunde war unhöflich
+19 merken/bemerken|Ich habe den Fehler [gemerkt]
+20 sich vorstellen|Ich [stelle mir] ein Haus am Strand vor
+21 träumen|Ich habe von meinem Großvater [geträumt]
+22 der Gedanke|Das ist ein schöner Gedanke
+23 die Entscheidung|Es ist eine schwere Entscheidung
+24 der Wille|Sie hat einen starken [Willen]
+25 Ich habe viel Stress/Ich bin sehr gestresst/Ich stehe unter großem Stress
+26 Ich brauche eine Pause
+27 Mir ist etwas aufgefallen/Ich habe etwas bemerkt/Mir ist etwas klar geworden
+28 Das ist mir egal/Es ist mir egal
+29 Lass dir Zeit/Nimm dir Zeit/Lassen Sie sich Zeit
+30 Vertrau dir selbst/Glaub an dich selbst/Glaub an dich
+S Lernen, eine Pause zu machen
+s Leo arbeitete zu viel und konnte sich nicht konzentrieren.
+s Er hatte ein schlechtes Gedächtnis und schlief wegen des Stresses wenig.
+s Ana merkte es und gab ihm einen Rat.
+s «Geh jeden Tag eine halbe Stunde spazieren, ohne Handy».
+s Am Anfang war es schwer, aber jetzt fühlt sich Leo besser.
+# 47
+T El genitivo (de) añade -s a masculino y neutro: «der Gott des Meeres», «der Ursprung des Wortes».
+1 das Jahrhundert|Die Brücke ist aus dem letzten Jahrhundert
+2 der König|Der König lebte im Schloss
+3 die Königin|Die Königin war klug
+4 das Volk|Das Volk wollte Freiheit
+5 der Soldat|Der Soldat kam nach Hause zurück
+6 der Feind|Mein Feind ist jetzt mein Freund
+7 die Schlacht|Die Schlacht dauerte drei Tage
+8 die Revolution|Die Revolution hat das Land verändert
+9 die Unabhängigkeit|Wir feiern die Unabhängigkeit
+10 die Religion|Die Religion ist wichtig für sie
+11 der Gott|Er war der Gott des Meeres
+12 das Denkmal/das Monument|Das Denkmal steht auf dem Platz
+13 bauen|Sie haben eine Kirche [gebaut]
+14 gründen|Der König hat die Stadt [gegründet]
+15 die Epoche/die Zeit|Es war eine schwierige Epoche
+16 der Ursprung/die Herkunft|Der Ursprung des Wortes ist alt
+17 existieren/bestehen|Das Schloss [existiert] noch
+18 verschwinden|Meine Katze ist [verschwunden]
+19 erscheinen/auftauchen|Plötzlich ist ein Bär [erschienen]
+20 die Entdeckung|Das war eine wichtige Entdeckung
+21 der Kontinent|Afrika ist ein Kontinent
+22 die Bevölkerung|Die Bevölkerung wächst
+23 weltweit/global|Das ist ein [weltweites] Problem
+24 der Held|Der Soldat ist ein Held
+25 Wann wurde es gebaut?/Wann wurde das gebaut?/Wann wurde sie gebaut?
+26 Es wurde vor hundert Jahren gebaut/Sie wurde vor hundert Jahren gebaut
+27 Zu jener Zeit/Damals/In jener Zeit
+28 Es hat eine interessante Geschichte/Sie hat eine interessante Geschichte
+29 Das war vor Jahrhunderten/Es war vor Jahrhunderten
+30 Man muss aus der Vergangenheit lernen/Wir müssen aus der Vergangenheit lernen
+S Die Königin und die Brücke
+s Vor Jahrhunderten trennte ein Fluss zwei feindliche Völker.
+s Jedes Jahr gab es eine Schlacht.
+s Die Königin beschloss, eine Brücke statt Schlösser zu bauen.
+s Die Leute begannen zu handeln, zu reden und zu heiraten.
+s Die Brücke existiert noch und ist ein [Symbol=símbolo] des Friedens.
+# 48
+T En una oficina, siempre «Sie» y «Ihr» con mayúscula: «Ihre Unterschrift fehlt».
+1 das Formular|Das Formular ist lang
+2 ausfüllen|Ich [fülle] das Formular aus
+3 das Dokument/die Unterlage|Das Dokument ist auf dem Tisch
+4 der Personalausweis/der Ausweis|Mein Personalausweis ist neu
+5 der Nachname/der Familienname|Mein Nachname ist López
+6 das Datum|Welches Datum ist heute?
+7 die Unterschrift|Ihre Unterschrift fehlt
+8 die Bescheinigung/das Attest|Ich brauche eine ärztliche Bescheinigung
+9 die Kopie|Ich brauche eine Kopie
+10 drucken/ausdrucken|Ich habe das Dokument [gedruckt]
+11 die Frist|Die Frist endet morgen
+12 das Paket|Das Paket kam gestern an
+13 die Briefmarke|Ich kaufe eine Briefmarke
+14 der Umschlag/der Briefumschlag|Der Umschlag ist leer
+15 der Eigentümer/der Besitzer|Der Eigentümer lebt im Ausland
+16 die Reparatur|Die Reparatur ist teuer
+17 der Kredit/das Darlehen|Wir haben einen Kredit beantragt
+18 die Quittung/der Beleg|Ich behalte die Quittung
+19 verfügbar/frei|Das Zimmer ist verfügbar
+20 gültig|Mein Pass ist gültig
+21 obligatorisch/Pflicht|Die Versicherung ist obligatorisch
+22 der Antrag|Ich habe den Antrag gestern geschickt
+23 die Information|Ich brauche mehr [Informationen]
+24 die Schlange/die Warteschlange|Die Schlange ist sehr lang
+25 Welche Dokumente brauche ich?/Welche Unterlagen brauche ich?
+26 Füllen Sie dieses Formular aus/Füllen Sie bitte dieses Formular aus
+27 Können Sie mir eine Kopie geben?
+28 Wo muss ich unterschreiben?
+29 Ich möchte einen Termin vereinbaren/Ich hätte gern einen Termin
+30 Mein Pass ist abgelaufen/Mein Reisepass ist abgelaufen
+S Ein Tag in der Schlange
+s Leo brauchte eine Bescheinigung für die neue Wohnung.
+s Er wartete zwei Stunden in einer sehr langen Schlange.
+s «Es fehlt eine Kopie von Ihrem Pass», sagte die Angestellte.
+s Leo ging nach Hause, druckte sie und wartete noch einmal.
+s Als er an der [Reihe=turno] war, war das Büro schon geschlossen.
+# 49
+T Si la frase empieza por un conector, el verbo va justo detrás: «Leider habe ich keine Zeit».
+1 eigentlich/in Wirklichkeit|Eigentlich ist es nicht so teuer
+2 tatsächlich/in der Tat|Tatsächlich wohne ich ganz nah
+3 leider|Leider habe ich keine Zeit
+4 zum Glück/glücklicherweise|Zum Glück kam der Zug zu spät
+5 trotz|Wir gehen trotz des Regens raus
+6 statt/anstatt|Ich trinke Tee statt Kaffee
+7 während|Ich koche, während ich Radio höre
+8 bis|Ich arbeite bis sechs
+9 seit|Ich wohne seit Januar hier
+10 außer|Alle sind gekommen, außer Leo
+11 laut/gemäß|Laut der Zeitung regnet es morgen
+12 so viel|Arbeite nicht so viel
+13 kaum|Ich schlafe kaum
+14 trotzdem/jedenfalls|Trotzdem danke
+15 am Anfang/anfangs|Am Anfang war es schwierig
+16 am Ende/schließlich|Am Ende haben wir gewonnen
+17 inzwischen/in der Zwischenzeit|Inzwischen mache ich das Abendessen
+18 wahrscheinlich|Wahrscheinlich kommt er morgen
+19 offensichtlich|Offensichtlich ist er müde
+20 genau|Es ist genau drei Uhr
+21 völlig/vollkommen|Ich bin völlig sicher
+22 kürzlich/vor Kurzem|Kürzlich haben wir ein Auto gekauft
+23 absichtlich/mit Absicht|Er hat es absichtlich gemacht
+24 jeder/jeder beliebige|Jeder kann das machen
+25 Übrigens
+26 Besser spät als nie
+27 Mit anderen Worten
+28 Das hängt vom Wetter ab/Das kommt auf das Wetter an
+29 Soweit ich weiß, nicht/Nicht, dass ich wüsste
+30 Was auch immer passiert/Egal was passiert/Komme, was wolle
+S Besser spät als nie
+s Anas Großvater wollte immer schwimmen lernen.
+s Leider hatte er nie Zeit.
+s Trotz seiner achtzig Jahre begann er einen Kurs.
+s Am Anfang konnte er im Wasser kaum atmen.
+s Am Ende schwamm er durch das Schwimmbad, und alle feierten.
+# 50
+T Condicional: «Wenn ich könnte, würde ich reisen». «Würde» + infinitivo equivale a nuestro -ría.
+1 der Traum|Mein Traum ist zu reisen
+2 erfüllen/verwirklichen|Ich habe mir meinen Traum [erfüllt]
+3 die Hoffnung|Es gibt noch Hoffnung
+4 die Veränderung/der Wandel|Die Veränderung ist gut
+5 der Schritt|Das ist ein wichtiger Schritt
+6 das Risiko|Das Risiko ist groß
+7 riskieren|Ich möchte mein Geld nicht riskieren
+8 die Rente/der Ruhestand|Die Rente ist weit weg
+9 das Geschäft|Sie haben ein Geschäft eröffnet
+10 die Investition|Das ist eine gute Investition
+11 großziehen/erziehen|Kinder großziehen ist schwierig
+12 das Glück|Geld ist nicht das Glück
+13 die Anstrengung/die Mühe|Die Anstrengung lohnt sich
+14 das Hindernis|Es ist nur ein Hindernis
+15 überwinden|Ich habe meine Angst [überwunden]
+16 aufgeben|Ich will nicht aufgeben
+17 bekommen/kriegen|Ich habe die Stelle bekommen
+18 das Ziel|Unser Ziel ist klar
+19 das Erwachsenenalter|Das Erwachsenenalter bringt Verantwortung
+20 der Weg/der Lebensweg|Jeder Mensch sucht seinen Weg
+21 dankbar|Ich bin für alles dankbar
+22 der Stolz|Er fühlt Stolz auf seine Tochter
+23 das Abenteuer des Lebens/das Abenteuer Leben|Das Abenteuer des Lebens beginnt heute
+24 für immer|Ich möchte für immer hier leben
+25 Mein Traum ist es, ein Restaurant zu eröffnen/Mein Traum ist, ein Restaurant zu eröffnen
+26 Gib nicht auf/Geben Sie nicht auf
+27 Wenn ich könnte, würde ich um die Welt reisen/Wenn ich könnte, würde ich durch die Welt reisen
+28 Alles ist möglich
+29 Es hat sich gelohnt/Das hat sich gelohnt
+30 Wo siehst du dich in zehn Jahren?/Wo sehen Sie sich in zehn Jahren?
+S Zehn Jahre später
+s Vor zehn Jahren hatten Ana und Leo einen Traum.
+s Sie wollten ein kleines Hotel in der Nähe des Meeres eröffnen.
+s Es gab Hindernisse, Schulden und viele Nächte ohne Schlaf.
+s Aber sie haben nie aufgegeben, und heute ist das Hotel voll.
+s «Es hat sich gelohnt», sagt Ana, und Leo lächelt.

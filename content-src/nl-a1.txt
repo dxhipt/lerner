@@ -1,0 +1,861 @@
+# 1
+T «Je» y «jij» son «tú»: «jij» se usa para dar énfasis. «U» es usted.
+1 hallo/hoi|Hallo, Ana
+2 dag/doei/tot ziens|Dag, Leo
+3 ja|Ja, bedankt
+4 nee|Nee, bedankt
+5 bedankt/dank je/dank u|Heel erg bedankt
+6 alsjeblieft/alstublieft|Een koffie, alsjeblieft
+7 sorry/pardon|Sorry, ik begrijp het niet
+8 ik|Ik ben Ana
+9 jij/je|En jij?
+10 hij|Hij is Leo
+11 zij/ze|Zij is Ana
+12 zijn|Ik [ben] uit Spanje
+13 de naam|Mijn naam is Leo
+14 goed|Het gaat goed met mij
+15 slecht|Het gaat slecht met mij
+16 heel/zeer|Heel goed, bedankt
+17 en|Ana en Leo
+18 meneer/de heer|Goedemorgen, meneer López
+19 mevrouw|Goedemorgen, mevrouw López
+20 de vriend|Leo is mijn vriend
+21 mijn|Mijn vriend komt uit Spanje
+22 uit|Ik kom uit Madrid
+23 hier|Ik ben hier
+24 vandaag|Vandaag gaat het goed
+25 Goedemorgen
+26 Goedemiddag
+27 Goedenacht/Welterusten
+28 Hoe gaat het?/Hoe gaat het met je?/Hoe gaat het met u?
+29 Hoe heet je?/Hoe heet jij?/Hoe heet u?
+30 Aangenaam/Aangenaam kennis te maken
+S Twee vrienden
+s Hallo, ik ben Ana.
+s Ik kom uit Spanje.
+s Hij is Leo.
+s Leo is mijn vriend.
+s Vandaag gaat het heel goed met ons.
+# 2
+T El verbo siempre va en segunda posición: «Vandaag ben ik hier» (hoy estoy yo aquí).
+1 wij/we|Wij zijn vrienden
+2 zij/ze|[Zij] komen hiervandaan
+3 de man|De man is lang
+4 de vrouw|De vrouw is jong
+5 de jongen|De jongen is klein
+6 het meisje|Het meisje is klein
+7 de persoon/de mens|Zij is een goed [mens]
+8 wonen/leven|Ik [woon] in Madrid
+9 in|Ik ben in Madrid
+10 spreken/praten|Ik [spreek] Spaans
+11 de taal|Het is een makkelijke taal
+12 een beetje|Ik spreek een beetje
+13 het land|Het is een groot land
+14 de stad|Het is een mooie stad
+15 groot|De stad is groot
+16 klein|Het land is klein
+17 nieuw|Mijn vriend is nieuw hier
+18 ook|Ik ook
+19 maar|Het is klein, maar mooi
+20 jong|Mijn vriend is jong
+21 oud|De man is oud
+22 jouw/je|Is hij jouw vriend?
+23 mooi|Madrid is mooi
+24 de student|Ik ben student
+25 Waar kom je vandaan?/Waar komt u vandaan?
+26 Ik kom uit Spanje
+27 Spreek je Spaans?/Spreekt u Spaans?
+28 Ik begrijp het niet/Ik snap het niet
+29 Waar woon je?/Waar woont u?
+30 Ik ben aan het leren/Ik leer het nog
+S De nieuwe studente
+s Ana is een nieuwe [studente=alumna].
+s Zij woont in een grote stad.
+s Zij spreekt Spaans en een beetje Engels.
+s De stad is oud, maar mooi.
+s Leo woont hier ook.
+# 3
+T «Hay» es «er is» (uno) o «er zijn» (varios). La edad va con «zijn»: «ik ben twintig jaar».
+1 een/één|[Eén], alsjeblieft
+2 twee|Twee koffie, alsjeblieft
+3 drie|Ik heb drie vrienden
+4 vier|Wij zijn met vier personen
+5 vijf|Ik heb vijf euro
+6 zes|De jongen is zes jaar oud
+7 zeven|Zeven dagen
+8 acht|Het meisje is acht jaar oud
+9 negen|Negen personen zijn hier
+10 tien|Ik heb tien euro
+11 elf|Elf studenten
+12 twaalf|Twaalf maanden
+13 twintig|Ik ben twintig jaar oud
+14 honderd|Honderd personen wonen hier
+15 duizend|Duizend keer dank
+16 hebben|Ik [heb] twee vrienden
+17 het jaar|Ik woon hier een jaar
+18 het nummer|Het is een lang nummer
+19 de telefoon|Ik heb een nieuwe telefoon
+20 hoeveel|Hoeveel personen zijn er hier?
+21 meer/nog|[Nog] een, alsjeblieft
+22 min/minder|Vijf min twee
+23 er zijn/er is|Er zijn twee kinderen hier
+24 nul|Ik heb nul euro
+25 Hoe oud ben je?/Hoe oud bent u?
+26 Ik ben dertig jaar/Ik ben dertig jaar oud/Ik ben dertig
+27 Wat is je telefoonnummer?/Wat is jouw telefoonnummer?
+28 Hoeveel is het?/Hoeveel kost het?
+29 Langzamer, alsjeblieft/Langzamer, alstublieft
+30 Kun je dat herhalen?/Kunt u dat herhalen?/Kan je dat herhalen?
+S De telefoon
+s Leo heeft een nieuwe telefoon.
+s Hij is twintig jaar oud.
+s Ana heeft hier drie vrienden.
+s Vandaag zijn er vier personen.
+s Nog een en we zijn met vijf.
+# 4
+T «Su» depende del dueño: «zijn» (de él), «haar» (de ella), «hun» (de ellos).
+1 de familie/het gezin|Mijn familie is groot
+2 de moeder|Mijn moeder komt hiervandaan
+3 de vader|Mijn vader is lang
+4 de broer|Ik heb een broer
+5 de zus|Mijn zus is jong
+6 de zoon|Zij hebben een zoon
+7 de dochter|Mijn dochter is drie jaar oud
+8 de ouders|Mijn ouders wonen in Madrid
+9 de opa/de grootvader|Mijn opa is oud
+10 de oma/de grootmoeder|Mijn oma woont hier
+11 de man/de echtgenoot|Haar man komt uit Italië
+12 de vrouw/de echtgenote|Mijn vrouw spreekt Engels
+13 de baby|De baby is klein
+14 de hond|Wij hebben een hond
+15 de kat|De kat is klein
+16 het huis|Het huis is groot
+17 ons/onze|Ons huis is klein
+18 zijn|Zijn broer is lang
+19 haar|Haar moeder is jong
+20 met/bij|Ik woon met mijn familie
+21 lang|Mijn broer is lang
+22 houden van|Ik [hou van] mijn familie
+23 wie|Wie is hij?
+24 deze/dit|Deze hond is oud
+25 Heb je broers of zussen?/Heeft u broers of zussen?
+26 Dit is mijn familie
+27 Ik ben getrouwd
+28 Ik heb geen kinderen
+29 Wie is het?/Wie is dat?
+30 Ik hou van je/Ik hou van jou
+S Mijn familie
+s Dit is mijn familie.
+s Mijn moeder en mijn vader wonen in een groot huis.
+s Ik heb een broer en een zus.
+s Onze hond is oud.
+s De kat is heel klein.
+# 5
+T «Geen» niega nombres («geen vlees») y «niet» niega lo demás. «Lekker» es rico, sabroso.
+1 het water|Water, alsjeblieft
+2 het brood|Het brood is lekker
+3 de koffie|Ik drink koffie
+4 de thee|De thee is heet
+5 de melk|Koffie met melk
+6 de appel|Ik eet een appel
+7 de kaas|Brood met kaas
+8 het ei|Ik eet twee [eieren]
+9 het vlees|Ik eet geen vlees
+10 de vis|De vis is lekker
+11 de rijst|Rijst met kip
+12 het fruit|Ik eet veel fruit
+13 de groente|De groente is lekker
+14 de kip|De kip is heet
+15 het bier|Een bier, alsjeblieft
+16 de wijn|De wijn komt uit Italië
+17 eten|Wij eten brood
+18 drinken|Ik [drink] water
+19 goed/lekker|De koffie is goed
+20 heet/warm|Het water is heet
+21 koud|De thee is koud
+22 de suiker|Koffie zonder suiker
+23 zonder|Water zonder bubbels
+24 veel|Ik eet veel brood
+25 Ik heb honger
+26 Ik heb dorst
+27 Ik hou van koffie/Ik vind koffie lekker
+28 Ik hou niet van vlees/Ik vind vlees niet lekker
+29 Het is heel lekker!/Het is erg lekker!/Heel lekker!
+30 Wil je een koffie?/Wilt u een koffie?/Wil je koffie?
+S Het ontbijt
+s Ana heeft honger.
+s Zij eet brood met kaas en een appel.
+s Zij drinkt een koffie met melk, zonder suiker.
+s Leo drinkt geen koffie.
+s Hij drinkt thee, maar de thee is koud.
+# 6
+T Para pedir: «Ik wil graag…» o «Mag ik…?» (¿me pone…?).
+1 het restaurant|Het restaurant is nieuw
+2 de tafel|Een tafel voor twee
+3 het menu/de menukaart/de kaart|Het menu, alstublieft
+4 de rekening|De rekening, alstublieft
+5 de ober|De ober is aardig
+6 willen|Ik [wil] een koffie
+7 bestellen|Wij bestellen twee koffie
+8 betalen|Ik [betaal]
+9 het ontbijt|Het ontbijt is lekker
+10 de lunch/het middageten|De lunch is warm
+11 het avondeten/het diner|Het avondeten staat op tafel
+12 de soep|De soep is heet
+13 de salade|Ik wil een salade
+14 het toetje/het dessert/het nagerecht|Ik wil een toetje
+15 het ijs/het ijsje|Het ijs is koud
+16 het glas|Een glas water
+17 de fles|Een fles wijn
+18 het bord|Het bord is heet
+19 de vork|Ik heb een vork nodig
+20 het mes|Het mes is groot
+21 het zout|Het zout, alsjeblieft
+22 voor|De koffie is voor mij
+23 of|Thee of koffie?
+24 de aardappel|Vis met [aardappelen]
+25 Een tafel voor twee, alstublieft/Een tafel voor twee, alsjeblieft
+26 Wat raadt u aan?/Wat raad je aan?
+27 Ik wil graag een salade/Ik zou graag een salade willen
+28 De rekening, alstublieft/De rekening, alsjeblieft
+29 Ik ben vegetariër/Ik ben vegetarisch
+30 Eet smakelijk!/Smakelijk eten!
+S Het avondeten
+s Ana en Leo zijn in een restaurant.
+s De ober heeft het menu.
+s Ana wil een salade en water.
+s Leo bestelt vis met aardappelen.
+s Het toetje is een ijsje voor twee.
+# 7
+T «Necesitar» se parte en dos: «Ik heb hulp nodig» = necesito ayuda.
+1 de winkel|De winkel is klein
+2 het geld|Ik heb geen geld
+3 de prijs|De prijs is goed
+4 kopen|Ik [koop] brood
+5 verkopen|Zij verkopen hier fruit
+6 duur|Het is heel duur
+7 goedkoop|Het brood is goedkoop
+8 kosten|Het [kost] tien euro
+9 open|De winkel is open
+10 gesloten/dicht|Het restaurant is gesloten
+11 de markt|De markt is groot
+12 de supermarkt|De supermarkt is open
+13 de tas/het tasje|Ik heb een tas nodig
+14 de kaart/de pinpas|Ik betaal met de kaart
+15 het contant geld|Ik heb geen contant geld
+16 nodig hebben|Ik heb hulp [nodig]
+17 zoeken|Ik [zoek] een supermarkt
+18 het ding|Ik koop veel [dingen]
+19 iets|Ik wil iets kouds
+20 niets/niks|Ik wil niets
+21 alles|Alles is hier goedkoop
+22 nog een/een ander|Ik wil nog een koffie
+23 te|Het is te duur
+24 het boek|Ik koop een boek
+25 Hoeveel kost het?/Wat kost het?/Hoeveel kost dit?
+26 Het is te duur/Dat is te duur
+27 Ik kijk alleen maar/Ik kijk even rond/Ik kijk alleen
+28 Ik neem het/Ik neem hem
+29 Kan ik met de kaart betalen?/Kan ik pinnen?/Kan ik met kaart betalen?
+30 Heeft u iets goedkopers?/Hebt u iets goedkopers?
+S Op de markt
+s Vandaag koopt Ana op de markt.
+s Zij heeft fruit en kaas nodig.
+s De kaas is duur, maar heel lekker.
+s Zij betaalt met de kaart.
+s Leo zoekt een goedkoop boek.
+# 8
+T Se dice cómo está colocado: «het boek ligt» (tumbado), «de fles staat» (de pie), «hij zit» (sentado).
+1 de straat|De straat is lang
+2 links|Het hotel is links
+3 rechts|De winkel is rechts
+4 rechtdoor|Ga rechtdoor
+5 dichtbij|De bank is dichtbij
+6 ver|De markt is ver
+7 waar|Waar is het hotel?
+8 daar|Het restaurant is daar
+9 de bank|De bank is gesloten
+10 het ziekenhuis|Het ziekenhuis is ver
+11 de school|De school is dichtbij
+12 het park|Het park is mooi
+13 het plein|Het plein is oud
+14 de kerk|De kerk is heel oud
+15 het museum|Het museum is open
+16 het toilet/de wc|Waar is het toilet?
+17 de kaart/de plattegrond|Ik heb een kaart nodig
+18 gaan|Ik [ga] naar het park
+19 komen|Zij [komt] van school
+20 tussen|Het is tussen de bank en de winkel
+21 voor|Ik sta voor de kerk
+22 achter|Het park is achter het museum
+23 lang|Het is een [lange] straat
+24 de brug|De brug is lang
+25 Waar is het toilet?/Waar is de wc?
+26 Ik ben verdwaald/Ik ben de weg kwijt
+27 Is het ver?
+28 Het is rechts/Het is aan de rechterkant
+29 Hoe kom ik bij het museum?
+30 Kunt u mij helpen?/Kun je me helpen?/Kunt u me helpen?
+S Waar is het museum?
+s Leo zoekt het museum.
+s Hij heeft een kaart, maar hij is verdwaald.
+s Een vrouw praat met hem.
+s Het museum is dichtbij, achter de kerk.
+s Vandaag is het museum gesloten.
+# 9
+T «Met» para el transporte: «met de trein», «met de fiets». Y la bici, «de fiets», manda en los Países Bajos.
+1 de trein|De trein is snel
+2 de bus|De bus is hier
+3 de auto|Ik heb een oude auto
+4 het vliegtuig|Het vliegtuig is groot
+5 de fiets|Ik ga met de fiets
+6 de taxi|Ik heb een taxi nodig
+7 de metro|De metro is dichtbij
+8 de boot/het schip|De boot is langzaam
+9 het station|Het station is ver
+10 het vliegveld/de luchthaven|Ik ga naar het vliegveld
+11 het kaartje/het ticket|Ik koop een kaartje
+12 de halte|De halte is dichtbij
+13 snel|De auto is snel
+14 langzaam|De bus is langzaam
+15 de reis|De reis is lang
+16 reizen|Ik [reis] met mijn familie
+17 de koffer|Mijn koffer is klein
+18 het paspoort|Ik heb mijn paspoort nodig
+19 nemen|Ik [neem] de bus
+20 wachten op/wachten|Ik [wacht op] de trein
+21 aankomen|De trein [komt] vandaag aan|Se separa: «de trein komt aan».
+22 vertrekken|De trein [vertrekt] nu
+23 nu|Nu ben ik op het station
+24 te laat/laat|De trein komt te laat
+25 Een kaartje, alstublieft/Een kaartje, alsjeblieft
+26 Hoe laat vertrekt de trein?
+27 Naar het vliegveld, alstublieft/Naar de luchthaven, alstublieft
+28 Waar is de halte?
+29 Stop hier, alstublieft/Stopt u hier, alstublieft
+30 Goede reis!
+S Leo's trein
+s Leo reist vandaag.
+s Hij heeft een kleine koffer en zijn paspoort.
+s Hij wacht op de trein op het station.
+s De trein komt te laat.
+s Nu neemt Leo een taxi.
+# 10
+T Como en alemán, «half drie» son las dos y media: media para las tres.
+1 de dag|Het is een goede dag
+2 de nacht|De nacht is lang
+3 de ochtend/de morgen|Ik drink koffie in de ochtend
+4 de middag|In de middag ga ik naar het park
+5 het uur|Ik wacht een uur
+6 de minuut|Nog vijf [minuten]
+7 de week|De week heeft zeven dagen
+8 de maand|Ik woon hier een maand
+9 morgen|Morgen ga ik naar school
+10 gisteren|Gisteren was het maandag
+11 maandag|Vandaag is het maandag
+12 dinsdag|Morgen is het dinsdag
+13 woensdag|Op woensdag ga ik naar de markt
+14 donderdag|Op donderdag is het gesloten
+15 vrijdag|Vandaag is het vrijdag
+16 zaterdag|Op zaterdag reizen wij
+17 zondag|Op zondag is het gesloten
+18 wanneer|Wanneer komt de trein aan?
+19 altijd|Ik drink altijd koffie
+20 nooit|Ik drink nooit wijn
+21 vroeg|Het is heel vroeg
+22 daarna/later|Daarna ga ik naar huis
+23 vroeger/eerst|Vroeger woonde ik hier
+24 het weekend|In het weekend ga ik naar het park
+25 Hoe laat is het?
+26 Het is drie uur
+27 Tot morgen
+28 Tot straks/Tot later/Tot zo
+29 Welke dag is het vandaag?
+30 Hoe laat gaat het open?/Hoe laat gaat u open?
+S Het weekend
+s Vandaag is het vrijdag.
+s Morgen gaat Ana vroeg naar de markt.
+s In de middag gaat zij met Leo naar het park.
+s Op zondag zijn de winkels gesloten.
+s Ana eet altijd met haar familie.
+# 11
+T Hay dos artículos: «de» (la mayoría) y «het» (neutro). Los diminutivos en -je son siempre «het»: «het huisje».
+1 de kamer|De kamer is groot
+2 de keuken|Mijn moeder is in de keuken
+3 de slaapkamer|De slaapkamer is klein
+4 het bed|Het bed is nieuw
+5 de stoel|De stoel is oud
+6 de deur|De deur is open
+7 het raam|Het raam is dicht
+8 de sleutel|Ik zoek mijn sleutel
+9 het appartement/de flat|Ik woon in een appartement
+10 de tuin|De kat is in de tuin
+11 de douche|De douche is koud
+12 het licht|Het licht is goed hier
+13 de vloer|De hond ligt op de vloer
+14 de muur|De muur is wit
+15 de televisie/de tv|De televisie is groot
+16 de computer|Mijn computer is nieuw
+17 openen/opendoen|Ik [open] de deur
+18 sluiten/dichtdoen|Ik [sluit] het raam
+19 op|Het boek ligt op de tafel
+20 onder|De kat ligt onder het bed
+21 schoon|De keuken is schoon
+22 vies/vuil|De vloer is vies
+23 de foto|De foto is van mijn familie
+24 de bank/de sofa|De hond ligt op de bank|«Bank» es sofá y también banco.
+25 Ik ben thuis
+26 Waar zijn mijn sleutels?
+27 Doe het raam open, alsjeblieft/Open het raam, alsjeblieft
+28 Kom binnen, alsjeblieft/Komt u binnen, alstublieft/Kom binnen
+29 Ik woon alleen
+30 Welkom!
+S Leo's sleutels
+s Leo zoekt zijn sleutels.
+s Ze liggen niet op de tafel.
+s Ze liggen niet in de keuken.
+s De kat ligt onder het bed.
+s De sleutels liggen daar ook!
+# 12
+T Verbos separables: «opstaan» → «Ik sta om zeven uur op». El prefijo se va al final.
+1 wakker worden|Ik [word] vroeg wakker
+2 opstaan|Ik [sta] om zeven uur op
+3 slapen|De baby [slaapt]
+4 werken|Ik [werk] in een ziekenhuis
+5 studeren/leren|Ik [studeer] Engels
+6 doen/maken|Wat [doe] je vandaag?
+7 koken|Mijn vader [kookt] goed
+8 lezen|Ik [lees] een boek
+9 schrijven|Ik [schrijf] een brief
+10 luisteren naar/luisteren|Ik [luister naar] muziek
+11 kijken/bekijken|Ik [kijk] televisie
+12 wassen|Ik [was] de auto
+13 beginnen|De school [begint] om acht uur
+14 eindigen/aflopen|De film [eindigt] laat
+15 het werk|Ik ga naar het werk
+16 elke/iedere|Ik studeer elke dag
+17 vaak|Ik eet vaak vis
+18 soms|Soms drink ik wijn
+19 moe|Vandaag ben ik moe
+20 de kleren/de kleding|Ik was de kleren
+21 de muziek|De muziek is goed
+22 de brief|De brief is voor jou
+23 de film|De film is lang
+24 normaal/meestal|Normaal eet ik thuis
+25 Ik sta om zeven uur op
+26 Wat doe je vandaag?/Wat ga je vandaag doen?
+27 Ik ben moe
+28 Ik ga naar het werk/Ik ga werken
+29 Ik moet gaan/Ik moet weg
+30 Slaap lekker/Slaap goed
+S Een dag van Ana
+s Ana staat om zeven uur op.
+s Zij drinkt koffie en leest een beetje.
+s Daarna gaat zij met de fiets naar het werk.
+s In de middag studeert zij talen.
+s In de avond is zij moe en slaapt zij goed.
+# 13
+T Delante del nombre el adjetivo suele añadir -e: «de rode jurk». Con «een» + palabra «het», no: «een rood boek».
+1 rood|De auto is rood
+2 blauw|De deur is blauw
+3 groen|Het park is groen
+4 geel|De bus is geel
+5 zwart|De kat is zwart
+6 wit|Het huis is wit
+7 bruin|De hond is bruin
+8 grijs|De muur is grijs
+9 de kleur|Het is een mooie kleur
+10 het overhemd|Het overhemd is wit
+11 het T-shirt|Het T-shirt is goedkoop
+12 de broek|De broek is lang
+13 de schoen|De schoen is zwart
+14 de jurk|De jurk is rood
+15 de rok|De rok is groen
+16 de jas|De jas is duur
+17 de hoed|De hoed is oud
+18 dragen|Zij [draagt] een rode jurk
+19 de maat|Welke maat is het?
+20 kort|De rok is kort
+21 de bril|Ik zoek mijn bril
+22 het horloge/de klok|Het horloge is duur
+23 de handtas/de tas|De handtas is bruin
+24 wat|Wat is dit?
+25 Kan ik het passen?/Mag ik het passen?/Mag ik hem passen?
+26 Heeft u het in het zwart?/Hebt u het in het zwart?
+27 Het is te groot
+28 Welke kleur is het?/Welke kleur heeft het?
+29 Het staat je goed/Het staat u goed
+30 Mijn favoriete kleur is blauw/Mijn lievelingskleur is blauw
+S De jurk
+s Ana zoekt een jurk.
+s De rode jurk is mooi, maar heel duur.
+s De groene jurk is te kort.
+s De blauwe is goedkoop en mooi.
+s Ana koopt de blauwe jurk.
+# 14
+T «Ik heb het koud» = tengo frío (literalmente, lo tengo frío). El tiempo: «het is koud».
+1 de zon|De zon is heet
+2 de regen|De regen is koud
+3 de sneeuw|De sneeuw is wit
+4 de wind|De wind is sterk
+5 de wolk|De wolk is grijs
+6 de hemel/de lucht|De hemel is blauw
+7 de zomer|De zomer is heet
+8 de winter|De winter is koud
+9 de lente/het voorjaar|De lente is mooi
+10 de herfst/het najaar|De herfst komt snel
+11 de paraplu|Ik heb een paraplu nodig
+12 sterk/hard|De regen is [hard]
+13 de zee|De zee is blauw
+14 het strand|Het strand is dichtbij
+15 de berg|De berg is hoog
+16 de rivier|De rivier is lang
+17 de boom|De boom is oud
+18 de bloem|De bloem is geel
+19 snel/binnenkort|De trein komt snel
+20 misschien|Misschien morgen
+21 als/wanneer|Ik lees als ik tijd heb
+22 de tijd|Ik heb geen tijd
+23 omdat/want|Ik drink water omdat ik dorst heb
+24 het dier|De kat is een dier
+25 Het is heet vandaag/Het is warm vandaag/Vandaag is het warm
+26 Het is koud
+27 Het regent
+28 Wat voor weer is het?/Hoe is het weer?
+29 Het is mooi weer/Het is lekker weer
+30 Ik heb het koud
+S Op het strand
+s Het is zomer en het is heet.
+s Ana en Leo gaan naar het strand.
+s De zee is blauw en de hemel ook.
+s In de middag komt er een grijze wolk.
+s Ana heeft een paraplu, maar Leo niet.
+# 15
+T «Graag» convierte un verbo en «me gusta»: «Ik zwem graag» = me gusta nadar.
+1 het spel|Het spel is makkelijk
+2 spelen|De kinderen spelen in het park
+3 het voetbal|Ik speel voetbal
+4 de sport|Voetbal is een sport
+5 zwemmen|Ik [zwem] in de zee
+6 rennen/hardlopen|Ik [ren] elke ochtend
+7 lopen/wandelen|Wij lopen in het park
+8 dansen|Zij [danst] goed
+9 zingen|Mijn zus [zingt]
+10 de bioscoop|Wij gaan naar de bioscoop
+11 het feest|Het feest is vandaag
+12 leuk/grappig|Het spel is leuk
+13 saai|De film is saai
+14 interessant|Het boek is interessant
+15 leuk vinden/houden van|Ik [hou van] muziek
+16 liever hebben/verkiezen|Ik [heb liever] thee
+17 kunnen|Ik [kan] zwemmen
+18 de gitaar|De gitaar is oud
+19 het liedje/het lied|Het liedje is mooi
+20 samen|Wij eten samen
+21 alleen|Ik reis alleen
+22 makkelijk/gemakkelijk|Het spel is makkelijk
+23 moeilijk|Het boek is moeilijk
+24 gelukkig/blij|De jongen is gelukkig
+25 Wat doe je graag?/Wat vind je leuk om te doen?
+26 Ik reis graag/Ik hou van reizen
+27 Wil je naar de bioscoop gaan?/Wil je naar de bioscoop?
+28 Wat een goed idee!/Goed idee!
+29 Laten we gaan!/We gaan!
+30 Het spijt me, ik kan niet/Sorry, ik kan niet
+S Het feest
+s Vandaag is er een feest bij Leo thuis.
+s De muziek is goed en Ana danst.
+s Leo zingt liever.
+s Hij zingt een oud en grappig liedje.
+s Iedereen is gelukkig.
+# 16
+T «Het doet het niet» = no funciona. También: «De douche werkt niet».
+1 het hotel|Het hotel is dichtbij
+2 de reservering|Ik heb een reservering
+3 de receptie|De receptie is open
+4 de gast|De gast is moe
+5 de lift|De lift is langzaam
+6 de trap|De trap is lang
+7 de verdieping/de etage|De kamer is op de tweede verdieping
+8 de handdoek|Ik heb een handdoek nodig
+9 de zeep|Er is geen zeep
+10 de deken|De deken is schoon
+11 het wachtwoord|Het wachtwoord is lang
+12 het probleem|Ik heb een probleem
+13 werken/functioneren|De douche [werkt] niet
+14 blijven|Ik [blijf] drie nachten
+15 laten/achterlaten|Ik [laat] de koffer hier
+16 eerste|Het is de eerste dag
+17 tweede|Het is de tweede dag
+18 laatste|Het is de laatste trein
+19 rustig/stil|De kamer is rustig
+20 lawaaierig/luidruchtig|De straat is lawaaierig
+21 gratis|Het ontbijt is gratis
+22 inbegrepen|Het ontbijt is inbegrepen
+23 het uitzicht|Het uitzicht is mooi
+24 kapot|De lift is kapot
+25 Ik heb een reservering/Ik heb gereserveerd
+26 Heeft u een kamer vrij?/Heeft u een vrije kamer?/Hebt u een kamer vrij?
+27 Voor twee nachten
+28 Is het ontbijt inbegrepen?/Is ontbijt inbegrepen?
+29 Wat is het wifi-wachtwoord?/Wat is het wachtwoord van de wifi?
+30 De douche werkt niet/De douche doet het niet
+S Een rustig hotel
+s Ana komt in de avond aan bij het hotel.
+s Zij heeft een reservering voor twee nachten.
+s De lift is kapot en de koffer is groot.
+s De kamer is klein, maar rustig.
+s Het uitzicht is heel mooi.
+# 17
+T Dolores: parte del cuerpo + «-pijn»: «hoofdpijn», «keelpijn», «rugpijn». «Ik heb hoofdpijn».
+1 het lichaam|Het lichaam heeft water nodig
+2 het hoofd|Zijn hoofd is groot
+3 het oog|De kat heeft een blauw oog
+4 het oor|De hond heeft een wit oor
+5 de neus|Haar neus is klein
+6 de mond|Open je mond
+7 de tand|De baby heeft een tand
+8 de hand|Mijn hand is koud
+9 de voet|Zijn voet is groot
+10 het been|Mijn been is moe
+11 de arm|Zijn arm is sterk
+12 de rug|Zijn rug is sterk
+13 de maag/de buik|Mijn maag is van streek
+14 het hart|Zij heeft een goed hart
+15 het haar|Haar haar is lang
+16 de dokter/de arts|Ik heb een dokter nodig
+17 de apotheek|De apotheek is open
+18 het medicijn/het geneesmiddel|Het medicijn is duur
+19 ziek|De jongen is ziek
+20 de pijn|De pijn is sterk
+21 de koorts|Ik heb koorts
+22 de hulp|Ik heb hulp nodig
+23 gezond|Fruit is gezond
+24 innemen/nemen|Ik [neem] het medicijn elke dag
+25 Ik heb hoofdpijn/Mijn hoofd doet pijn
+26 Ik voel me niet goed/Ik voel me niet lekker
+27 Ik heb een dokter nodig/Ik heb een arts nodig
+28 Waar is een apotheek?/Waar is er een apotheek?
+29 Ik ben allergisch voor eieren
+30 Beterschap!
+S Leo is ziek
+s Vandaag gaat Leo niet naar het werk.
+s Hij is ziek en heeft koorts.
+s Ana gaat naar de apotheek.
+s Zij koopt een medicijn en maakt een warme soep.
+s In de avond gaat het beter met Leo.
+# 18
+T Las profesiones van sin artículo: «Ik ben leraar». «Kennen» es conocer; «weten», saber.
+1 de leraar/de docent|De leraar is aardig
+2 de les/de klas|De les begint nu
+3 het kantoor|Het kantoor is dichtbij
+4 het bedrijf|Het bedrijf is groot
+5 de baas|Mijn baas is jong
+6 de collega|Mijn collega is aardig
+7 de vergadering|De vergadering is lang
+8 de vraag|Ik heb een vraag
+9 het antwoord|Het antwoord is makkelijk
+10 het woord|Het is een moeilijk woord
+11 de zin|De zin is kort
+12 het papier|Het papier is wit
+13 de pen|Ik heb een pen nodig
+14 het examen|Het examen is morgen
+15 leren|Ik [leer] een taal
+16 begrijpen/snappen|Ik [begrijp] de vraag
+17 weten|Ik [weet] het niet
+18 vragen|Ik [vraag] het aan de leraar
+19 antwoorden|Zij [antwoordt] snel
+20 helpen|Ik [help] mijn moeder
+21 aardig|Mijn baas is aardig
+22 belangrijk|De vergadering is belangrijk
+23 druk/bezig|Vandaag heb ik het druk
+24 de fout|Er is hier een fout
+25 Wat voor werk doe je?/Wat doe je voor werk?/Wat voor werk doet u?
+26 Ik ben leraar/Ik ben lerares/Ik ben docent
+27 Ik heb een vraag
+28 Wat betekent dit woord?
+29 Hoe zeg je «bedankt»?
+30 Ik weet het niet/Dat weet ik niet
+S Het examen
+s Morgen heeft Ana een belangrijk examen.
+s Zij studeert thuis en is moe.
+s Zij begrijpt een woord niet.
+s Zij vraagt het aan Leo, maar hij weet het niet.
+s De leraar is aardig en helpt Ana.
+# 19
+T «Mensen» es plural: «De mensen zijn aardig» = la gente es simpática.
+1 de mensen|De mensen zijn hier aardig
+2 de buurman/de buur|Mijn buurman is luidruchtig
+3 knap|Jouw broer is knap
+4 lelijk|De hond is lelijk, maar lief
+5 slank/dun|De kat is slank
+6 verdrietig/triest|Het meisje is verdrietig
+7 boos|Mijn baas is boos
+8 vriendelijk|De buurvrouw is vriendelijk
+9 slim/intelligent|Zij is een slim meisje
+10 verlegen|De jongen is verlegen
+11 rijk|De man is rijk
+12 arm|De familie is arm
+13 dezelfde/hetzelfde|Wij wonen in dezelfde straat
+14 anders/verschillend|Mijn broer is anders
+15 kennen|Ik [ken] jouw zus
+16 ontmoeten/afspreken met|Ik [ontmoet] vandaag mijn vrienden
+17 lachen|De baby [lacht]
+18 huilen|De jongen [huilt]
+19 denken|Ik [denk] aan jou
+20 geloven|Ik [geloof] mijn vriend
+21 het leven|Het leven is mooi
+22 de leeftijd|Wij hebben dezelfde leeftijd
+23 veel|Ik heb veel vrienden
+24 sommige/enkele|Sommige winkels zijn open
+25 Hoe is hij?/Wat is hij voor iemand?
+26 Hij is heel aardig/Hij is erg aardig/Zij is heel aardig
+27 Gaat het?/Gaat het goed met je?/Is alles goed?
+28 Maak je geen zorgen/Maakt u zich geen zorgen/Geen zorgen
+29 Gefeliciteerd!
+30 Gefeliciteerd met je verjaardag!/Fijne verjaardag!
+S De nieuwe buurman
+s Ana heeft een nieuwe buurman.
+s Hij is lang, jong en een beetje verlegen.
+s Hij heeft een lelijke, maar heel lieve hond.
+s Vandaag praat Ana met hem.
+s Zij hebben dezelfde leeftijd en lachen veel.
+# 20
+T El plan se dice con «gaan» + infinitivo: «Ik ga mijn ouders bezoeken» = voy a visitar a mis padres.
+1 het plan|Ik heb een plan
+2 het idee|Het is een goed idee
+3 bellen|Ik [bel] mijn moeder
+4 het bericht|Ik schrijf een bericht
+5 uitnodigen|Ik [nodig] mijn vrienden uit
+6 bezoeken|Wij bezoeken het museum
+7 meebrengen/brengen|Ik [breng] het toetje mee
+8 geven|Ik [geef] hem een boek
+9 krijgen/ontvangen|Ik [krijg] een brief
+10 het cadeau|Het cadeau is voor jou
+11 de verjaardag|Vandaag is het mijn verjaardag
+12 vrij|Morgen ben ik vrij
+13 klaar|Het avondeten is klaar
+14 moeten|Ik [moet] vandaag studeren
+15 vergeten|Ik [vergeet] vaak mijn sleutels
+16 zich herinneren/onthouden|Ik [herinner me] jouw naam
+17 het concert|Het concert begint om acht uur
+18 het kaartje/het ticket|Ik heb twee [kaartjes]
+19 volgende week|Volgende week reis ik
+20 vanavond|Vanavond gaan wij naar de bioscoop
+21 al|Ik ben al hier
+22 nog/nog steeds|Ik ben nog thuis
+23 slechts/maar/alleen|Ik heb slechts vijf minuten
+24 bijna|Ik ben bijna klaar
+25 Ben je morgen vrij?/Heb je morgen tijd?
+26 Hoe laat spreken we af?/Hoe laat zien we elkaar?
+27 Bel me/Bel mij
+28 Tot acht uur/We zien elkaar om acht uur/Ik zie je om acht uur
+29 Ik ga mijn ouders bezoeken/Ik ga bij mijn ouders op bezoek
+30 Ik ben te laat, sorry/Sorry, ik ben te laat/Ik kom te laat, sorry
+S Leo's verjaardag
+s Morgen is het Leo's verjaardag.
+s Ana heeft een plan en belt zijn vrienden.
+s Zij heeft twee kaartjes voor een concert.
+s Leo krijgt het cadeau en is heel blij.
+s Het concert begint om acht uur, maar Leo komt te laat.
+# S
+1 Hallo/Hoi/Dag
+2 Tot ziens/Dag/Doei
+3 Ja
+4 Nee
+5 Alstublieft/Alsjeblieft
+6 Dank u wel/Bedankt/Dank je wel
+7 Graag gedaan/Geen dank
+8 Pardon/Sorry/Excuseer
+9 Ik spreek deze taal niet goed
+10 Spreekt u Engels?
+11 Spreekt u Spaans?
+12 Ik begrijp er niets van/Ik begrijp niets
+13 Kunt u langzamer praten?/Kunt u langzamer spreken?
+14 Kunt u het opschrijven?/Kunt u dat opschrijven?
+15 Kunt u dat herhalen, alstublieft?/Kunt u het herhalen, alstublieft?
+16 Wat is dit?/Wat is dat?
+17 Het is goed/Prima/Oké
+18 Geen probleem
+19 Waar is het station?
+20 Waar is het hotel?
+21 Waar is het vliegveld?/Waar is de luchthaven?
+22 Waar is een geldautomaat?/Waar is er een geldautomaat?/Waar is een pinautomaat?
+23 Kunt u het mij op de kaart laten zien?/Kunt u het op de kaart aanwijzen?
+24 Naar links/Links
+25 Naar rechts/Rechts
+26 Rechtdoor/Steeds rechtdoor
+27 Is het dichtbij?/Is het in de buurt?
+28 Kan ik lopend gaan?/Kan ik erheen lopen?/Kan ik te voet gaan?
+29 Ik ben verdwaald/Ik ben de weg kwijt
+30 Gaat deze trein naar het centrum?
+31 Hoeveel kost het kaartje?/Wat kost het kaartje?
+32 Een retourtje/Een retour/Een retourticket
+33 Van welk spoor vertrekt hij?/Van welk perron vertrekt hij?
+34 Wat is de volgende halte?
+35 Breng me naar dit adres/Naar dit adres, alstublieft
+36 Kunt u een taxi bellen?
+37 Ik wil een auto huren/Ik wil graag een auto huren
+38 Ik heb de trein gemist
+39 Een tafel voor twee
+40 Heeft u een menu in het Engels?/Heeft u een Engelse menukaart?
+41 Ik wil dit/Ik wil dit graag
+42 Een water, alstublieft/Een water, alsjeblieft
+43 Een bier, alstublieft/Een biertje, alsjeblieft
+44 Een koffie verkeerd, alstublieft/Een koffie met melk, alstublieft
+45 Zonder vlees, alstublieft
+46 Zitten er noten in?
+47 Ik ben allergisch
+48 Is het pittig?/Is het heet?
+49 Het is heerlijk/Het is verrukkelijk
+50 Waar kan ik goed eten?/Waar kan je lekker eten?
+51 De rekening
+52 Om mee te nemen
+53 Wat is de prijs?/Wat kost het?
+54 Accepteert u kaarten?/Kan ik pinnen?
+55 Ik heb alleen contant geld
+56 Het is heel duur/Het is erg duur
+57 Heeft u een grotere maat?
+58 Heeft u een kleinere maat?
+59 Ik wil dit kopen/Ik wil dit graag kopen
+60 Mag ik de bon?/Mag ik een bonnetje?/Kan ik een bon krijgen?
+61 Hoe laat sluit u?/Hoe laat gaat u dicht?
+62 Bent u vandaag open?/Is het vandaag open?
+63 Ik wil dit terugbrengen/Ik wil dit ruilen
+64 Ik kijk alleen maar, bedankt/Ik kijk even rond, bedankt
+65 Ik heb een kamer gereserveerd/Ik heb een kamer geboekt
+66 Heeft u kamers vrij?/Heeft u vrije kamers?
+67 Hoeveel kost het per nacht?/Wat kost het per nacht?
+68 Hoe laat is het ontbijt?
+69 Is er wifi?/Heeft u wifi?
+70 Kan ik mijn koffer hier laten?/Mag ik mijn koffer hier laten?
+71 De kamer is vies/De kamer is vuil
+72 Er is geen warm water
+73 De airconditioning werkt niet/De airco doet het niet
+74 Ik ben de sleutel kwijt/Ik heb de sleutel verloren
+75 Hoe laat moet ik uitchecken?/Hoe laat moet ik de kamer verlaten?
+76 Help!
+77 Bel de politie!
+78 Bel een ambulance!
+79 Het is een noodgeval/Dit is een noodgeval
+80 Ik ben beroofd/Ik ben bestolen
+81 Ik ben mijn paspoort kwijt/Ik heb mijn paspoort verloren
+82 Ik ben mijn telefoon kwijt/Ik heb mijn telefoon verloren
+83 Ik ben ziek
+84 Het doet hier pijn/Hier doet het pijn
+85 Ik heb een ziekenhuis nodig/Ik moet naar het ziekenhuis
+86 Ik heb dit medicijn nodig
+87 Pas op!/Kijk uit!
+88 Laat me met rust!
+89 Waar is de ambassade?
+90 Hoe heet u?/Wat is uw naam?
+91 Ik heet Ana/Mijn naam is Ana
+92 Aangenaam kennis met u te maken/Aangenaam kennis te maken/Leuk u te ontmoeten
+93 Ik ben hier op vakantie
+94 Het is mijn eerste keer hier/Ik ben hier voor het eerst
+95 Ik vind dit land heel leuk/Ik hou van dit land/Ik vind dit land heel mooi
+96 Kunt u een foto van mij maken?/Kunt u een foto van me maken?
+97 Wat raadt u mij aan om te bezoeken?/Wat moet ik bezoeken?
+98 Proost!
+99 Veel succes/Veel geluk/Succes
+100 Tot snel!/Tot gauw!

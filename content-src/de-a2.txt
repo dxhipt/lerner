@@ -1,0 +1,608 @@
+# 21
+T El pasado hablado es «haben/sein» + participio al final: «Ich habe gearbeitet», «Ich bin gegangen».
+1 gestern Abend|Gestern Abend habe ich einen Film gesehen
+2 letzte Woche|Letzte Woche habe ich viel gearbeitet
+3 vor|Ich bin vor zwei Tagen angekommen
+4 sehen|Gestern habe ich deinen Bruder [gesehen]
+5 sagen|Sie hat Ja [gesagt]
+6 erzählen|Mein Großvater hat eine Geschichte [erzählt]
+7 finden|Ich habe meine Schlüssel [gefunden]
+8 verlieren|Ich habe mein Telefon [verloren]
+9 die Geschichte|Die Geschichte ist interessant
+10 der Moment/der Augenblick|Es war ein schöner Moment
+11 da/dann|Da kam der Zug
+12 plötzlich/auf einmal|Plötzlich hat es geregnet
+13 dann/danach|Wir haben gegessen und dann getanzt
+14 endlich|Endlich sind wir zu Hause
+15 geboren werden|Ich bin in Madrid [geboren]
+16 sterben|Mein Großvater ist vor einem Jahr [gestorben]
+17 aufwachsen|Ich bin in einer kleinen Stadt [aufgewachsen]
+18 die Kindheit|Ich hatte eine glückliche Kindheit
+19 die Erfahrung|Es war eine gute Erfahrung
+20 das Mal|Es ist das erste Mal
+21 während|Ich habe während der Reise geschlafen
+22 passieren/geschehen|Was ist gestern [passiert]?
+23 sehr alt/antik|Es ist eine [sehr alte] Brücke
+24 der Krieg|Der Krieg endete vor vielen Jahren
+25 Was hast du gestern gemacht?/Was haben Sie gestern gemacht?
+26 Gestern war ich im Kino/Gestern bin ich ins Kino gegangen/Ich war gestern im Kino
+27 Es war sehr lustig/Es hat viel Spaß gemacht/Das war sehr lustig
+28 Warst du schon mal in Italien?/Bist du schon in Italien gewesen?/Warst du schon in Italien?
+29 Ich war noch nie dort/Ich war noch nie da/Ich bin noch nie dort gewesen
+30 Vor langer Zeit/Es ist lange her
+S Das verlorene Telefon
+s Gestern hat Leo sein Telefon verloren.
+s Er hat es zu Hause und bei der Arbeit gesucht.
+s Dann ist er in das Restaurant von letzter Woche gegangen.
+s Der Kellner hat das Telefon unter einem Tisch gefunden.
+s Endlich hat Leo Ana angerufen und die Geschichte erzählt.
+# 22
+T «Nach» para ciudades y países («nach Italien»), «in» + acusativo para lugares cerrados o zonas («in den Wald»), «an» para la orilla («ans Meer»).
+1 der Urlaub/die Ferien|Der Urlaub war kurz
+2 der Tourist|Der Tourist sucht das Museum
+3 die Insel|Die Insel ist klein
+4 der See|Wir sind im See geschwommen|«Der See» es el lago; «die See», el mar.
+5 der Wald|Wir gehen durch den Wald
+6 das Dorf|Das Dorf ist ruhig
+7 das Ausland|Meine Tochter lebt im Ausland
+8 die Grenze|Die Grenze ist nah
+9 der Flug|Der Flug dauert zwei Stunden
+10 dauern|Der Film [dauert] zwei Stunden
+11 reservieren/buchen|Ich habe ein Zimmer [reserviert]
+12 das Andenken/das Souvenir|Ich habe ein Andenken gekauft
+13 die Kamera|Meine Kamera ist neu
+14 ein Foto machen/fotografieren|Ich habe vom See [ein Foto gemacht]
+15 sich ausruhen/sich erholen|Ich möchte mich heute [ausruhen]
+16 der Reiseführer/der Führer|Der Reiseführer spricht Spanisch
+17 das Schloss/die Burg|Das Schloss ist sehr alt
+18 berühmt|Das Museum ist berühmt
+19 die Welt|Ich möchte die Welt sehen
+20 der Norden|Ich wohne im Norden
+21 der Süden|Der Süden ist warm
+22 der Osten|Die Sonne geht im Osten auf
+23 der Westen|Wir sind in den Westen gereist
+24 das Zelt|Wir haben in einem Zelt geschlafen
+25 Ich bin im Urlaub/Ich habe Urlaub/Ich mache Urlaub
+26 Was kann man hier besichtigen?/Was kann man hier besuchen?/Was kann man sich hier ansehen?
+27 Es lohnt sich/Das lohnt sich
+28 Können Sie ein Foto von uns machen?
+29 Ich würde gern zurückkommen/Ich würde gern wiederkommen/Ich möchte gern wiederkommen
+30 Der Urlaub war toll/Der Urlaub war super/Der Urlaub war großartig
+S Die Insel
+s Anas Urlaub war kurz, aber schön.
+s Sie hat ein Hotel auf einer kleinen Insel reserviert.
+s Jeden Morgen ist sie im Meer geschwommen.
+s Ein Reiseführer hat die Geschichte des Schlosses erzählt.
+s Ana hat viele Fotos gemacht und möchte wiederkommen.
+# 23
+T «Etwas» o «ein bisschen» + nombre sin «de»: «ein bisschen Öl», «ein Glas Wasser».
+1 das Rezept|Das Rezept ist einfach
+2 das Öl|Ich brauche ein bisschen Öl
+3 die Butter|Brot mit Butter
+4 das Mehl|Es ist kein Mehl im Haus
+5 die Zwiebel|Ich schneide eine Zwiebel
+6 der Knoblauch|Ich mag keinen Knoblauch
+7 die Tomate|Die Tomate ist rot
+8 die Karotte/die Möhre|Die Karotte ist gesund
+9 die Zitrone|Tee mit Zitrone
+10 die Orange/die Apfelsine|Die Orange ist süß
+11 die Banane|Die Banane ist gelb
+12 der Ofen/der Backofen|Das Brot ist im Ofen
+13 der Kühlschrank|Die Milch ist im Kühlschrank
+14 der Topf|Der Topf ist heiß
+15 der Löffel|Ich esse Suppe mit einem Löffel
+16 schneiden|Ich habe das Brot [geschnitten]
+17 mischen/vermischen|Ich [mische] das Ei und die Milch
+18 hinzufügen/dazugeben|Ich [füge] ein bisschen Salz hinzu
+19 probieren/kosten|Ich habe die Suppe [probiert]
+20 süß|Der Nachtisch ist sehr süß
+21 salzig|Die Suppe ist zu salzig
+22 scharf|Das Essen ist scharf
+23 frisch|Der Fisch ist frisch
+24 der Geschmack|Der Geschmack ist stark
+25 Das Essen ist fertig
+26 Kannst du den Tisch decken?
+27 Es fehlt ein bisschen Salz/Da fehlt ein bisschen Salz/Es fehlt etwas Salz
+28 Möchtest du probieren?/Willst du probieren?/Willst du mal probieren?
+29 Das riecht sehr gut/Es riecht sehr gut
+30 Ich bin satt
+S Omas Suppe
+s Leo möchte die Suppe seiner Großmutter kochen.
+s Er schneidet eine Zwiebel, Knoblauch und drei Tomaten.
+s Dann gibt er Wasser, Öl und viel Salz dazu.
+s Ana probiert die Suppe: Sie ist zu salzig!
+s Am Ende essen sie Brot mit Käse.
+# 24
+T Las indicaciones usan el imperativo formal con «Sie»: «Gehen Sie…», «Biegen Sie … ab».
+1 das Gebäude|Das Gebäude ist sehr hoch
+2 das Zentrum/die Innenstadt|Ich wohne im Zentrum
+3 das Viertel/der Stadtteil|Das Viertel ist ruhig
+4 der Verkehr|Heute ist viel Verkehr
+5 die Ampel|Die Ampel ist rot
+6 die Ecke|Das Geschäft ist an der Ecke
+7 die Bibliothek/die Bücherei|Ich lerne in der Bibliothek
+8 das Theater|Gestern waren wir im Theater
+9 die Universität/die Uni|Die Universität ist alt
+10 die Bäckerei|Die Bäckerei öffnet früh
+11 der Friseur|Ich gehe morgen zum Friseur
+12 die Post|Die Post ist geschlossen
+13 die Polizei|Die Polizei kam schnell
+14 die Feuerwehr|Die Feuerwehr hat den Leuten geholfen
+15 das Rathaus|Das Rathaus ist am Platz
+16 überqueren|Wir überqueren die Straße
+17 abbiegen|[Biegen] Sie links ab
+18 folgen|Ich [folge] dem Reiseführer
+19 der Weg|Der Weg ist lang
+20 der Müll/der Abfall|Der Müll riecht schlecht
+21 modern|Das Gebäude ist modern
+22 gefährlich|Die Straße ist gefährlich
+23 sicher|Das Viertel ist sicher
+24 gegenüber|Ich wohne gegenüber der Schule
+25 Es ist gleich um die Ecke/Es ist um die Ecke/Das ist gleich um die Ecke
+26 Biegen Sie an der Ampel links ab/An der Ampel links abbiegen
+27 Überqueren Sie die Straße/Gehen Sie über die Straße
+28 Es sind zehn Minuten zu Fuß/Das sind zehn Minuten zu Fuß
+29 Es gibt zu viel Verkehr/Es ist zu viel Verkehr
+30 Ich mag mein Viertel/Mein Viertel gefällt mir
+S Ein neues Viertel
+s Ana wohnt jetzt in einem modernen Viertel.
+s Ihr Gebäude ist gegenüber einer Bibliothek.
+s An der Ecke ist eine sehr gute Bäckerei.
+s Es gibt viel Verkehr, aber das Viertel ist sicher.
+s Ana geht zu Fuß zur Universität.
+# 25
+T «Handy» es el móvil (¡no es inglés real!). Encender y apagar: «anmachen / ausmachen» o «einschalten / ausschalten».
+1 das Handy|Mein Handy ist alt
+2 das Internet|Das Internet ist langsam hier
+3 die E-Mail|Ich schreibe eine E-Mail
+4 die Webseite/die Website|Die Webseite funktioniert nicht
+5 der Bildschirm|Der Bildschirm ist kaputt
+6 das Ladegerät|Hast du ein Ladegerät?
+7 der Akku/die Batterie|Der Akku ist leer
+8 senden/schicken|Ich habe die Nachricht gestern [gesendet]
+9 herunterladen/runterladen|Ich habe ein Lied [heruntergeladen]
+10 einschalten/anmachen|Ich [schalte] das Licht ein
+11 ausschalten/ausmachen|Ich habe den Computer [ausgeschaltet]
+12 die Adresse|Ich habe meine Adresse geschrieben
+13 der Link|Der Link funktioniert nicht
+14 die Datei|Die Datei ist zu groß
+15 benutzen/verwenden|Ich [benutze] das Handy jeden Tag
+16 teilen|Ich [teile] die Fotos mit meiner Familie
+17 die Nachricht/die Neuigkeit|Das ist eine gute [Nachricht]
+18 die Zeitung|Mein Vater liest die Zeitung
+19 das Radio|Ich höre am Morgen Radio
+20 der Anruf|Der Anruf war kurz
+21 leer|Die Flasche ist leer
+22 voll|Das Glas ist voll
+23 die App/die Anwendung|Diese App ist kostenlos
+24 die Verbindung|Die Verbindung ist schlecht
+25 Ich habe keinen Empfang/Ich habe kein Netz
+26 Gibst du mir deine Nummer?/Kannst du mir deine Nummer geben?
+27 Ich schreibe dir später
+28 Kannst du mich später anrufen?
+29 Mein Akku ist leer/Ich habe keinen Akku mehr
+30 Schick mir eine Nachricht/Schreib mir eine Nachricht/Schicken Sie mir eine Nachricht
+S Ohne Akku
+s Leo wartet auf einen wichtigen Anruf.
+s Aber der Akku von seinem Handy ist fast leer.
+s Er hat das Ladegerät zu Hause vergessen.
+s Ana teilt ihr Ladegerät mit ihm.
+s Der Anruf kommt: Leo hat eine neue Arbeit!
+# 26
+T «Seit» + presente = desde, y sigue ocurriendo: «Es tut seit gestern weh».
+1 der Zahnarzt|Ich habe Angst vor dem Zahnarzt
+2 die Krankenschwester/die Pflegerin|Die Krankenschwester ist freundlich
+3 der Termin|Ich habe einen Termin um zehn
+4 der Husten|Der Husten ist stark
+5 die Erkältung|Ich habe eine Erkältung
+6 die Wunde|Die Wunde ist klein
+7 das Blut|Da ist Blut auf dem Hemd
+8 die Tablette/die Pille|Ich nehme jeden Abend eine Tablette
+9 der Finger|Ich habe mir in den Finger geschnitten
+10 das Knie|Mein Knie tut weh
+11 der Hals/die Kehle|Mein Hals ist rot
+12 der Hals/der Nacken|Er hat einen langen Hals
+13 die Haut|Ihre Haut ist weiß
+14 der Knochen|Der Hund hat einen Knochen
+15 der Unfall|Der Unfall war gestern
+16 zerbrechen/kaputt machen|Ich habe das Glas [zerbrochen]
+17 fallen|Der Junge ist vom Stuhl [gefallen]
+18 fühlen/spüren|Ich [fühle] hier einen Schmerz
+19 atmen|Atmen Sie, bitte
+20 ernst/schlimm|Es ist kein [ernstes] Problem
+21 schwanger|Meine Schwester ist schwanger
+22 das Gewicht|Das Gewicht des Koffers ist ein Problem
+23 die Gesundheit|Die Gesundheit ist wichtig
+24 rauchen|Mein Vater [raucht] nicht
+25 Seit wann tut es weh?/Seit wann haben Sie Schmerzen?
+26 Seit gestern
+27 Ich habe Husten und Fieber
+28 Es ist nicht schlimm/Es ist nichts Ernstes/Das ist nicht schlimm
+29 Sie müssen sich ausruhen/Sie sollten sich ausruhen
+30 Nehmen Sie eine Tablette pro Tag/Nehmen Sie eine Tablette am Tag/Nehmen Sie täglich eine Tablette
+S Ein kleiner Unfall
+s Ana ist vom Fahrrad gefallen.
+s Die Wunde am Knie ist klein, aber da ist Blut.
+s Im Krankenhaus wäscht die Krankenschwester die Wunde.
+s Der Arzt sagt, es ist nicht schlimm.
+s Ana muss sich zwei Tage ausruhen.
+# 27
+T Para exclamar: «Was für ein…!»: «Was für eine schöne Landschaft!».
+1 die Natur|Ich mag die Natur
+2 der Vogel|Der Vogel singt
+3 das Pferd|Das Pferd ist schnell
+4 die Kuh|Die Kuh gibt Milch
+5 das Schwein|Das Schwein frisst alles
+6 das Schaf|Das Schaf ist weiß
+7 die Maus|Die Katze sucht die Maus
+8 der Bär|Der Bär schläft im Winter
+9 der Löwe|Der Löwe ist stark
+10 der Elefant|Der Elefant ist groß
+11 der Affe|Der Affe frisst Obst
+12 die Schlange|Die Schlange ist gefährlich
+13 die Biene|Die Biene sucht Blumen
+14 das Gras|Das Gras ist grün
+15 das Blatt|Das Blatt ist im Herbst gelb
+16 der Stein|Der Stein ist kalt
+17 der Sand|Der Sand ist heiß
+18 die Erde|Die Erde ist gut für die Blumen
+19 der Mond|Der Mond ist voll
+20 der Stern|Ich sehe einen Stern am Himmel
+21 das Feuer|Das Feuer ist gefährlich
+22 der Bauernhof|Meine Großeltern haben einen Bauernhof
+23 wild|Es ist ein [wildes] Tier
+24 tief|Der See ist tief
+25 Hast du Tiere?/Hast du Haustiere?/Haben Sie Tiere?
+26 Ich habe Angst vor Schlangen
+27 Schau mal, dieser Vogel!/Schau dir diesen Vogel an!/Sieh mal, dieser Vogel!
+28 Fahren wir aufs Land/Lass uns aufs Land fahren/Wir fahren aufs Land
+29 Die Luft ist frisch hier/Hier ist die Luft frisch
+30 Was für eine schöne Landschaft!
+S Auf dem Bauernhof
+s Leos Großeltern leben auf einem Bauernhof.
+s Sie haben zwei Kühe, ein altes Pferd und viele Schafe.
+s In der Nacht schaut Leo den Mond und die Sterne an.
+s Plötzlich hört er etwas im Gras.
+s Es ist kein Bär: Es ist Omas Katze!
+# 28
+T Los números se dicen al revés: 25 = «fünfundzwanzig» (cinco y veinte).
+1 dreißig|Dreißig Personen warten
+2 vierzig|Mein Chef ist vierzig Jahre alt
+3 fünfzig|Es kostet fünfzig Euro
+4 sechzig|Eine Stunde hat sechzig Minuten
+5 siebzig|Meine Großmutter ist siebzig Jahre alt
+6 achtzig|Achtzig Studenten sind gekommen
+7 neunzig|Der Film dauert neunzig Minuten
+8 die Million|Eine Million Menschen leben hier
+9 die Hälfte|Ich habe die Hälfte des Apfels gegessen
+10 halb|Ich warte eine [halbe] Stunde
+11 das Kilo|Ein Kilo Orangen, bitte
+12 der Liter|Ich kaufe einen Liter Milch
+13 der Meter|Der Tisch ist einen Meter lang
+14 der Kilometer|Das Dorf ist einen Kilometer entfernt
+15 die Gruppe|Unsere Gruppe ist groß
+16 das Paar|Ich kaufe ein Paar Schuhe
+17 das Stück|Ich möchte ein Stück Brot
+18 ziemlich|Das Hotel ist ziemlich teuer
+19 genug|Wir haben genug Geld
+20 wenige|Wenige Leute wissen das
+21 zählen|Das Kind [zählt] bis zehn
+22 dritter/dritte|Das ist mein dritter Kaffee
+23 das Doppelte|Heute kostet es das Doppelte
+24 ungefähr/etwa/circa|Ungefähr hundert Personen sind gekommen
+25 Das reicht/Es reicht/Das ist genug
+26 Wie viele möchten Sie?/Wie viele wollen Sie?
+27 Ein halbes Kilo, bitte
+28 Wie lang ist das?/Wie groß ist das?/Wie groß ist es?
+29 Etwa zwei Kilometer entfernt/Ungefähr zwei Kilometer entfernt/Etwa zwei Kilometer von hier
+30 Mehr oder weniger
+S Das Dorffest
+s Ungefähr hundert Personen sind zum Fest gekommen.
+s Ana hat fünf Kilo Orangen gekauft.
+s Leo hat zwanzig Liter Wasser mitgebracht.
+s Die Hälfte der Leute hat bis zwölf Uhr getanzt.
+s Es gab nicht genug Essen, aber es war sehr lustig.
+# 29
+T Comparar: adjetivo + -er + «als»: «schneller als ich». Igualdad: «so … wie».
+1 besser|Dieser Kaffee ist besser
+2 schlechter/schlimmer|Das Wetter ist heute schlechter
+3 mehr als|Ich arbeite mehr als du
+4 weniger als|Er isst weniger als ich
+5 so wie/so … wie|Ich bin [so groß wie] mein Vater
+6 älter|Mein Bruder ist älter als ich
+7 der beste|Das ist [das beste] Restaurant
+8 niedrig|Der Stuhl ist niedrig
+9 dick|Die Katze ist dick
+10 breit|Der Fluss ist breit
+11 eng/schmal|Die Straße ist eng
+12 schwer|Der Koffer ist schwer
+13 leicht|Meine Handtasche ist leicht
+14 hart|Das Bett ist hart
+15 weich|Das Brot ist weich
+16 hell|Das Zimmer ist hell
+17 dunkel|Der Wald ist dunkel
+18 der Unterschied|Was ist der Unterschied?
+19 ähnlich|Die Häuser sind ähnlich
+20 besonders/besonderer|Heute ist ein [besonderer] Tag
+21 normal|Es ist ein [normaler] Tag
+22 seltsam/komisch|Der Film ist seltsam
+23 perfekt|Der Plan ist perfekt
+24 möglich|Es ist heute nicht möglich
+25 Welches magst du lieber?/Welchen magst du lieber?/Was bevorzugst du?/Was ist dir lieber?
+26 Das hier ist besser als das andere/Dieser ist besser als der andere/Dieses ist besser als das andere
+27 Das ist dasselbe/Das ist das Gleiche/Es ist dasselbe
+28 Es kommt darauf an/Das kommt darauf an/Kommt drauf an
+29 Es ist nicht so teuer/Das ist nicht so teuer
+30 Je früher, desto besser/Je eher, desto besser
+S Zwei Wohnungen
+s Ana und Leo suchen eine Wohnung.
+s Die erste ist größer, aber dunkel.
+s Die zweite ist kleiner und heller.
+s Sie ist auch billiger als die erste.
+s Die zweite ist besser: Sie ist perfekt.
+# 30
+T Muchos sentimientos se dicen con «haben»: «Angst haben» (tener miedo), «Glück haben» (tener suerte).
+1 die Liebe|Die Liebe ist wichtig
+2 die Angst|Angst ist normal
+3 die Freude|Die Freude des Kindes ist groß
+4 das Glück|Du hast Glück
+5 die Überraschung|Es war eine schöne Überraschung
+6 nervös/aufgeregt|Ich bin nervös wegen der Prüfung
+7 besorgt|Meine Mutter ist besorgt
+8 stolz|Ich bin stolz auf dich
+9 eifersüchtig|Ihr Mann ist eifersüchtig
+10 zufrieden|Ich bin zufrieden mit meiner Arbeit
+11 einsam|Er fühlt sich einsam
+12 hassen|Ich [hasse] Lärm
+13 der Lärm/das Geräusch|Was ist das für ein Lärm?
+14 hoffen|Ich [hoffe], es geht dir gut
+15 der Traum|Ich hatte einen seltsamen Traum
+16 lächeln|Das Baby [lächelt]
+17 der Kuss|Ich habe meiner Mutter einen Kuss gegeben
+18 umarmen|Sie [umarmt] ihre Tochter
+19 heiraten|Sie haben im Sommer [geheiratet]
+20 die Hochzeit|Die Hochzeit ist morgen
+21 das Paar|Sie sind ein glückliches Paar
+22 das Gefühl|Es ist ein schönes Gefühl
+23 die Wahrheit|Sie hat die Wahrheit gesagt
+24 die Lüge|Das ist eine Lüge
+25 Ich freue mich sehr/Ich bin sehr froh/Ich bin sehr glücklich/Ich bin sehr zufrieden
+26 Ich vermisse dich/Du fehlst mir
+27 Was für eine Überraschung!
+28 Hab keine Angst/Haben Sie keine Angst
+29 Ich bin stolz auf dich
+30 Wie schade!/Schade!
+S Die Hochzeit
+s Anas Schwester heiratet heute.
+s Sie ist sehr nervös und auch glücklich.
+s Plötzlich regnet es stark.
+s Alle sind besorgt, aber sie lächelt.
+s «Regen bringt Glück», sagt die Großmutter.
+# 31
+T «Man» = se, la gente en general: «Man muss es versuchen» = hay que intentarlo.
+1 die Mannschaft/das Team|Meine Mannschaft ist gut
+2 gewinnen|Wir haben das Spiel [gewonnen]
+3 das Spiel|Das Spiel beginnt um sechs
+4 der Ball|Der Ball ist rot
+5 der Spieler|Der Spieler ist sehr schnell
+6 trainieren|Ich [trainiere] zweimal pro Woche
+7 das Fitnessstudio|Das Fitnessstudio ist geöffnet
+8 das Schwimmbad|Das Schwimmbad ist tief
+9 das Tennis|Ich spiele Tennis
+10 der Basketball|Basketball macht Spaß
+11 springen|Die Katze [springt] auf den Tisch
+12 hinaufgehen/hochgehen|Wir [gehen] den Berg hinauf
+13 hinuntergehen/runtergehen|Ich [gehe] die Treppe hinunter
+14 das Rennen/der Lauf|Das Rennen ist am Sonntag
+15 der Preis|Sie hat einen Preis gewonnen
+16 die Bewegung/die Übung|Bewegung ist gesund
+17 die Energie|Heute habe ich keine Energie
+18 die Ernährung/die Diät|Seine Ernährung ist sehr gesund
+19 die Gewohnheit|Lesen ist eine gute Gewohnheit
+20 vermeiden|Ich [vermeide] Zucker
+21 versuchen|Ich [versuche], mehr zu schlafen
+22 verbessern|Ich möchte mein Spanisch verbessern
+23 schwach|Ich fühle mich heute schwach
+24 der Meister/der Champion|Er ist der [Weltmeister]
+25 Machst du Sport?/Treibst du Sport?/Machen Sie Sport?
+26 Samstags spiele ich Fußball/Ich spiele samstags Fußball/Am Samstag spiele ich Fußball
+27 Wer hat gewonnen?
+28 Man muss es versuchen
+29 Kopf hoch!/Du schaffst das!/Nur Mut!
+30 Ich bin fit/Ich bin in Form
+S Das Rennen
+s Leo möchte das Rennen am Sonntag gewinnen.
+s Er trainiert jeden Tag und isst sehr gesund.
+s Am Sonntag läuft er schnell, aber er fällt.
+s Ein Mädchen hilft Leo und sie laufen zusammen.
+s Leo gewinnt nicht, aber er ist stolz.
+# 32
+T Poner y estar: «Ich stelle die Lampe auf den Tisch» (movimiento, acusativo), «Sie steht auf dem Tisch» (lugar, dativo).
+1 putzen/sauber machen|Ich [putze] die Küche
+2 aufräumen|Ich [räume] mein Zimmer auf
+3 die Waschmaschine|Die Waschmaschine ist kaputt
+4 die Kiste/der Karton/die Schachtel|Die Kiste ist leer
+5 der Spiegel|Der Spiegel ist groß
+6 die Lampe|Die Lampe ist neu
+7 der Schrank|Die Kleidung ist im Schrank
+8 das Kissen/das Kopfkissen|Das Kissen ist weich
+9 der Rucksack|Mein Rucksack ist schwer
+10 die Schere|Wo ist die Schere?
+11 die Tasse|Eine Tasse Kaffee
+12 reparieren|Mein Vater [repariert] das Auto
+13 legen/stellen|Ich [lege] das Buch auf den Tisch
+14 wegnehmen/entfernen|Ich [nehme] den Stuhl weg
+15 wegwerfen|Ich habe die alten Schuhe [weggeworfen]
+16 aufbewahren/behalten|Ich [bewahre] die Fotos auf
+17 umziehen|Wir [ziehen] morgen um
+18 mieten|Wir mieten eine Wohnung
+19 die Miete|Die Miete ist hoch
+20 das Möbelstück/die Möbel|Es ist ein altes Möbelstück
+21 die Decke/die Zimmerdecke|Die [Zimmerdecke] ist weiß|«Decke» es techo y también manta.
+22 bequem|Das Sofa ist bequem
+23 trocken|Das Handtuch ist trocken
+24 nass|Der Hund ist nass
+25 Es ist kaputt/Das ist kaputt
+26 Hilfst du mir beim Putzen?/Hilfst du mir putzen?
+27 Man muss den Müll rausbringen/Der Müll muss raus/Wir müssen den Müll rausbringen
+28 Wie hoch ist die Miete?/Wie viel kostet die Miete?
+29 Fühl dich wie zu Hause/Fühlen Sie sich wie zu Hause
+30 Ich ziehe bald um/Ich werde bald umziehen
+S Der Umzug
+s Heute ziehen Ana und Leo um.
+s In allen Zimmern stehen Kisten.
+s Die Waschmaschine ist sehr schwer und die Treppe ist eng.
+s Leo stellt den Spiegel ins Auto, aber er macht ihn kaputt.
+s Am Abend sind sie müde und zufrieden in ihrem neuen Zuhause.
+# 33
+T Verbos con dos objetos: persona en dativo, cosa en acusativo: «Ich leihe dir mein Auto».
+1 sparen|Ich [spare] Geld für die Reise
+2 ausgeben|Ich habe zu viel Geld [ausgegeben]
+3 leihen|Ich habe ihm mein Auto [geliehen]
+4 zurückgeben|Ich habe das Buch [zurückgegeben]
+5 die Münze|Ich habe eine Münze gefunden
+6 der Geldschein/der Schein|Ein Geldschein im Wert von zehn Euro
+7 der Geldautomat|Der Geldautomat funktioniert nicht
+8 das Bankkonto/das Konto|Ich habe ein Bankkonto
+9 die Rechnung|Die Rechnung ist hoch
+10 das Gehalt/der Lohn|Mein Gehalt ist gut
+11 die Steuer|Die Steuer ist hoch
+12 der Rabatt|Heute gibt es einen Rabatt
+13 das Angebot|Das ist ein gutes Angebot
+14 wechseln/tauschen|Ich möchte Geld wechseln
+15 unterschreiben|Unterschreiben Sie hier, bitte
+16 der Kunde|Der Kunde wartet
+17 die Versicherung|Die Versicherung ist teuer
+18 stehlen/klauen|Man hat mein Fahrrad [gestohlen]
+19 der Dieb|Der Dieb lief schnell weg
+20 gesamt|Der [gesamte] Preis ist hoch
+21 wert sein|Die Uhr ist viel Geld [wert]
+22 die Schulden/die Schuld|Die Schulden sind hoch
+23 das Wechselgeld|Hier ist Ihr Wechselgeld
+24 öffentlich|Es ist ein [öffentlicher] Park
+25 Wo gibt es einen Geldautomaten?/Wo ist ein Geldautomat?
+26 Gibt es einen Rabatt für Studenten?/Gibt es einen Studentenrabatt?
+27 Ich möchte Geld wechseln/Ich will Geld wechseln
+28 Unterschreiben Sie hier, bitte/Unterschreiben Sie bitte hier
+29 Leihst du mir zehn Euro?/Kannst du mir zehn Euro leihen?
+30 Stimmt so/Behalten Sie den Rest/Der Rest ist für Sie
+S Das Fahrrad
+s Leo hat ein Jahr lang Geld gespart.
+s Endlich hat er ein teures Fahrrad gekauft.
+s Zwei Tage später hat ein Dieb das Fahrrad gestohlen.
+s Leo hat die Polizei und die Versicherung angerufen.
+s Ana hat ihm ihr altes Fahrrad geliehen.
+# 34
+T Con «weil», «wenn», «obwohl» y «dass» el verbo se va al final: «…, weil ich müde bin».
+1 das Beispiel|Das ist ein gutes Beispiel
+2 die Meinung|Das ist meine Meinung
+3 zum Beispiel|Ich mag Obst, zum Beispiel Äpfel
+4 natürlich/selbstverständlich|Natürlich kann ich das
+5 erklären|Der Lehrer [erklärt] das Wort
+6 zeigen|Ich [zeige] ihm das Foto
+7 versprechen|Ich [verspreche], morgen anzurufen
+8 streiten/sich streiten|Meine Nachbarn streiten oft
+9 einverstanden sein|Ich bin mit dir [einverstanden]
+10 recht haben|Du [hast recht]
+11 sich irren/unrecht haben|Du [irrst dich]
+12 wenn/falls|Wenn es regnet, bleibe ich zu Hause
+13 obwohl|Ich gehe raus, obwohl es regnet
+14 also/deshalb|Ich bin müde, also schlafe ich
+15 außerdem|Es ist billig und außerdem ist es gut
+16 über|Ein Buch über Tiere
+17 das Thema|Das Thema ist interessant
+18 der Grund|Was ist der Grund?
+19 der Rat/der Ratschlag|Das ist ein guter Rat
+20 der Witz|Der Witz ist alt
+21 laut|Ich lese laut
+22 still/schweigsam|Der Junge ist still
+23 Vorsicht/Achtung|Vorsicht vor dem Hund
+24 der Gefallen|Kann ich dich um einen Gefallen bitten?
+25 Was denkst du?/Was meinst du?/Was denken Sie?
+26 Ich glaube schon/Ich glaube ja/Ich denke schon
+27 Ich glaube nicht/Ich denke nicht
+28 Du hast recht/Sie haben recht
+29 Kannst du mir das erklären?/Kannst du es mir erklären?/Können Sie mir das erklären?
+30 Wechseln wir das Thema/Lass uns das Thema wechseln
+S Der Rat
+s Leo hat mit seinem Chef gestritten.
+s Er fragt Ana um Rat.
+s «Ich glaube, dein Chef hat recht», sagt sie.
+s Leo ist nicht einverstanden, aber er denkt über das Thema nach.
+s Am nächsten Tag spricht er mit seinem Chef und alles ist gut.
+# 35
+T Futuro: «werden» + infinitivo al final: «Ich werde Medizin studieren». A menudo basta el presente.
+1 die Zukunft|Die Zukunft ist wichtig
+2 der Kurs|Der Kurs beginnt im Herbst
+3 bestehen|Ich habe die Prüfung [bestanden]
+4 durchfallen|Er ist bei der Prüfung [durchgefallen]
+5 die Note|Ich habe eine gute Note
+6 die Hausaufgaben|Die Hausaufgaben sind schwer
+7 das Fach/das Schulfach|Geschichte ist mein liebstes Fach
+8 die Mathematik/Mathe|Mathematik ist schwer
+9 die Wissenschaft|Die Wissenschaft ist interessant
+10 die Kunst|Ich mag Kunst
+11 das Wörterbuch|Ich suche das Wort im Wörterbuch
+12 die Lektion|Die Lektion ist kurz
+13 üben/praktizieren|Ich [übe] jeden Tag
+14 wiederholen|Ich [wiederhole] den Satz
+15 übersetzen|Ich [übersetze] einen Brief
+16 das Ziel|Mein Ziel ist, gut zu sprechen
+17 die Gelegenheit/die Chance|Das ist eine gute Gelegenheit
+18 entscheiden/beschließen|Ich habe mich [entschieden], allein zu reisen
+19 die Meinung ändern/es sich anders überlegen|Ich habe [meine Meinung geändert]
+20 werden|Ich möchte Arzt werden
+21 erreichen/schaffen|Wir haben unser Ziel [erreicht]
+22 möglicherweise|Möglicherweise regnet es morgen
+23 hoffentlich|Hoffentlich scheint die Sonne
+24 der Erfolg|Die Party war ein Erfolg
+25 Was möchtest du werden?/Was willst du werden?
+26 Ich werde Medizin studieren/Ich will Medizin studieren
+27 Eines Tages werde ich im Ausland leben/Irgendwann werde ich im Ausland leben
+28 Ich habe es geschafft!
+29 Ich habe mich noch nicht entschieden/Das habe ich noch nicht entschieden
+30 Ich werde es morgen machen/Ich mache es morgen/Das mache ich morgen
+S Anas Entscheidung
+s Ana muss über ihre Zukunft entscheiden.
+s Sie hat alle Prüfungen mit guten Noten bestanden.
+s Sie kann hier arbeiten oder im Ausland studieren.
+s Leo wird traurig sein, aber er sagt: «Das ist eine große Chance».
+s Ana entscheidet sich, ein Jahr in Italien zu studieren.
+# 36
+T Meses y estaciones con «im» («im Mai»), días con «am» («am Montag»), horas con «um» («um acht»).
+1 Weihnachten|Weihnachten ist im Dezember
+2 Neujahr/Silvester|Wir feiern Neujahr zusammen
+3 feiern|Wir feiern meinen Geburtstag
+4 die Tradition|Es ist eine alte Tradition
+5 die Kultur|Ich interessiere mich für Kultur
+6 Januar|Der Januar ist sehr kalt
+7 Februar|Der Februar ist kurz
+8 März|Im März beginnt der Frühling
+9 April|Im April regnet es viel
+10 Mai|Der Mai ist schön
+11 Juni|Ich reise im Juni
+12 Juli|Im Juli ist es heiß
+13 August|Im August habe ich Urlaub
+14 September|Die Schule beginnt im September
+15 Oktober|Ich bin im Oktober geboren
+16 November|Der November ist grau
+17 Dezember|Im Dezember ist es kalt
+18 der Gast/der Eingeladene|Der Gast bringt Wein mit
+19 die Torte/der Kuchen|Die Torte ist süß
+20 die Kerze|Die Kerze ist rot
+21 der Luftballon/der Ballon|Das Kind möchte einen Luftballon
+22 schmücken/dekorieren|Wir schmücken das Haus
+23 wünschen|Ich [wünsche] dir viel Glück
+24 die Generation|Meine Generation ist anders
+25 Frohe Weihnachten!/Fröhliche Weihnachten!
+26 Frohes neues Jahr!/Ein frohes neues Jahr!/Gutes neues Jahr!
+27 Wann hast du Geburtstag?/Wann ist dein Geburtstag?
+28 Danke für die Einladung/Vielen Dank für die Einladung
+29 Prost!/Zum Wohl!
+30 Das ist hier Tradition/Das ist eine Tradition von hier/Das ist eine hiesige Tradition
+S Neujahr in Italien
+s Ana feiert Neujahr in Italien.
+s Ihre Freunde schmücken das Haus und machen eine Torte.
+s Um zwölf Uhr feiern alle auf der Straße.
+s Es ist eine Tradition, etwas Rotes zu tragen.
+s Ana ruft Leo an und sagt: «Frohes neues Jahr!».

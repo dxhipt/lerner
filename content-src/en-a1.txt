@@ -1,0 +1,861 @@
+# 1
+T En inglés siempre se dice quién hace la acción: «I am Ana», nunca solo «am Ana». «I am» se acorta en «I'm».
+1 hello/hi|Hello, Ana
+2 goodbye/bye|Goodbye, Leo
+3 yes|Yes, thank you
+4 no|No, thank you
+5 thank you/thanks|Thank you very much
+6 please|A coffee, please
+7 sorry/excuse me|Sorry, I don't understand
+8 I|I am Ana
+9 you|And you?
+10 he|He is Leo
+11 she|She is Ana
+12 to be|I [am] from Spain
+13 the name|My name is Leo
+14 well/fine|I am well
+15 badly/bad|I feel [bad]
+16 very|Very well, thank you
+17 and|Ana and Leo
+18 Mr./sir|Good morning, Mr. López
+19 Mrs./madam|Good morning, Mrs. López
+20 the friend|Leo is my friend
+21 my|My friend is from Spain
+22 from|I am from Madrid
+23 here|I am here
+24 today|I am fine today
+25 Good morning
+26 Good afternoon
+27 Good night
+28 How are you?
+29 What's your name?/What is your name?
+30 Nice to meet you
+S Two friends
+s Hello, I am Ana.
+s I am from Spain.
+s He is Leo.
+s Leo is my friend.
+s Today we are very well.
+# 2
+T Los adjetivos no cambian y van delante: «a big city», «big cities». En tercera persona el verbo lleva -s: «she lives».
+1 we|We are friends
+2 they|They are from here
+3 the man|The man is tall
+4 the woman|The woman is young
+5 the boy|The boy is small
+6 the girl|The girl is small
+7 the person|She is a good person
+8 to live|I live in Madrid
+9 in|I am in Madrid
+10 to speak/to talk|I speak Spanish
+11 the language|It is an easy language
+12 a little/a bit|I speak a little
+13 the country|It is a big country
+14 the city|It is a beautiful city
+15 big/large|The city is big
+16 small/little|The country is small
+17 new|My friend is new here
+18 also/too|Me [too]
+19 but|It is small but beautiful
+20 young|My friend is young
+21 old|The man is old
+22 your|Is he your friend?
+23 beautiful/pretty|Madrid is beautiful
+24 the student|I am a student
+25 Where are you from?
+26 I'm from Spain/I am from Spain
+27 Do you speak Spanish?
+28 I don't understand/I do not understand
+29 Where do you live?
+30 I'm learning/I am learning
+S The new student
+s Ana is a new student.
+s She lives in a big city.
+s She speaks Spanish and a little English.
+s The city is old but beautiful.
+s Leo lives here too.
+# 3
+T La edad se dice con «to be»: «I am twenty», no «I have twenty». «Hay» es «there is» (uno) o «there are» (varios).
+1 one|One, please
+2 two|Two coffees, please
+3 three|I have three friends
+4 four|We are four people
+5 five|I have five euros
+6 six|The boy is six years old
+7 seven|Seven days
+8 eight|The girl is eight years old
+9 nine|Nine people are here
+10 ten|I have ten euros
+11 eleven|Eleven students
+12 twelve|Twelve months
+13 twenty|I am twenty years old
+14 one hundred/a hundred|One hundred people live here
+15 one thousand/a thousand|[A thousand] thanks
+16 to have|I have two friends
+17 the year|I have lived here for a year
+18 the number|It is a big number
+19 the phone/the telephone|I have a new phone
+20 how many|How many people are here?
+21 more|One more, please
+22 minus/less|Five minus two
+23 there is/there are|There are two children here
+24 zero|I have zero euros
+25 How old are you?
+26 I'm thirty years old/I am thirty years old/I'm thirty/I am thirty
+27 What's your phone number?/What is your phone number?
+28 How much is it?
+29 Slower, please/More slowly, please
+30 Can you repeat that?/Can you repeat?/Can you say that again?
+S The phone
+s Leo has a new phone.
+s He is twenty years old.
+s Ana has three friends here.
+s Today there are four people.
+s One more and we are five.
+# 4
+T «Su» cambia según el dueño: «his» (de él), «her» (de ella), «their» (de ellos).
+1 the family|My family is big
+2 the mother|My mother is from here
+3 the father|My father is tall
+4 the brother|I have a brother
+5 the sister|My sister is young
+6 the son|They have a son
+7 the daughter|My daughter is three years old
+8 the parents|My parents live in Madrid
+9 the grandfather|My grandfather is old
+10 the grandmother|My grandmother lives here
+11 the husband|Her husband is from Italy
+12 the wife|My wife speaks English
+13 the baby|The baby is small
+14 the dog|We have a dog
+15 the cat|The cat is small
+16 the house|The house is big
+17 our|Our house is small
+18 his|His brother is tall
+19 her|Her mother is young
+20 with|I live with my family
+21 tall/high|My brother is tall
+22 to love|I love my family
+23 who|Who is he?
+24 this|This dog is old
+25 Do you have any brothers or sisters?/Do you have brothers or sisters?/Do you have any siblings?
+26 This is my family
+27 I'm married/I am married
+28 I don't have children/I don't have any children/I have no children
+29 Who is it?/Who's that?/Who is that?
+30 I love you
+S My family
+s This is my family.
+s My mother and father live in a big house.
+s I have a brother and a sister.
+s Our dog is old.
+s The cat is very small.
+# 5
+T «Like» funciona al revés que «gustar»: «I like coffee» = «yo aprecio el café». Para negar usa «don't»: «I don't like meat».
+1 the water|Water, please
+2 the bread|The bread is good
+3 the coffee|I drink coffee
+4 the tea|The tea is hot
+5 the milk|Coffee with milk
+6 the apple|I eat an apple
+7 the cheese|Bread with cheese
+8 the egg|I eat two [eggs]
+9 the meat|I don't eat meat
+10 the fish|The fish is good
+11 the rice|Rice with chicken
+12 the fruit|I eat a lot of fruit
+13 the vegetable|[Vegetables] are good
+14 the chicken|The chicken is hot
+15 the beer|A beer, please
+16 the wine|The wine is from Italy
+17 to eat|We eat bread
+18 to drink|I drink water
+19 good|The coffee is good
+20 hot|The water is hot
+21 cold|The tea is cold
+22 the sugar|Coffee without sugar
+23 without|Water without gas
+24 a lot of/much|I eat a lot of bread
+25 I'm hungry/I am hungry
+26 I'm thirsty/I am thirsty
+27 I like coffee
+28 I don't like meat/I do not like meat
+29 It's very good!/It is very good!/It's delicious!
+30 Do you want a coffee?/Would you like a coffee?
+S Breakfast
+s Ana is hungry.
+s She eats bread with cheese and an apple.
+s She drinks a coffee with milk, without sugar.
+s Leo doesn't drink coffee.
+s He drinks tea, but the tea is cold.
+# 6
+T Para pedir con educación usa «I would like…» (o «I'd like…») en lugar de «I want…».
+1 the restaurant|The restaurant is new
+2 the table|A table for two
+3 the menu|The menu, please
+4 the bill/the check|The bill, please
+5 the waiter|The waiter is nice
+6 to want|I want a coffee
+7 to order|We order two coffees
+8 to pay|I pay
+9 the breakfast|The breakfast is good
+10 the lunch|The lunch is hot
+11 the dinner|The dinner is on the table
+12 the soup|The soup is hot
+13 the salad|I want a salad
+14 the dessert|I want a dessert
+15 the ice cream|The ice cream is cold
+16 the glass|A glass of water
+17 the bottle|A bottle of wine
+18 the plate/the dish|The plate is hot
+19 the fork|I need a fork
+20 the knife|The knife is big
+21 the salt|The salt, please
+22 for|The coffee is for me
+23 or|Tea or coffee?
+24 the potato|Fish with [potatoes]
+25 A table for two, please
+26 What do you recommend?
+27 I would like a salad/I'd like a salad
+28 The bill, please/The check, please
+29 I'm vegetarian/I am vegetarian/I'm a vegetarian
+30 Enjoy your meal!
+S The dinner
+s Ana and Leo are in a restaurant.
+s The waiter has the menu.
+s Ana wants a salad and water.
+s Leo orders fish with potatoes.
+s The dessert is an ice cream for two.
+# 7
+T El plural casi siempre es añadir -s: «book, books». Para preguntar el precio: «How much is it?».
+1 the shop/the store|The shop is small
+2 the money|I don't have money
+3 the price|The price is good
+4 to buy|I buy bread
+5 to sell|They sell fruit here
+6 expensive|It is very expensive
+7 cheap|The bread is cheap
+8 to cost|It [costs] ten euros
+9 open|The shop is open
+10 closed|The restaurant is closed
+11 the market|The market is big
+12 the supermarket|The supermarket is open
+13 the bag|I need a bag
+14 the card|I pay by card
+15 the cash|I don't have cash
+16 to need|I need help
+17 to look for|I am [looking for] a supermarket
+18 the thing|I buy many [things]
+19 something|I want something cold
+20 nothing|I want nothing
+21 everything/all|Everything is cheap here
+22 another|I want another coffee
+23 too/too much|It is [too] expensive
+24 the book|I buy a book
+25 How much does it cost?/How much is it?
+26 It's too expensive/It is too expensive
+27 I'm just looking/I am just looking
+28 I'll take it/I will take it
+29 Can I pay by card?/Can I pay with a card?
+30 Do you have anything cheaper?/Do you have something cheaper?
+S At the market
+s Today Ana shops at the market.
+s She needs fruit and cheese.
+s The cheese is expensive, but very good.
+s She pays by card.
+s Leo is looking for a cheap book.
+# 8
+T «At», «in» y «on» traducen «en»: «at the bank» (en un punto), «in Madrid» (dentro), «on the table» (encima).
+1 the street|The street is long
+2 left|The hotel is on the left
+3 right|The shop is on the right
+4 straight|Go straight ahead
+5 near/close|The bank is near
+6 far|The market is far
+7 where|Where is the hotel?
+8 there|The restaurant is there
+9 the bank|The bank is closed
+10 the hospital|The hospital is far
+11 the school|The school is near
+12 the park|The park is beautiful
+13 the square|The square is old
+14 the church|The church is very old
+15 the museum|The museum is open
+16 the bathroom/the toilet|Where is the bathroom?
+17 the map|I need a map
+18 to go|I am [going] to the park
+19 to come|She [comes] from school
+20 between|It is between the bank and the shop
+21 in front of|I am in front of the church
+22 behind|The park is behind the museum
+23 long|It is a long street
+24 the bridge|The bridge is long
+25 Where is the bathroom?/Where's the bathroom?/Where is the toilet?
+26 I'm lost/I am lost
+27 Is it far?
+28 It's on the right/It is on the right
+29 How do I get to the museum?
+30 Can you help me?
+S Where is the museum?
+s Leo is looking for the museum.
+s He has a map, but he is lost.
+s A woman talks to him.
+s The museum is near, behind the church.
+s Today the museum is closed.
+# 9
+T Para lo que pasa ahora mismo usa «to be» + -ing: «I am waiting». Para lo habitual, el presente simple: «I wait».
+1 the train|The train is fast
+2 the bus|The bus is here
+3 the car|I have an old car
+4 the plane/the airplane|The plane is big
+5 the bicycle/the bike|I go by bicycle
+6 the taxi|I need a taxi
+7 the subway/the underground|The subway is near
+8 the boat/the ship|The boat is slow
+9 the station|The station is far
+10 the airport|I am going to the airport
+11 the ticket|I buy a ticket
+12 the stop|The stop is near
+13 fast/quick|The car is fast
+14 slow|The bus is slow
+15 the trip/the journey|The trip is long
+16 to travel|I travel with my family
+17 the suitcase|My suitcase is small
+18 the passport|I need my passport
+19 to take|I take the bus
+20 to wait for/to wait|I [wait for] the train
+21 to arrive|The train [arrives] today
+22 to leave|The train [leaves] now
+23 now|I am at the station now
+24 late|The train is late
+25 A ticket, please/One ticket, please
+26 What time does the train leave?
+27 To the airport, please
+28 Where is the stop?/Where's the stop?
+29 Stop here, please
+30 Have a good trip!
+S Leo's train
+s Leo travels today.
+s He has a small suitcase and his passport.
+s He waits for the train at the station.
+s The train is late.
+s Now Leo takes a taxi.
+# 10
+T Los días y meses van con mayúscula. «On Monday» = el lunes; «in the morning» = por la mañana; «at three» = a las tres.
+1 the day|It is a good day
+2 the night|The night is long
+3 the morning|I drink coffee in the morning
+4 the afternoon|In the afternoon I go to the park
+5 the hour|I wait one hour
+6 the minute|Five more [minutes]
+7 the week|The week has seven days
+8 the month|I have lived here for a month
+9 tomorrow|I go to school tomorrow
+10 yesterday|Yesterday was Monday
+11 Monday|Today is Monday
+12 Tuesday|Tomorrow is Tuesday
+13 Wednesday|On Wednesday I go to the market
+14 Thursday|It is closed on Thursday
+15 Friday|Today is Friday
+16 Saturday|We travel on Saturday
+17 Sunday|It is closed on Sunday
+18 when|When does the train arrive?
+19 always|I always drink coffee
+20 never|I never drink wine
+21 early|It is very early
+22 after/afterwards/later|I go home [afterwards]
+23 before|I lived here before
+24 the weekend|At the weekend I go to the park
+25 What time is it?
+26 It's three o'clock/It is three o'clock
+27 See you tomorrow
+28 See you later
+29 What day is it today?
+30 What time does it open?
+S The weekend
+s Today is Friday.
+s Tomorrow Ana goes to the market, early.
+s In the afternoon she goes to the park with Leo.
+s On Sunday the shops are closed.
+s Ana always eats with her family.
+# 11
+T «The» sirve para todo: el, la, los y las. «A» es un/una, y se vuelve «an» delante de vocal: «an apple».
+1 the room|The room is big
+2 the kitchen|My mother is in the kitchen
+3 the bedroom|The bedroom is small
+4 the bed|The bed is new
+5 the chair|The chair is old
+6 the door|The door is open
+7 the window|The window is closed
+8 the key|I am looking for my key
+9 the apartment/the flat|I live in an apartment
+10 the garden|The cat is in the garden
+11 the shower|The shower is cold
+12 the light|The light is good here
+13 the floor|The dog is on the floor
+14 the wall|The wall is white
+15 the television/the TV|The television is big
+16 the computer|My computer is new
+17 to open|I open the door
+18 to close|I close the window
+19 on/on top of|The book is on the table
+20 under|The cat is under the bed
+21 clean|The kitchen is clean
+22 dirty|The floor is dirty
+23 the photo/the picture|The photo is of my family
+24 the sofa/the couch|The dog is on the sofa
+25 I'm at home/I am at home/I'm home
+26 Where are my keys?
+27 Open the window, please
+28 Come in, please
+29 I live alone
+30 Welcome!
+S Leo's keys
+s Leo is looking for his keys.
+s They are not on the table.
+s They are not in the kitchen.
+s The cat is under the bed.
+s The keys are there too!
+# 12
+T Palabras como «always», «often» o «never» van delante del verbo: «I always read», «I often cook».
+1 to wake up|I wake up early
+2 to get up|I get up at seven
+3 to sleep|The baby [sleeps]
+4 to work|I work in a hospital
+5 to study|I study English
+6 to do/to make|What are you [doing] today?
+7 to cook|My father [cooks] well
+8 to read|I read a book
+9 to write|I write a letter
+10 to listen to/to listen|I [listen to] music
+11 to watch/to look at|I watch television
+12 to wash|I wash the car
+13 to start/to begin|School [starts] at eight
+14 to finish/to end|The movie [finishes] late
+15 the work/the job|I go to [work]
+16 every/each|I study every day
+17 often|I often eat fish
+18 sometimes|I sometimes drink wine
+19 tired|I am tired today
+20 the clothes|I wash the clothes
+21 the music|The music is good
+22 the letter|The letter is for you
+23 the movie/the film|The movie is long
+24 usually/normally|I usually eat at home
+25 I get up at seven
+26 What are you doing today?
+27 I'm tired/I am tired
+28 I'm going to work/I am going to work/I go to work
+29 I have to go
+30 Sleep well
+S A day with Ana
+s Ana gets up at seven.
+s She drinks coffee and reads a little.
+s Then she goes to work by bicycle.
+s In the afternoon she studies languages.
+s At night she is tired and sleeps well.
+# 13
+T «This» es esto (cerca) y «that» eso (lejos). En plural: «these» y «those».
+1 red|The car is red
+2 blue|The door is blue
+3 green|The park is green
+4 yellow|The bus is yellow
+5 black|The cat is black
+6 white|The house is white
+7 brown|The dog is brown
+8 gray/grey|The wall is gray
+9 the color/the colour|It is a beautiful color
+10 the shirt|The shirt is white
+11 the T-shirt|The T-shirt is cheap
+12 the pants/the trousers|The pants are long
+13 the shoe|The shoe is black
+14 the dress|The dress is red
+15 the skirt|The skirt is green
+16 the coat|The coat is expensive
+17 the hat|The hat is old
+18 to wear|She is [wearing] a red dress
+19 the size|What size is it?
+20 short|The skirt is short
+21 the glasses|I am looking for my glasses
+22 the watch/the clock|The watch is expensive
+23 the handbag/the purse|The handbag is brown
+24 what|What is this?
+25 Can I try it on?
+26 Do you have it in black?
+27 It's too big/It is too big
+28 What color is it?/What colour is it?
+29 It looks good on you/It suits you
+30 My favorite color is blue/My favourite colour is blue
+S The dress
+s Ana is looking for a dress.
+s The red dress is beautiful, but very expensive.
+s The green dress is too short.
+s The blue one is cheap and beautiful.
+s Ana buys the blue dress.
+# 14
+T El tiempo se dice con «it»: «it is cold», «it is raining». Para personas: «I am cold» (tengo frío).
+1 the sun|The sun is hot
+2 the rain|The rain is cold
+3 the snow|The snow is white
+4 the wind|The wind is strong
+5 the cloud|The cloud is gray
+6 the sky|The sky is blue
+7 the summer|Summer is hot
+8 the winter|Winter is cold
+9 the spring|Spring is beautiful
+10 the fall/the autumn|Fall is coming soon
+11 the umbrella|I need an umbrella
+12 strong/heavy|The rain is [heavy]
+13 the sea|The sea is blue
+14 the beach|The beach is near
+15 the mountain|The mountain is high
+16 the river|The river is long
+17 the tree|The tree is old
+18 the flower|The flower is yellow
+19 soon|The train arrives soon
+20 maybe/perhaps|Maybe tomorrow
+21 when/whenever|I read [when] I have time
+22 the time|I don't have time
+23 because|I drink water because I am thirsty
+24 the animal|The cat is an animal
+25 It's hot today/It is hot today
+26 It's cold/It is cold
+27 It's raining/It is raining
+28 What's the weather like?/What is the weather like?/How is the weather?
+29 The weather is nice/The weather is good
+30 I'm cold/I am cold
+S At the beach
+s It is summer and it is hot.
+s Ana and Leo go to the beach.
+s The sea is blue and the sky is too.
+s In the afternoon a gray cloud arrives.
+s Ana has an umbrella, but Leo doesn't.
+# 15
+T Después de «like» el verbo suele ir con -ing: «I like swimming». Después de «can», sin «to»: «I can swim».
+1 the game|The game is easy
+2 to play|The children play in the park
+3 the soccer/the football|I play [soccer]
+4 the sport|Soccer is a sport
+5 to swim|I swim in the sea
+6 to run|I run every morning
+7 to walk|We walk in the park
+8 to dance|She [dances] well
+9 to sing|My sister [sings]
+10 the cinema/the movies|We go to the cinema
+11 the party|The party is today
+12 fun/funny|The game is fun
+13 boring|The movie is boring
+14 interesting|The book is interesting
+15 to like|I like music
+16 to prefer|I prefer tea
+17 can/to be able to|I can swim
+18 the guitar|The guitar is old
+19 the song|The song is beautiful
+20 together|We eat together
+21 alone|I travel alone
+22 easy|The game is easy
+23 difficult/hard|The book is difficult
+24 happy|The boy is happy
+25 What do you like to do?/What do you like doing?
+26 I like to travel/I like traveling/I like travelling
+27 Do you want to go to the cinema?/Do you want to go to the movies?
+28 What a good idea!/Good idea!
+29 Let's go!
+30 I'm sorry, I can't/Sorry, I can't
+S The party
+s Today there is a party at Leo's house.
+s The music is good and Ana dances.
+s Leo prefers to sing.
+s He sings an old and funny song.
+s Everyone is happy.
+# 16
+T Para negar: «don't» (I, you, we, they) y «doesn't» (he, she, it). El verbo vuelve a su forma simple: «it doesn't work».
+1 the hotel|The hotel is near
+2 the reservation/the booking|I have a reservation
+3 the reception/the front desk|The reception is open
+4 the guest|The guest is tired
+5 the elevator/the lift|The elevator is slow
+6 the stairs|The stairs are long
+7 the floor/the level|The room is on the second [floor]
+8 the towel|I need a towel
+9 the soap|There is no soap
+10 the blanket|The blanket is clean
+11 the password|The password is long
+12 the problem|I have a problem
+13 to work/to function|The shower doesn't work
+14 to stay|I [am staying] three nights
+15 to leave|I [leave] the suitcase here
+16 first|It is the first day
+17 second|It is the second day
+18 last|It is the last train
+19 quiet/calm|The room is quiet
+20 noisy|The street is noisy
+21 free|The breakfast is free
+22 included|Breakfast is included
+23 the view|The view is beautiful
+24 broken|The elevator is broken
+25 I have a reservation/I have a booking
+26 Do you have a room available?/Do you have a free room?
+27 For two nights
+28 Is breakfast included?
+29 What's the wifi password?/What is the wifi password?
+30 The shower doesn't work/The shower does not work
+S A quiet hotel
+s Ana arrives at the hotel at night.
+s She has a reservation for two nights.
+s The elevator is broken and the suitcase is big.
+s The room is small, but quiet.
+s The view is very beautiful.
+# 17
+T Con el cuerpo se usa «my», «your»…: «my hand». El dolor se dice con «hurts» o «-ache»: «my leg hurts», «I have a headache».
+1 the body|The body needs water
+2 the head|His head is big
+3 the eye|The cat has a blue eye
+4 the ear|The dog has a white ear
+5 the nose|Her nose is small
+6 the mouth|Open your mouth
+7 the tooth|The baby has one tooth
+8 the hand|My hand is cold
+9 the foot|His foot is big
+10 the leg|My leg is tired
+11 the arm|His arm is strong
+12 the back|His back is strong
+13 the stomach|My stomach is upset
+14 the heart|She has a good heart
+15 the hair|Her hair is long
+16 the doctor|I need a doctor
+17 the pharmacy/the drugstore|The pharmacy is open
+18 the medicine|The medicine is expensive
+19 sick/ill|The boy is sick
+20 the pain|The pain is strong
+21 the fever|I have a fever
+22 the help|I need help
+23 healthy|Fruit is healthy
+24 to take|I [take] the medicine every day
+25 I have a headache/My head hurts
+26 I don't feel well/I do not feel well
+27 I need a doctor
+28 Where is there a pharmacy?/Where is a pharmacy?/Is there a pharmacy near here?
+29 I'm allergic to eggs/I am allergic to eggs
+30 Get well soon!
+S Leo is sick
+s Today Leo doesn't go to work.
+s He is sick and has a fever.
+s Ana goes to the pharmacy.
+s She buys medicine and makes a hot soup.
+s At night Leo is better.
+# 18
+T Las profesiones llevan «a/an»: «I am a teacher». Las preguntas usan «do/does»: «What does this mean?».
+1 the teacher|The teacher is nice
+2 the class|The class starts now
+3 the office|The office is near
+4 the company|The company is big
+5 the boss|My boss is young
+6 the coworker/the colleague|My coworker is nice
+7 the meeting|The meeting is long
+8 the question|I have a question
+9 the answer|The answer is easy
+10 the word|It is a difficult word
+11 the sentence|The sentence is short
+12 the paper|The paper is white
+13 the pen|I need a pen
+14 the exam/the test|The exam is tomorrow
+15 to learn|I am [learning] a language
+16 to understand|I understand the question
+17 to know|I don't know
+18 to ask|I ask the teacher
+19 to answer|She [answers] quickly
+20 to help|I help my mother
+21 nice/friendly|My boss is nice
+22 important|The meeting is important
+23 busy|I am busy today
+24 the mistake/the error|There is a mistake here
+25 What do you do?/What do you do for a living?/What's your job?
+26 I'm a teacher/I am a teacher
+27 I have a question
+28 What does this word mean?
+29 How do you say "thank you"?/How do you say thank you?
+30 I don't know/I do not know
+S The exam
+s Tomorrow Ana has an important exam.
+s She studies at home and she is tired.
+s She doesn't understand a word.
+s She asks Leo, but he doesn't know.
+s The teacher is nice and helps Ana.
+# 19
+T «People» es plural: «people are nice». Con cosas que se cuentan usa «many»; con las que no, «much»: «many friends», «much time».
+1 the people|The people are nice here
+2 the neighbor/the neighbour|My neighbor is noisy
+3 handsome/good-looking|Your brother is handsome
+4 ugly|The dog is ugly, but nice
+5 thin/slim|The cat is thin
+6 sad|The girl is sad
+7 angry|My boss is angry
+8 kind|The neighbor is kind
+9 intelligent/smart/clever|She is an intelligent girl
+10 shy|The boy is shy
+11 rich|The man is rich
+12 poor|The family is poor
+13 same|We live on the same street
+14 different|My brother is different
+15 to know|I [know] your sister
+16 to meet|I am [meeting] my friends today
+17 to laugh|The baby [laughs]
+18 to cry|The boy [cries]
+19 to think|I think of you
+20 to believe|I believe my friend
+21 the life|[Life] is beautiful
+22 the age|We are the same age
+23 many/a lot of|I have many friends
+24 some|Some shops are open
+25 What is he like?/What's he like?
+26 He's very nice/He is very nice
+27 Are you okay?/Are you OK?/Are you all right?
+28 Don't worry
+29 Congratulations!
+30 Happy birthday!
+S The new neighbor
+s Ana has a new neighbor.
+s He is tall, young and a little shy.
+s He has an ugly but very nice dog.
+s Today Ana talks to him.
+s They are the same age and laugh a lot.
+# 20
+T Para planes usa «going to»: «I'm going to visit my parents». Para decisiones del momento, «will»: «I'll call you».
+1 the plan|I have a plan
+2 the idea|It is a good idea
+3 to call|I call my mother
+4 the message|I write a message
+5 to invite|I invite my friends
+6 to visit|We visit the museum
+7 to bring|I bring the dessert
+8 to give|I give him a book
+9 to receive/to get|I receive a letter
+10 the gift/the present|The gift is for you
+11 the birthday|Today is my birthday
+12 free/available|I am free tomorrow
+13 ready|Dinner is ready
+14 must/to have to|I must study today
+15 to forget|I often forget my keys
+16 to remember|I remember your name
+17 the concert|The concert starts at eight
+18 the ticket|I have two [tickets]
+19 next week|I travel next week
+20 tonight|Tonight we go to the cinema
+21 already|I am already here
+22 still|I am still at home
+23 only/just|I only have five minutes
+24 almost/nearly|I am almost ready
+25 Are you free tomorrow?
+26 What time shall we meet?/What time are we meeting?/What time do we meet?
+27 Call me
+28 See you at eight
+29 I'm going to visit my parents/I am going to visit my parents
+30 I'm late, sorry/Sorry, I'm late/I'm sorry I'm late
+S Leo's birthday
+s Tomorrow is Leo's birthday.
+s Ana has a plan and calls her friends.
+s She has two tickets for a concert.
+s Leo receives the gift and is very happy.
+s The concert starts at eight, but Leo is late.
+# S
+1 Hello/Hi
+2 Goodbye/Bye
+3 Yes
+4 No
+5 Please
+6 Thank you/Thanks
+7 You're welcome/You are welcome
+8 Excuse me/Sorry
+9 I don't speak this language well
+10 Do you speak English?
+11 Do you speak Spanish?
+12 I don't understand anything
+13 Can you speak more slowly?/Can you speak slower?
+14 Can you write it down?/Can you write it?
+15 Can you repeat that, please?/Can you repeat it, please?
+16 What is this?/What's this?
+17 It's okay/It's fine/That's fine
+18 No problem
+19 Where is the station?/Where's the station?
+20 Where is the hotel?/Where's the hotel?
+21 Where is the airport?/Where's the airport?
+22 Where is there an ATM?/Where is an ATM?
+23 Can you show me on the map?
+24 To the left/On the left
+25 To the right/On the right
+26 Straight ahead
+27 Is it near?/Is it close?/Is it nearby?
+28 Can I walk there?/Can I go on foot?
+29 I'm lost/I am lost/I got lost
+30 Does this train go to the center?/Does this train go downtown?
+31 How much is the ticket?/How much does the ticket cost?
+32 A round-trip ticket/A return ticket
+33 Which platform does it leave from?
+34 What is the next stop?/What's the next stop?
+35 Take me to this address, please/Take me to this address
+36 Can you call a taxi?
+37 I want to rent a car/I'd like to rent a car
+38 I missed the train
+39 A table for two
+40 Do you have a menu in English?/Do you have an English menu?
+41 I want this/I'd like this
+42 A water, please/Some water, please
+43 A beer, please
+44 A coffee with milk, please
+45 No meat, please/Without meat, please
+46 Does it contain nuts?/Does it have nuts?
+47 I'm allergic/I am allergic
+48 Is it spicy?
+49 It's delicious/It is delicious
+50 Where can I eat well?
+51 The bill/The check
+52 To go/Takeaway
+53 What is the price?/What's the price?
+54 Do you take cards?/Do you accept cards?
+55 I only have cash
+56 It's very expensive/It is very expensive
+57 Do you have a bigger size?/Do you have a larger size?
+58 Do you have a smaller size?
+59 I want to buy this
+60 Can I have a receipt?
+61 What time do you close?
+62 Are you open today?/Is it open today?
+63 I want to return this
+64 Just looking, thanks/I'm just looking, thanks
+65 I've booked a room/I have booked a room/I have reserved a room
+66 Do you have any rooms available?/Do you have any free rooms?
+67 How much is it per night?
+68 What time is breakfast?
+69 Is there wifi?
+70 Can I leave my suitcase here?
+71 The room is dirty
+72 There is no hot water/There's no hot water
+73 The air conditioning doesn't work/The air conditioning isn't working
+74 I've lost my key/I lost the key/I've lost the key
+75 What time is check-out?
+76 Help!
+77 Call the police!
+78 Call an ambulance!
+79 It's an emergency/It is an emergency
+80 I've been robbed/I have been robbed
+81 I've lost my passport/I lost my passport
+82 I've lost my phone/I lost my phone
+83 I'm sick/I'm ill/I am sick
+84 It hurts here
+85 I need a hospital
+86 I need this medicine
+87 Watch out!/Be careful!
+88 Leave me alone!
+89 Where is the embassy?/Where's the embassy?
+90 What is your name?/What's your name?
+91 My name is Ana
+92 Pleased to meet you/Nice to meet you
+93 I'm here on vacation/I'm here on holiday
+94 It's my first time here/This is my first time here
+95 I like this country a lot/I really like this country
+96 Can you take a photo of me?/Can you take my picture?
+97 What do you recommend visiting?/What do you recommend I visit?
+98 Cheers!
+99 Good luck
+100 See you soon!

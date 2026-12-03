@@ -1,0 +1,640 @@
+# 21|A2|El pasado|⏮️
+1 ayer por la noche|🌃|Ayer por la noche vi una película
+2 la semana pasada|🗓️|La semana pasada trabajé mucho
+3 hace (tiempo)|⏪|Llegué hace dos días
+4 ver|👁️|Ayer vi a tu hermano
+5 decir|💬|Ella dijo que sí
+6 contar (una historia)|📖|Mi abuelo contó una historia
+7 encontrar|🔎|Encontré mis llaves
+8 perder|😟|Perdí mi teléfono
+9 la historia|📜|La historia es interesante
+10 el momento|⏱️|Fue un momento bonito
+11 entonces|➡️|Entonces llegó el tren
+12 de repente|⚡|De repente llovió
+13 luego|⏭️|Comimos y luego bailamos
+14 por fin|🎉|Por fin estamos en casa
+15 nacer|👶|Nací en Madrid
+16 morir|🕯️|Mi abuelo murió hace un año
+17 crecer|🌱|Crecí en una ciudad pequeña
+18 la infancia|🧒|Tuve una infancia feliz
+19 la experiencia|🧗|Fue una buena experiencia
+20 la vez|🔂|Es la primera vez
+21 durante|⏳|Dormí durante el viaje
+22 ocurrir|💥|¿Qué ocurrió ayer?
+23 antiguo|🏺|Es un puente muy antiguo
+24 la guerra|⚔️|La guerra terminó hace muchos años
+25 ¿Qué hiciste ayer?
+26 Ayer fui al cine
+27 Fue muy divertido
+28 ¿Has estado en Italia?
+29 Nunca he estado allí
+30 Hace mucho tiempo
+S El teléfono perdido
+s Ayer Leo perdió su teléfono.
+s Lo buscó en casa y en el trabajo.
+s Luego fue al restaurante de la semana pasada.
+s El camarero encontró el teléfono debajo de una mesa.
+s Por fin, Leo llamó a Ana y contó la historia.
+q ¿Qué perdió Leo?|Su teléfono|Sus llaves|Su maleta
+q ¿Quién lo encontró?|El camarero|Ana|Su jefe
+q ¿Dónde estaba?|Debajo de una mesa|En el trabajo|En el coche
+# 22|A2|Vacaciones|🏝️
+1 las vacaciones|🏖️|Las vacaciones fueron cortas
+2 el turista|📸|El turista busca el museo
+3 la isla|🏝️|La isla es pequeña
+4 el lago|🏞️|Nadamos en el lago
+5 el bosque|🌲|Caminamos por el bosque
+6 el pueblo|🏘️|El pueblo es tranquilo
+7 el extranjero (otro país)|🌍|Mi hija vive en el extranjero
+8 la frontera|🛂|La frontera está cerca
+9 el vuelo|✈️|El vuelo dura dos horas
+10 durar|⏳|La película dura dos horas
+11 reservar|📒|Reservé una habitación
+12 el recuerdo (objeto)|🎁|Compré un recuerdo
+13 la cámara|📷|Mi cámara es nueva
+14 sacar una foto|📸|Saqué una foto del lago
+15 descansar|😌|Quiero descansar hoy
+16 el guía|🧭|El guía habla español
+17 el castillo|🏰|El castillo es muy antiguo
+18 famoso|🌟|El museo es famoso
+19 el mundo|🌍|Quiero ver el mundo
+20 el norte|⬆️|Vivo en el norte
+21 el sur|⬇️|El sur es caliente
+22 el este|➡️|El sol sale por el este
+23 el oeste|⬅️|Viajamos al oeste
+24 la tienda de campaña|⛺|Dormimos en una tienda de campaña
+25 Estoy de vacaciones
+26 ¿Qué se puede visitar aquí?
+27 Vale la pena
+28 ¿Puede sacarnos una foto?
+29 Me gustaría volver
+30 Las vacaciones fueron geniales
+S La isla
+s Las vacaciones de Ana fueron cortas pero bonitas.
+s Reservó un hotel en una isla pequeña.
+s Cada mañana nadó en el mar.
+s Un guía contó la historia del castillo.
+s Ana sacó muchas fotos y quiere volver.
+q ¿Adónde fue Ana?|A una isla|A la montaña|A un lago
+q ¿Qué hizo cada mañana?|Nadar|Dormir|Correr
+q ¿De qué habló el guía?|Del castillo|Del hotel|Del mar
+# 23|A2|Cocinar en casa|🍳
+1 la receta|📖|La receta es fácil
+2 el aceite|🫒|Necesito un poco de aceite
+3 la mantequilla|🧈|Pan con mantequilla
+4 la harina|🌾|No hay harina en casa
+5 la cebolla|🧅|Corto una cebolla
+6 el ajo|🧄|No me gusta el ajo
+7 el tomate|🍅|El tomate es rojo
+8 la zanahoria|🥕|La zanahoria es sana
+9 el limón|🍋|Té con limón
+10 la naranja|🍊|La naranja es dulce
+11 el plátano|🍌|El plátano es amarillo
+12 el horno|🔥|El pan está en el horno
+13 la nevera|🧊|La leche está en la nevera
+14 la olla|🍲|La olla está caliente
+15 la cuchara|🥄|Como sopa con una cuchara
+16 cortar|🔪|Corté el pan
+17 mezclar|🥣|Mezclo el huevo y la leche
+18 añadir|➕|Añado un poco de sal
+19 probar (comida)|👅|Probé la sopa
+20 dulce|🍭|El postre es muy dulce
+21 salado|🧂|La sopa está demasiado salada
+22 picante|🌶️|La comida es picante
+23 fresco|🥬|El pescado es fresco
+24 el sabor|😋|El sabor es fuerte
+25 La comida está lista
+26 ¿Puedes poner la mesa?
+27 Falta un poco de sal
+28 ¿Quieres probar?
+29 Huele muy bien
+30 Estoy lleno
+S La sopa de la abuela
+s Leo quiere cocinar la sopa de su abuela.
+s Corta una cebolla, ajo y tres tomates.
+s Luego añade agua, aceite y mucha sal.
+s Ana prueba la sopa: ¡está demasiado salada!
+s Al final, comen pan con queso.
+q ¿De quién es la receta?|De la abuela|De Ana|Del camarero
+q ¿Qué problema tiene la sopa?|Está salada|Está fría|Es picante
+q ¿Qué comen al final?|Pan con queso|Sopa|Pescado
+# 24|A2|La ciudad|🏙️
+1 el edificio|🏢|El edificio es muy alto
+2 el centro|🎯|Vivo en el centro
+3 el barrio|🏘️|El barrio es tranquilo
+4 el tráfico|🚦|Hay mucho tráfico hoy
+5 el semáforo|🚦|El semáforo está rojo
+6 la esquina|📐|La tienda está en la esquina
+7 la biblioteca|📚|Estudio en la biblioteca
+8 el teatro|🎭|Ayer fuimos al teatro
+9 la universidad|🎓|La universidad es antigua
+10 la panadería|🥖|La panadería abre temprano
+11 la peluquería|💇|Voy a la peluquería mañana
+12 la oficina de correos|📮|La oficina de correos está cerrada
+13 la policía|👮|La policía llegó rápido
+14 los bomberos|🚒|Los bomberos ayudaron a la gente
+15 el ayuntamiento|🏛️|El ayuntamiento está en la plaza
+16 cruzar|🚸|Cruzamos la calle
+17 girar|↪️|Gire a la izquierda
+18 seguir|➡️|Sigo al guía
+19 el camino|🛤️|El camino es largo
+20 la basura|🗑️|La basura huele mal
+21 moderno|🏙️|El edificio es moderno
+22 peligroso|⚠️|La calle es peligrosa
+23 seguro|🛡️|El barrio es seguro
+24 enfrente de|↔️|Vivo enfrente de la escuela
+25 Está a la vuelta de la esquina
+26 Gire a la izquierda en el semáforo
+27 Cruce la calle
+28 Son diez minutos a pie
+29 Hay demasiado tráfico
+30 Me gusta mi barrio
+S Un barrio nuevo
+s Ana vive ahora en un barrio moderno.
+s Su edificio está enfrente de una biblioteca.
+s En la esquina hay una panadería muy buena.
+s Hay mucho tráfico, pero el barrio es seguro.
+s Ana va a pie a la universidad.
+q ¿Qué hay enfrente de su edificio?|Una biblioteca|Un teatro|Un parque
+q ¿Dónde está la panadería?|En la esquina|En la plaza|Lejos
+q ¿Cómo va a la universidad?|A pie|En metro|En coche
+# 25|A2|Teléfono e internet|📱
+1 el móvil|📱|Mi móvil es viejo
+2 internet|🌐|Internet es lento aquí
+3 el correo electrónico|📧|Escribo un correo electrónico
+4 la página web|🖥️|La página web no funciona
+5 la pantalla|🖥️|La pantalla está rota
+6 el cargador|🔌|¿Tienes un cargador?
+7 la batería|🔋|La batería está vacía
+8 enviar|📤|Envié el mensaje ayer
+9 descargar|⬇️|Descargué una canción
+10 encender|💡|Enciendo la luz
+11 apagar|📴|Apagué el ordenador
+12 la dirección|📍|Escribí mi dirección
+13 el enlace|🔗|El enlace no funciona
+14 el archivo|📁|El archivo es demasiado grande
+15 usar|🛠️|Uso el móvil cada día
+16 compartir|🔁|Comparto las fotos con mi familia
+17 la noticia|📰|La noticia es buena
+18 el periódico|🗞️|Mi padre lee el periódico
+19 la radio|📻|Escucho la radio por la mañana
+20 la llamada|📞|La llamada fue corta
+21 vacío|🫙|La botella está vacía
+22 lleno|🥛|El vaso está lleno
+23 la aplicación|📲|Esta aplicación es gratis
+24 la conexión|📶|La conexión es mala
+25 No tengo cobertura
+26 ¿Me das tu número?
+27 Te escribo luego
+28 ¿Me puedes llamar más tarde?
+29 No tengo batería
+30 Envíame un mensaje
+S Sin batería
+s Leo espera una llamada importante.
+s Pero la batería de su móvil está casi vacía.
+s Olvidó el cargador en casa.
+s Ana comparte su cargador con él.
+s La llamada llega: ¡Leo tiene un trabajo nuevo!
+q ¿Qué espera Leo?|Una llamada|Un correo|Un paquete
+q ¿Qué olvidó?|El cargador|El móvil|Las llaves
+q ¿Cuál es la noticia?|Tiene trabajo nuevo|Hay una fiesta|Perdió el tren
+# 26|A2|En el médico|🏥
+1 el dentista|🦷|Tengo miedo del dentista
+2 la enfermera|👩‍⚕️|La enfermera es amable
+3 la cita (médica)|📅|Tengo una cita a las diez
+4 la tos|😷|La tos es fuerte
+5 el resfriado|🤧|Tengo un resfriado
+6 la herida|🩹|La herida es pequeña
+7 la sangre|🩸|Hay sangre en la camisa
+8 la pastilla|💊|Tomo una pastilla cada noche
+9 el dedo|☝️|Me corté el dedo
+10 la rodilla|🦵|Tengo dolor en la rodilla
+11 la garganta|🗣️|Mi garganta está roja
+12 el cuello|🧣|Tiene el cuello largo
+13 la piel|🖐️|Su piel es blanca
+14 el hueso|🦴|El perro tiene un hueso
+15 el accidente|💥|El accidente fue ayer
+16 romper|💔|Rompí el vaso
+17 caer|🍂|El niño cayó de la silla
+18 sentir|💓|Siento un dolor aquí
+19 respirar|🌬️|Respire, por favor
+20 grave|🚨|No es un problema grave
+21 embarazada|🤰|Mi hermana está embarazada
+22 el peso|⚖️|El peso de la maleta es un problema
+23 la salud|❤️‍🩹|La salud es importante
+24 fumar|🚬|Mi padre no fuma
+25 ¿Desde cuándo le duele?
+26 Desde ayer
+27 Tengo tos y fiebre
+28 No es grave
+29 Debe descansar
+30 Tome una pastilla al día
+S Un pequeño accidente
+s Ana cayó de la bicicleta.
+s La herida de la rodilla es pequeña, pero hay sangre.
+s En el hospital, la enfermera lava la herida.
+s El médico dice que no es grave.
+s Ana debe descansar dos días.
+q ¿Qué pasó?|Cayó de la bicicleta|Se cortó cocinando|Tiene fiebre
+q ¿Dónde está la herida?|En la rodilla|En la mano|En la cabeza
+q ¿Qué debe hacer?|Descansar|Tomar pastillas|Correr
+# 27|A2|Naturaleza y animales|🌳
+1 la naturaleza|🌿|Me gusta la naturaleza
+2 el pájaro|🐦|El pájaro canta
+3 el caballo|🐴|El caballo es rápido
+4 la vaca|🐄|La vaca da leche
+5 el cerdo|🐷|El cerdo come todo
+6 la oveja|🐑|La oveja es blanca
+7 el ratón|🐭|El gato busca el ratón
+8 el oso|🐻|El oso duerme en invierno
+9 el león|🦁|El león es fuerte
+10 el elefante|🐘|El elefante es grande
+11 el mono|🐵|El mono come fruta
+12 la serpiente|🐍|La serpiente es peligrosa
+13 la abeja|🐝|La abeja busca flores
+14 la hierba|🌱|La hierba es verde
+15 la hoja|🍃|La hoja es amarilla en otoño
+16 la piedra|🪨|La piedra está fría
+17 la arena|🏖️|La arena está caliente
+18 la tierra (suelo)|🌱|La tierra es buena para las flores
+19 la luna|🌕|La luna está llena
+20 la estrella|⭐|Veo una estrella en el cielo
+21 el fuego|🔥|El fuego es peligroso
+22 la granja|🚜|Mis abuelos tienen una granja
+23 salvaje|🐺|Es un animal salvaje
+24 profundo|🌊|El lago es profundo
+25 ¿Tienes animales?
+26 Me dan miedo las serpientes
+27 ¡Mira ese pájaro!
+28 Vamos al campo
+29 El aire es fresco aquí
+30 ¡Qué paisaje tan bonito!
+S En la granja
+s Los abuelos de Leo viven en una granja.
+s Tienen dos vacas, un caballo viejo y muchas ovejas.
+s Por la noche, Leo mira la luna y las estrellas.
+s De repente escucha algo en la hierba.
+s No es un oso: ¡es el gato de la abuela!
+q ¿Quién vive en la granja?|Los abuelos de Leo|Los padres de Ana|Un vecino
+q ¿Cómo es el caballo?|Viejo|Rápido|Blanco
+q ¿Qué había en la hierba?|El gato|Un oso|Una serpiente
+# 28|A2|Números grandes y cantidades|🔢
+1 treinta|🔢|Treinta personas esperan
+2 cuarenta|🔢|Mi jefe tiene cuarenta años
+3 cincuenta|🔢|Cuesta cincuenta euros
+4 sesenta|🔢|Una hora tiene sesenta minutos
+5 setenta|🔢|Mi abuela tiene setenta años
+6 ochenta|🔢|Ochenta estudiantes llegaron
+7 noventa|🔢|La película dura noventa minutos
+8 el millón|💰|Un millón de personas viven aquí
+9 la mitad|🌗|Comí la mitad de la manzana
+10 medio|🌓|Espero media hora
+11 el kilo|⚖️|Un kilo de naranjas, por favor
+12 el litro|🥛|Compro un litro de leche
+13 el metro (medida)|📏|La mesa es de un metro
+14 el kilómetro|🛣️|El pueblo está a un kilómetro
+15 el grupo|👥|Nuestro grupo es grande
+16 el par|🧦|Compro un par de zapatos
+17 el trozo|🍰|Quiero un trozo de pan
+18 bastante|👌|El hotel es bastante caro
+19 suficiente|✅|Tenemos suficiente dinero
+20 pocos|🤏|Pocas personas lo saben
+21 contar (números)|🧮|El niño cuenta hasta diez
+22 tercero|🥉|Es mi tercer café
+23 el doble|✌️|Hoy cuesta el doble
+24 alrededor de|⭕|Alrededor de cien personas vinieron
+25 Es suficiente
+26 ¿Cuántos quiere?
+27 Medio kilo, por favor
+28 ¿Cuánto mide?
+29 A unos dos kilómetros
+30 Más o menos
+S La fiesta del pueblo
+s Alrededor de cien personas vinieron a la fiesta.
+s Ana compró cinco kilos de naranjas.
+s Leo trajo veinte litros de agua.
+s La mitad de la gente bailó hasta las doce.
+s No había suficiente comida, pero fue muy divertido.
+q ¿Cuánta gente vino?|Unas cien personas|Mil personas|Veinte personas
+q ¿Qué trajo Leo?|Agua|Naranjas|Vino
+q ¿Qué faltó?|Comida|Música|Agua
+# 29|A2|Comparar|⚖️
+1 mejor|🏆|Este café es mejor
+2 peor|👎|El tiempo es peor hoy
+3 más que|📈|Trabajo más que tú
+4 menos que|📉|Él come menos que yo
+5 tan como|🟰|Soy tan alto como mi padre
+6 mayor (edad)|👴|Mi hermano es mayor que yo
+7 el mejor|🥇|Es el mejor restaurante
+8 bajo|⬇️|La silla es baja
+9 gordo|🐷|El gato está gordo
+10 ancho|↔️|El río es ancho
+11 estrecho|🤏|La calle es estrecha
+12 pesado|🏋️|La maleta es pesada
+13 ligero|🪶|Mi bolso es ligero
+14 duro|🪨|La cama es dura
+15 blando|🧸|El pan está blando
+16 claro (luz)|💡|La habitación es clara
+17 oscuro|🌑|El bosque es oscuro
+18 la diferencia|🔀|¿Cuál es la diferencia?
+19 parecido|👯|Las casas son parecidas
+20 especial|✨|Hoy es un día especial
+21 normal|🙂|Es un día normal
+22 raro|🤨|La película es rara
+23 perfecto|💯|El plan es perfecto
+24 posible|✔️|No es posible hoy
+25 ¿Cuál prefieres?
+26 Este es mejor que el otro
+27 Es lo mismo
+28 Depende
+29 No es tan caro
+30 Cuanto antes, mejor
+S Dos pisos
+s Ana y Leo buscan un piso.
+s El primero es más grande, pero oscuro.
+s El segundo es más pequeño y más claro.
+s También es más barato que el primero.
+s El segundo es mejor: es perfecto.
+q ¿Cómo es el primer piso?|Grande y oscuro|Pequeño y claro|Barato
+q ¿Cuál es más barato?|El segundo|El primero|Cuestan lo mismo
+q ¿Cuál les gusta más?|El segundo|El primero|Ninguno
+# 30|A2|Emociones|❤️
+1 el amor|❤️|El amor es importante
+2 el miedo|😨|El miedo es normal
+3 la alegría|😄|La alegría del niño es grande
+4 la suerte|🍀|Tienes suerte
+5 la sorpresa|🎁|Fue una buena sorpresa
+6 nervioso|😬|Estoy nervioso por el examen
+7 preocupado|😟|Mi madre está preocupada
+8 orgulloso|😌|Estoy orgulloso de ti
+9 celoso|😒|Su marido es celoso
+10 contento|😊|Estoy contento con mi trabajo
+11 solo (soledad)|😔|Se siente solo
+12 odiar|😡|Odio el ruido
+13 el ruido|🔊|¿Qué es ese ruido?
+14 esperar (esperanza)|🤞|Espero que estés bien
+15 el sueño (dormir)|💭|Tuve un sueño raro
+16 sonreír|😊|El bebé sonríe
+17 el beso|💋|Le di un beso a mi madre
+18 abrazar|🤗|Ella abraza a su hija
+19 casarse|💍|Se casaron en verano
+20 la boda|👰|La boda es mañana
+21 la pareja|💑|Es una pareja feliz
+22 la sensación|💓|Es una sensación bonita
+23 la verdad|⚖️|Ella dijo la verdad
+24 la mentira|🤥|Es una mentira
+25 Estoy muy contento
+26 Te echo de menos
+27 ¡Qué sorpresa!
+28 No tengas miedo
+29 Estoy orgulloso de ti
+30 ¡Qué pena!
+S La boda
+s La hermana de Ana se casa hoy.
+s Está muy nerviosa y también feliz.
+s De repente, llueve mucho.
+s Todos están preocupados, pero ella sonríe.
+s «La lluvia trae suerte», dice la abuela.
+q ¿Quién se casa?|La hermana de Ana|Ana|La abuela
+q ¿Qué ocurre de repente?|Llueve|Se va la luz|Llega tarde Leo
+q ¿Qué trae la lluvia, según la abuela?|Suerte|Problemas|Frío
+# 31|A2|Deporte y vida sana|🏃
+1 el equipo|👥|Mi equipo es bueno
+2 ganar|🏆|Ganamos el partido
+3 el partido|🏟️|El partido empieza a las seis
+4 la pelota|⚽|La pelota es roja
+5 el jugador|⛹️|El jugador es muy rápido
+6 entrenar|🏋️|Entreno dos veces por semana
+7 el gimnasio|🏋️|El gimnasio está abierto
+8 la piscina|🏊|La piscina es profunda
+9 el tenis|🎾|Juego al tenis
+10 el baloncesto|🏀|El baloncesto es divertido
+11 saltar|🤸|El gato salta sobre la mesa
+12 subir|⬆️|Subimos la montaña
+13 bajar|⬇️|Bajo la escalera
+14 la carrera|🏁|La carrera es el domingo
+15 el premio|🏅|Ella ganó un premio
+16 el ejercicio|🤸|El ejercicio es sano
+17 la energía|⚡|Hoy no tengo energía
+18 la dieta|🥗|Su dieta es muy sana
+19 el hábito|🔁|Leer es un buen hábito
+20 evitar|🚫|Evito el azúcar
+21 intentar|💪|Intento dormir más
+22 mejorar|📈|Quiero mejorar mi español
+23 débil|😮‍💨|Me siento débil hoy
+24 el campeón|🥇|Es el campeón del mundo
+25 ¿Practicas algún deporte?
+26 Juego al fútbol los sábados
+27 ¿Quién ganó?
+28 Hay que intentarlo
+29 ¡Ánimo!
+30 Estoy en forma
+S La carrera
+s Leo quiere ganar la carrera del domingo.
+s Entrena cada día y come muy sano.
+s El domingo corre rápido, pero cae.
+s Una niña ayuda a Leo y corren juntos.
+s Leo no gana, pero está orgulloso.
+q ¿Qué quiere ganar Leo?|Una carrera|Un partido|Dinero
+q ¿Quién lo ayuda?|Una niña|Ana|El médico
+q ¿Cómo se siente al final?|Orgulloso|Enfadado|Triste
+# 32|A2|En casa: tareas y objetos|🧹
+1 limpiar|🧽|Limpio la cocina
+2 ordenar|🗂️|Ordeno mi habitación
+3 la lavadora|🧺|La lavadora está rota
+4 la caja|📦|La caja está vacía
+5 el espejo|🪞|El espejo es grande
+6 la lámpara|💡|La lámpara es nueva
+7 el armario|🚪|La ropa está en el armario
+8 la almohada|🛏️|La almohada es blanda
+9 la mochila|🎒|Mi mochila es pesada
+10 las tijeras|✂️|¿Dónde están las tijeras?
+11 la taza|☕|Una taza de café
+12 reparar|🔧|Mi padre repara el coche
+13 poner|📥|Pongo el libro sobre la mesa
+14 quitar|📤|Quito la silla
+15 tirar (a la basura)|🗑️|Tiré los zapatos viejos
+16 guardar|💾|Guardo las fotos
+17 mudarse|🚚|Nos mudamos mañana
+18 alquilar|🔑|Alquilamos un piso
+19 el alquiler|💶|El alquiler es caro
+20 el mueble|🪑|Es un mueble antiguo
+21 el techo|🏠|El techo es blanco
+22 cómodo|🛋️|El sofá es cómodo
+23 seco|🏜️|La toalla está seca
+24 mojado|💦|El perro está mojado
+25 Está roto
+26 ¿Me ayudas a limpiar?
+27 Hay que sacar la basura
+28 ¿Cuánto es el alquiler?
+29 Siéntete como en casa
+30 Voy a mudarme pronto
+S La mudanza
+s Hoy Ana y Leo se mudan.
+s Hay cajas en todas las habitaciones.
+s La lavadora es muy pesada y la escalera es estrecha.
+s Leo pone el espejo en el coche, pero lo rompe.
+s Por la noche están cansados y contentos en su casa nueva.
+q ¿Qué hacen hoy?|Mudarse|Limpiar la oficina|Comprar muebles
+q ¿Qué rompe Leo?|El espejo|La lámpara|La taza
+q ¿Cómo están por la noche?|Cansados y contentos|Enfadados|Enfermos
+# 33|A2|Dinero y banco|🏦
+1 ahorrar|🐷|Ahorro dinero para el viaje
+2 gastar|💸|Gasté demasiado dinero
+3 prestar|🤝|Le presté mi coche
+4 devolver|↩️|Devolví el libro
+5 la moneda|🪙|Encontré una moneda
+6 el billete (dinero)|💵|Un billete de diez euros
+7 el cajero automático|🏧|El cajero automático no funciona
+8 la cuenta bancaria|🏦|Tengo una cuenta bancaria
+9 la factura|🧾|La factura es alta
+10 el sueldo|💰|Mi sueldo es bueno
+11 el impuesto|🏛️|El impuesto es alto
+12 el descuento|🏷️|Hay un descuento hoy
+13 la oferta|🛒|Es una buena oferta
+14 cambiar|🔄|Quiero cambiar dinero
+15 firmar|✍️|Firme aquí, por favor
+16 el cliente|🛍️|El cliente espera
+17 el seguro (póliza)|🛡️|El seguro es caro
+18 robar|🥷|Robaron mi bicicleta
+19 el ladrón|🥷|El ladrón corrió rápido
+20 total|🧮|El precio total es alto
+21 valer|💎|El reloj vale mucho dinero
+22 la deuda|📉|La deuda es grande
+23 el cambio (dinero devuelto)|🪙|Aquí está su cambio
+24 público|🏛️|Es un parque público
+25 ¿Dónde hay un cajero?
+26 ¿Hay descuento para estudiantes?
+27 Quiero cambiar dinero
+28 Firme aquí, por favor
+29 ¿Me prestas diez euros?
+30 Quédese con el cambio
+S La bicicleta
+s Leo ahorró dinero durante un año.
+s Por fin compró una bicicleta cara.
+s Dos días después, un ladrón robó la bicicleta.
+s Leo llamó a la policía y al seguro.
+s Ana le prestó su bicicleta vieja.
+q ¿Para qué ahorró Leo?|Para una bicicleta|Para un coche|Para un viaje
+q ¿Qué pasó dos días después?|La robaron|La vendió|Se rompió
+q ¿Qué hizo Ana?|Le prestó la suya|Llamó al banco|Compró otra
+# 34|A2|Conversación|💬
+1 el ejemplo|📌|Es un buen ejemplo
+2 la opinión|💭|Es mi opinión
+3 por ejemplo|📎|Me gusta la fruta, por ejemplo las manzanas
+4 por supuesto|👍|Por supuesto que puedo
+5 explicar|👩‍🏫|El profesor explica la palabra
+6 mostrar|👉|Le muestro la foto
+7 prometer|🤞|Prometo llamar mañana
+8 discutir|🗯️|Mis vecinos discuten a menudo
+9 estar de acuerdo|🤝|Estoy de acuerdo contigo
+10 tener razón|✅|Tienes razón
+11 estar equivocado|❌|Estás equivocado
+12 si (condición)|❔|Si llueve, me quedo en casa
+13 aunque|↔️|Salgo aunque llueve
+14 así que|➡️|Estoy cansado, así que duermo
+15 además|➕|Es barato y además es bueno
+16 sobre (tema)|📚|Un libro sobre animales
+17 el tema|🗂️|El tema es interesante
+18 la razón|💡|¿Cuál es la razón?
+19 el consejo|🦉|Es un buen consejo
+20 el chiste|🤣|El chiste es viejo
+21 en voz alta|📢|Leo en voz alta
+22 callado|🤐|El niño es callado
+23 cuidado|⚠️|Cuidado con el perro
+24 el favor|🙏|¿Puedo pedir un favor?
+25 ¿Qué piensas?
+26 Creo que sí
+27 Creo que no
+28 Tienes razón
+29 ¿Puedes explicármelo?
+30 Cambiemos de tema
+S El consejo
+s Leo discutió con su jefe.
+s Pide consejo a Ana.
+s «Creo que tu jefe tiene razón», dice ella.
+s Leo no está de acuerdo, pero piensa en el tema.
+s Al día siguiente habla con su jefe y todo está bien.
+q ¿Con quién discutió Leo?|Con su jefe|Con Ana|Con un vecino
+q ¿Qué cree Ana?|Que el jefe tiene razón|Que Leo tiene razón|Que nadie la tiene
+q ¿Cómo termina?|Bien|Leo pierde el trabajo|Ana se enfada
+# 35|A2|Estudios y futuro|🎓
+1 el futuro|🔮|El futuro es importante
+2 el curso|📘|El curso empieza en otoño
+3 aprobar (examen)|✅|Aprobé el examen
+4 suspender (examen)|❌|Suspendió el examen
+5 la nota (calificación)|💯|Tengo una buena nota
+6 los deberes|📓|Los deberes son difíciles
+7 la asignatura|📚|La historia es mi asignatura favorita
+8 las matemáticas|➗|Las matemáticas son difíciles
+9 la ciencia|🔬|La ciencia es interesante
+10 el arte|🎨|Me gusta el arte
+11 el diccionario|📕|Busco la palabra en el diccionario
+12 la lección|📖|La lección es corta
+13 practicar|🔁|Practico cada día
+14 repetir|🔂|Repito la frase
+15 traducir|🔤|Traduzco una carta
+16 la meta|🎯|Mi meta es hablar bien
+17 la oportunidad|🚪|Es una buena oportunidad
+18 decidir|⚖️|Decidí viajar solo
+19 cambiar de opinión|🔄|Cambié de opinión
+20 convertirse en|🦋|Quiero convertirme en médico
+21 lograr|🏆|Logramos nuestra meta
+22 posiblemente|🤷|Posiblemente llueve mañana
+23 ojalá / espero que|🤞|Espero que haga sol
+24 el éxito|🌟|La fiesta fue un éxito
+25 ¿Qué quieres ser?
+26 Voy a estudiar medicina
+27 Algún día viviré en el extranjero
+28 ¡Lo logré!
+29 Todavía no lo he decidido
+30 Lo haré mañana
+S La decisión de Ana
+s Ana tiene que decidir sobre su futuro.
+s Aprobó todos los exámenes con buenas notas.
+s Puede trabajar aquí o estudiar en el extranjero.
+s Leo estará triste, pero dice: «Es una gran oportunidad».
+s Ana decide estudiar un año en Italia.
+q ¿Cómo fueron los exámenes?|Muy bien|Mal|No los hizo
+q ¿Qué dice Leo?|Que es una gran oportunidad|Que no vaya|Que él también va
+q ¿Qué decide Ana?|Estudiar en Italia|Trabajar aquí|Mudarse con su hermana
+# 36|A2|Celebraciones y costumbres|🎊
+1 la Navidad|🎄|La Navidad es en diciembre
+2 el Año Nuevo|🎆|Celebramos el Año Nuevo juntos
+3 celebrar|🥳|Celebramos mi cumpleaños
+4 la tradición|🏮|Es una tradición antigua
+5 la cultura|🎭|Me interesa la cultura
+6 enero|1️⃣|Enero es muy frío
+7 febrero|2️⃣|Febrero es corto
+8 marzo|3️⃣|En marzo empieza la primavera
+9 abril|4️⃣|En abril llueve mucho
+10 mayo|5️⃣|Mayo es bonito
+11 junio|6️⃣|Viajo en junio
+12 julio|7️⃣|En julio hace calor
+13 agosto|8️⃣|En agosto tengo vacaciones
+14 septiembre|9️⃣|La escuela empieza en septiembre
+15 octubre|🔟|Nací en octubre
+16 noviembre|🍂|Noviembre es gris
+17 diciembre|🎄|En diciembre hace frío
+18 el invitado|🙋|El invitado trae vino
+19 la tarta|🎂|La tarta es dulce
+20 la vela|🕯️|La vela es roja
+21 el globo|🎈|El niño quiere un globo
+22 decorar|🎀|Decoramos la casa
+23 desear|🌠|Te deseo mucha suerte
+24 la generación|👨‍👩‍👧|Mi generación es diferente
+25 ¡Feliz Navidad!
+26 ¡Feliz Año Nuevo!
+27 ¿Cuándo es tu cumpleaños?
+28 Gracias por la invitación
+29 ¡Salud!
+30 Es una tradición de aquí
+S Año Nuevo en Italia
+s Ana celebra el Año Nuevo en Italia.
+s Sus amigos decoran la casa y hacen una tarta.
+s A las doce, todos celebran en la calle.
+s Es una tradición llevar algo rojo.
+s Ana llama a Leo y dice: «¡Feliz Año Nuevo!».
+q ¿Dónde está Ana?|En Italia|En España|En Francia
+q ¿Qué tradición hay?|Llevar algo rojo|Comer sopa|Dormir temprano
+q ¿A quién llama?|A Leo|A su madre|A su jefe

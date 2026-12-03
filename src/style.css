@@ -1,0 +1,116 @@
+@import 'tailwindcss';
+@import '@fontsource-variable/nunito';
+
+@theme {
+  --font-sans: 'Nunito Variable', ui-rounded, system-ui, sans-serif;
+  --color-brand: #7443f0;
+  --color-brand-deep: #5526c9;
+  --color-brand-soft: var(--brand-soft);
+  --color-brand-ink: var(--brand-ink);
+  --color-coral: #ff7a66;
+  --color-coral-deep: #dd5340;
+  --color-ok: #1f9d61;
+  --color-ok-deep: #15774a;
+  --color-ok-soft: var(--ok-soft);
+  --color-ok-ink: var(--ok-ink);
+  --color-bad: #d9505f;
+  --color-bad-deep: #ad3745;
+  --color-bad-soft: var(--bad-soft);
+  --color-bad-ink: var(--bad-ink);
+  --color-bg: var(--bg);
+  --color-card: var(--card);
+  --color-ink: var(--ink);
+  --color-soft: var(--soft);
+  --color-line: var(--line);
+  --animate-pop: pop 0.35s cubic-bezier(0.3, 1.6, 0.6, 1) both;
+  --animate-rise: rise 0.28s ease-out both;
+  --animate-sheet: sheet 0.28s cubic-bezier(0.2, 0.9, 0.3, 1) both;
+  --animate-shake: shake 0.35s ease-in-out;
+  --animate-bob: bob 2.6s ease-in-out infinite;
+  --animate-fall: fall 2.4s ease-in both;
+}
+
+:root {
+  color-scheme: light dark;
+  --bg: #faf8ff;
+  --card: #ffffff;
+  --ink: #2a2042;
+  --soft: #6c6285;
+  --line: #e4ddf5;
+  --brand-soft: #eee7ff;
+  --brand-ink: #5b2cd6;
+  --ok-soft: #dcf6e8;
+  --ok-ink: #11693f;
+  --bad-soft: #ffe5e6;
+  --bad-ink: #a82f3e;
+  --vvh: 100dvh;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #17132a;
+    --card: #221c3b;
+    --ink: #f3effd;
+    --soft: #b1a7ca;
+    --line: #3a3159;
+    --brand-soft: #33275f;
+    --brand-ink: #c4adff;
+    --ok-soft: #163c2c;
+    --ok-ink: #7fe3b0;
+    --bad-soft: #47222f;
+    --bad-ink: #ffa9b1;
+  }
+}
+
+@keyframes pop { from { transform: scale(0.6); opacity: 0 } }
+@keyframes rise { from { transform: translateY(14px); opacity: 0 } }
+@keyframes sheet { from { transform: translateY(100%) } }
+@keyframes shake { 25% { transform: translateX(-7px) } 60% { transform: translateX(6px) } }
+@keyframes bob { 50% { transform: translateY(-6px) } }
+@keyframes fall { from { transform: translateY(-10vh) rotate(0) } to { transform: translateY(105vh) rotate(560deg); opacity: 0.4 } }
+@media (prefers-reduced-motion: reduce) {
+  *, ::before, ::after { animation-duration: 0.01ms !important; animation-iteration-count: 1 !important; transition-duration: 0.01ms !important }
+}
+
+@layer base {
+  * { -webkit-tap-highlight-color: transparent }
+  html, body, #root { height: 100% }
+  html { -webkit-text-size-adjust: 100%; background: var(--bg) }
+  body {
+    overflow: hidden;
+    overscroll-behavior: none;
+    background: var(--bg);
+    color: var(--ink);
+    font-family: var(--font-sans);
+    font-size: 17px;
+    font-weight: 600;
+    user-select: none;
+    -webkit-user-select: none;
+    -webkit-touch-callout: none;
+    touch-action: manipulation;
+  }
+  button { cursor: pointer; touch-action: manipulation }
+  input, textarea, select { font-size: 18px; user-select: text; -webkit-user-select: text }
+  :focus-visible { outline: 3px solid var(--color-coral); outline-offset: 2px }
+}
+
+/* Botón con relieve que se hunde al tocarlo */
+@utility btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.6rem;
+  min-height: 54px;
+  padding: 0.6rem 1.25rem;
+  border-radius: 1.1rem;
+  font-weight: 800;
+  box-shadow: 0 4px 0 var(--edge, var(--line));
+  margin-bottom: 4px;
+  transition: transform 0.08s, box-shadow 0.08s, background-color 0.15s;
+  &:active:not(:disabled) { transform: translateY(4px); box-shadow: 0 0 0 var(--edge, var(--line)) }
+}
+@utility scroller {
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  -webkit-overflow-scrolling: touch;
+  scrollbar-width: none;
+}

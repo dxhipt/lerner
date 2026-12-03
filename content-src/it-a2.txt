@@ -1,0 +1,608 @@
+# 21
+T El pasado habitual es «avere/essere» + participio: «ho mangiato», «sono andato». Con «essere» el participio concuerda: «Ana è andata».
+1 ieri sera|Ieri sera ho visto un film
+2 la settimana scorsa/la scorsa settimana|La settimana scorsa ho lavorato molto
+3 fa|Sono arrivato due giorni fa
+4 vedere|Ieri ho [visto] tuo fratello
+5 dire|Lei ha [detto] di sì
+6 raccontare|Mio nonno ha [raccontato] una storia
+7 trovare|Ho [trovato] le mie chiavi
+8 perdere|Ho [perso] il mio telefono
+9 la storia|La storia è interessante
+10 il momento|È stato un bel momento
+11 allora|Allora è arrivato il treno
+12 all'improvviso/improvvisamente|All'improvviso ha piovuto
+13 poi/dopo|Abbiamo mangiato e poi abbiamo ballato
+14 finalmente|Finalmente siamo a casa
+15 nascere|Sono [nato] a Madrid
+16 morire|Mio nonno è [morto] un anno fa
+17 crescere|Sono [cresciuto] in una piccola città
+18 l'infanzia (f)|Ho avuto un'infanzia felice
+19 l'esperienza (f)|È stata una bella esperienza
+20 la volta|È la prima volta
+21 durante|Ho dormito durante il viaggio
+22 succedere|Che cosa è [successo] ieri?
+23 antico|È un ponte molto antico
+24 la guerra|La guerra è finita molti anni fa
+25 Che cosa hai fatto ieri?/Cosa hai fatto ieri?/Che hai fatto ieri?
+26 Ieri sono andato al cinema/Ieri sono andata al cinema
+27 È stato molto divertente
+28 Sei stato in Italia?/Sei mai stato in Italia?/Sei stata in Italia?
+29 Non ci sono mai stato/Non ci sono mai stata
+30 Molto tempo fa/Tanto tempo fa
+S Il telefono perso
+s Ieri Leo ha perso il suo telefono.
+s L'ha cercato a casa e al lavoro.
+s Poi è andato al ristorante della settimana scorsa.
+s Il cameriere ha trovato il telefono sotto un tavolo.
+s Finalmente Leo ha chiamato Ana e ha raccontato la storia.
+# 22
+T Con países, «in»: «in Italia». Con ciudades, «a»: «a Roma». Para volver de un sitio, «da»: «torno dalla spiaggia».
+1 le vacanze|Le vacanze sono state corte
+2 il turista|Il turista cerca il museo
+3 l'isola (f)|L'isola è piccola
+4 il lago|Abbiamo nuotato nel lago
+5 il bosco|Camminiamo nel bosco
+6 il paesino/il villaggio|Il paesino è tranquillo
+7 l'estero (m)|Mia figlia vive all'estero
+8 il confine/la frontiera|Il confine è vicino
+9 il volo|Il volo dura due ore
+10 durare|Il film [dura] due ore
+11 prenotare|Ho [prenotato] una camera
+12 il souvenir/il ricordo|Ho comprato un souvenir
+13 la macchina fotografica|La mia macchina fotografica è nuova
+14 fare una foto/scattare una foto|Ho [fatto una foto] al lago
+15 riposare/riposarsi|Voglio riposare oggi
+16 la guida|La guida parla spagnolo
+17 il castello|Il castello è molto antico
+18 famoso|Il museo è famoso
+19 il mondo|Voglio vedere il mondo
+20 il nord|Vivo al nord
+21 il sud|Il sud è caldo
+22 l'est (m)|Il sole sorge a est
+23 l'ovest (m)|Abbiamo viaggiato verso ovest
+24 la tenda|Abbiamo dormito in una tenda
+25 Sono in vacanza
+26 Che cosa si può visitare qui?/Cosa si può visitare qui?
+27 Ne vale la pena/Vale la pena
+28 Può farci una foto?/Ci può fare una foto?
+29 Mi piacerebbe tornare/Vorrei tornare
+30 Le vacanze sono state fantastiche/Le vacanze sono state bellissime
+S L'isola
+s Le vacanze di Ana sono state corte ma belle.
+s Ha prenotato un hotel in una piccola isola.
+s Ogni mattina ha nuotato nel mare.
+s Una guida ha raccontato la storia del castello.
+s Ana ha fatto molte foto e vuole tornare.
+# 23
+T Para «algo de» o «un poco de»: «del pane, della farina, dell'olio».
+1 la ricetta|La ricetta è facile
+2 l'olio (m)|Ho bisogno di un po' d'olio
+3 il burro|Pane con burro
+4 la farina|Non c'è farina a casa
+5 la cipolla|Taglio una cipolla
+6 l'aglio (m)|Non mi piace l'aglio
+7 il pomodoro|Il pomodoro è rosso
+8 la carota|La carota è sana
+9 il limone|Tè al limone
+10 l'arancia (f)|L'arancia è dolce
+11 la banana|La banana è gialla
+12 il forno|Il pane è nel forno
+13 il frigorifero/il frigo|Il latte è nel frigorifero
+14 la pentola|La pentola è calda
+15 il cucchiaio|Mangio la zuppa con un cucchiaio
+16 tagliare|Ho [tagliato] il pane
+17 mescolare|[Mescolo] l'uovo e il latte
+18 aggiungere|[Aggiungo] un po' di sale
+19 assaggiare|Ho [assaggiato] la zuppa
+20 dolce|Il gelato è molto dolce
+21 salato|La zuppa è troppo [salata]
+22 piccante|Il cibo è piccante
+23 fresco|Il pesce è fresco
+24 il sapore/il gusto|Il sapore è forte
+25 È pronto/Il pranzo è pronto/Il cibo è pronto
+26 Puoi apparecchiare?/Puoi apparecchiare la tavola?
+27 Manca un po' di sale
+28 Vuoi assaggiare?/Vuoi provare?
+29 Che buon profumo/Ha un ottimo profumo/Profuma molto bene
+30 Sono pieno/Sono piena/Sono sazio
+S La zuppa della nonna
+s Leo vuole cucinare la zuppa di sua nonna.
+s Taglia una cipolla, l'aglio e tre pomodori.
+s Poi aggiunge acqua, olio e molto sale.
+s Ana assaggia la zuppa: è troppo salata!
+s Alla fine mangiano pane con formaggio.
+# 24
+T Con desconocidos se usa «Lei» y el verbo en tercera persona: «Giri a sinistra», «Attraversi la strada».
+1 l'edificio (m)/il palazzo|L'edificio è molto alto
+2 il centro|Vivo in centro
+3 il quartiere|Il quartiere è tranquillo
+4 il traffico|C'è molto traffico oggi
+5 il semaforo|Il semaforo è rosso
+6 l'angolo (m)|Il negozio è all'angolo
+7 la biblioteca|Studio in biblioteca
+8 il teatro|Ieri siamo andati a teatro
+9 l'università (f)|L'università è antica
+10 la panetteria/il panificio|La panetteria apre presto
+11 il parrucchiere|Domani vado dal parrucchiere
+12 l'ufficio postale (m)/la posta|L'ufficio postale è chiuso
+13 la polizia|La polizia è arrivata subito
+14 i pompieri/i vigili del fuoco|I pompieri hanno aiutato la gente
+15 il municipio/il comune|Il municipio è in piazza
+16 attraversare|[Attraversiamo] la strada
+17 girare|[Giri] a sinistra
+18 seguire|[Seguo] la guida
+19 il cammino/il sentiero|Il cammino è lungo
+20 la spazzatura|La spazzatura puzza
+21 moderno|L'edificio è moderno
+22 pericoloso|La strada è [pericolosa]
+23 sicuro|Il quartiere è sicuro
+24 di fronte a|Vivo [di fronte alla] scuola
+25 È dietro l'angolo
+26 Giri a sinistra al semaforo/Al semaforo giri a sinistra/Gira a sinistra al semaforo
+27 Attraversi la strada/Attraversa la strada
+28 Sono dieci minuti a piedi
+29 C'è troppo traffico
+30 Mi piace il mio quartiere
+S Un quartiere nuovo
+s Ana vive adesso in un quartiere moderno.
+s Il suo edificio è di fronte a una biblioteca.
+s All'angolo c'è una panetteria molto buona.
+s C'è molto traffico, ma il quartiere è sicuro.
+s Ana va a piedi all'università.
+# 25
+T «Ti scrivo», «mi chiami»: el pronombre va delante. Con una orden va pegado al final: «scrivimi», «mandami».
+1 il cellulare|Il mio cellulare è vecchio
+2 internet|Internet è lento qui
+3 l'e-mail (f)/la mail|Scrivo un'e-mail
+4 il sito web/il sito|Il sito web non funziona
+5 lo schermo|Lo schermo è rotto
+6 il caricabatterie|Hai un caricabatterie?
+7 la batteria|La batteria è scarica
+8 inviare/mandare|Ho [inviato] il messaggio ieri
+9 scaricare|Ho [scaricato] una canzone
+10 accendere|[Accendo] la luce
+11 spegnere|Ho [spento] il computer
+12 l'indirizzo (m)|Ho scritto il mio indirizzo
+13 il link|Il link non funziona
+14 il file|Il file è troppo grande
+15 usare|[Uso] il cellulare ogni giorno
+16 condividere|[Condivido] le foto con la mia famiglia
+17 la notizia|La notizia è buona
+18 il giornale|Mio padre legge il giornale
+19 la radio|Ascolto la radio la mattina
+20 la chiamata/la telefonata|La chiamata è stata corta
+21 vuoto|La bottiglia è [vuota]
+22 pieno|Il bicchiere è pieno
+23 l'applicazione (f)/l'app|Questa applicazione è gratis
+24 la connessione|La connessione è pessima
+25 Non ho campo/Non c'è campo
+26 Mi dai il tuo numero?/Mi puoi dare il tuo numero?
+27 Ti scrivo dopo/Ti scrivo più tardi
+28 Mi puoi chiamare più tardi?/Puoi chiamarmi più tardi?
+29 Ho la batteria scarica/Non ho batteria/Sono senza batteria
+30 Mandami un messaggio/Inviami un messaggio
+S Senza batteria
+s Leo aspetta una chiamata importante.
+s Ma la batteria del suo cellulare è quasi scarica.
+s Ha dimenticato il caricabatterie a casa.
+s Ana condivide il suo caricabatterie con lui.
+s Arriva la chiamata: Leo ha un nuovo lavoro!
+# 26
+T «Da» + presente indica algo que sigue: «mi fa male da ieri» = me duele desde ayer.
+1 il dentista|Ho paura del dentista
+2 l'infermiera (f)|L'infermiera è gentile
+3 l'appuntamento (m)|Ho un appuntamento alle dieci
+4 la tosse|La tosse è forte
+5 il raffreddore|Ho il raffreddore
+6 la ferita|La ferita è piccola
+7 il sangue|C'è sangue sulla camicia
+8 la pillola/la pastiglia|Prendo una pillola ogni sera
+9 il dito|Mi sono tagliato un dito
+10 il ginocchio|Mi fa male il ginocchio
+11 la gola|La mia gola è rossa
+12 il collo|Ha il collo lungo
+13 la pelle|La sua pelle è bianca
+14 l'osso (m)|Il cane ha un osso
+15 l'incidente (m)|L'incidente è stato ieri
+16 rompere|Ho [rotto] il bicchiere
+17 cadere|Il bambino è [caduto] dalla sedia
+18 sentire|[Sento] un dolore qui
+19 respirare|[Respiri], per favore
+20 grave|Non è un problema grave
+21 incinta|Mia sorella è incinta
+22 il peso|Il peso della valigia è un problema
+23 la salute|La salute è importante
+24 fumare|Mio padre non [fuma]
+25 Da quando le fa male?/Da quanto tempo le fa male?
+26 Da ieri
+27 Ho tosse e febbre/Ho la tosse e la febbre
+28 Non è grave
+29 Deve riposare/Deve riposarsi
+30 Prenda una pillola al giorno/Prenda una pastiglia al giorno
+S Un piccolo incidente
+s Ana è caduta dalla bicicletta.
+s La ferita al ginocchio è piccola, ma c'è sangue.
+s In ospedale, l'infermiera lava la ferita.
+s Il medico dice che non è grave.
+s Ana deve riposare due giorni.
+# 27
+T «Che» + nombre o adjetivo sirve para exclamar: «Che bello!», «Che paesaggio!».
+1 la natura|Mi piace la natura
+2 l'uccello (m)|L'uccello canta
+3 il cavallo|Il cavallo è veloce
+4 la mucca|La mucca dà il latte
+5 il maiale|Il maiale mangia tutto
+6 la pecora|La pecora è bianca
+7 il topo|Il gatto cerca il topo
+8 l'orso (m)|L'orso dorme d'inverno
+9 il leone|Il leone è forte
+10 l'elefante (m)|L'elefante è grande
+11 la scimmia|La scimmia mangia frutta
+12 il serpente|Il serpente è pericoloso
+13 l'ape (f)|L'ape cerca fiori
+14 l'erba (f)|L'erba è verde
+15 la foglia|La foglia è gialla in autunno
+16 la pietra/il sasso|La pietra è fredda
+17 la sabbia|La sabbia è calda
+18 la terra|La terra è buona per i fiori
+19 la luna|La luna è piena
+20 la stella|Vedo una stella nel cielo
+21 il fuoco|Il fuoco è pericoloso
+22 la fattoria|I miei nonni hanno una fattoria
+23 selvaggio/selvatico|È un animale selvaggio
+24 profondo|Il lago è profondo
+25 Hai animali?/Hai degli animali?
+26 Ho paura dei serpenti
+27 Guarda quell'uccello!
+28 Andiamo in campagna
+29 L'aria è fresca qui
+30 Che bel paesaggio!
+S Nella fattoria
+s I nonni di Leo vivono in una fattoria.
+s Hanno due mucche, un cavallo vecchio e molte pecore.
+s Di notte, Leo guarda la luna e le stelle.
+s All'improvviso sente qualcosa nell'erba.
+s Non è un orso: è il gatto della nonna!
+# 28
+T Los números se escriben juntos: «ventidue». Ante «uno» y «otto» pierden la vocal: «ventuno, ventotto».
+1 trenta|Trenta persone aspettano
+2 quaranta|Il mio capo ha quaranta anni
+3 cinquanta|Costa cinquanta euro
+4 sessanta|Un'ora ha sessanta minuti
+5 settanta|Mia nonna ha settanta anni
+6 ottanta|Sono arrivati ottanta studenti
+7 novanta|Il film dura novanta minuti
+8 il milione|Un milione di persone vive qui
+9 la metà|Ho mangiato la metà della mela
+10 mezzo|Aspetto [mezz'ora]
+11 il chilo|Un chilo di arance, per favore
+12 il litro|Compro un litro di latte
+13 il metro|Il tavolo è di un metro
+14 il chilometro|Il paesino è a un chilometro
+15 il gruppo|Il nostro gruppo è grande
+16 il paio|Compro un paio di scarpe
+17 il pezzo|Voglio un pezzo di pane
+18 abbastanza/piuttosto|L'hotel è abbastanza caro
+19 sufficiente/abbastanza|Abbiamo soldi [sufficienti]
+20 pochi|[Poche] persone lo sanno
+21 contare|Il bambino [conta] fino a dieci
+22 terzo|È il mio terzo caffè
+23 il doppio|Oggi costa il doppio
+24 circa|Sono venute circa cento persone
+25 È sufficiente/Basta così/Basta
+26 Quanti ne vuole?/Quanti ne vuoi?
+27 Mezzo chilo, per favore
+28 Quanto misura?/Quanto è lungo?/Quanto è alto?
+29 A circa due chilometri
+30 Più o meno
+S La festa del paese
+s Circa cento persone sono venute alla festa.
+s Ana ha comprato cinque chili di arance.
+s Leo ha portato venti litri d'acqua.
+s La metà della gente ha ballato fino a mezzanotte.
+s Non c'era abbastanza cibo, ma è stato molto divertente.
+# 29
+T «Más que» es «più di» con nombres y pronombres: «più alto di me». Irregulares: «migliore» (mejor), «peggiore» (peor).
+1 migliore/meglio|Questo caffè è migliore
+2 peggiore/peggio|Il tempo oggi è peggiore
+3 più di|Lavoro più di te
+4 meno di|Lui mangia meno di me
+5 tanto … quanto/così … come|Sono alto [quanto] mio padre
+6 più vecchio/più grande|Mio fratello è più vecchio di me
+7 il migliore|È [il miglior] ristorante
+8 basso|La sedia è [bassa]
+9 grasso|Il gatto è grasso
+10 largo|Il fiume è largo
+11 stretto|La strada è [stretta]
+12 pesante|La valigia è pesante
+13 leggero|La mia borsa è [leggera]
+14 duro|Il letto è duro
+15 morbido|Il pane è morbido
+16 luminoso/chiaro|La stanza è [luminosa]
+17 scuro/buio|Il bosco è scuro
+18 la differenza|Qual è la differenza?
+19 simile|Le case sono [simili]
+20 speciale|Oggi è un giorno speciale
+21 normale|È un giorno normale
+22 strano|Il film è strano
+23 perfetto|Il piano è perfetto
+24 possibile|Non è possibile oggi
+25 Quale preferisci?/Quale preferisce?
+26 Questo è migliore dell'altro/Questo è meglio dell'altro
+27 È lo stesso/È la stessa cosa
+28 Dipende
+29 Non è così caro/Non è tanto caro
+30 Prima è, meglio è/Prima è meglio è
+S Due appartamenti
+s Ana e Leo cercano un appartamento.
+s Il primo è più grande, ma buio.
+s Il secondo è più piccolo e più luminoso.
+s È anche più economico del primo.
+s Il secondo è migliore: è perfetto.
+# 30
+T «Echar de menos» va al revés: «mi manchi» (me faltas) = te echo de menos.
+1 l'amore (m)|L'amore è importante
+2 la paura|La paura è normale
+3 la gioia|La gioia del bambino è grande
+4 la fortuna|Hai fortuna
+5 la sorpresa|È stata una bella sorpresa
+6 nervoso|Sono nervoso per l'esame
+7 preoccupato|Mia madre è [preoccupata]
+8 orgoglioso/fiero|Sono orgoglioso di te
+9 geloso|Suo marito è geloso
+10 contento|Sono contento del mio lavoro
+11 solo|Si sente solo
+12 odiare|[Odio] il rumore
+13 il rumore|Che cos'è quel rumore?
+14 sperare|[Spero] che tu stia bene
+15 il sogno|Ho fatto un sogno strano
+16 sorridere|Il neonato [sorride]
+17 il bacio|Ho dato un bacio a mia madre
+18 abbracciare|Lei [abbraccia] sua figlia
+19 sposarsi|Si sono [sposati] in estate
+20 il matrimonio|Il matrimonio è domani
+21 la coppia|È una coppia felice
+22 la sensazione|È una bella sensazione
+23 la verità|Lei ha detto la verità
+24 la bugia|È una bugia
+25 Sono molto contento/Sono molto contenta/Sono contentissimo
+26 Mi manchi
+27 Che sorpresa!
+28 Non avere paura/Non abbia paura
+29 Sono orgoglioso di te/Sono orgogliosa di te/Sono fiero di te
+30 Che peccato!
+S Il matrimonio
+s La sorella di Ana si sposa oggi.
+s È molto nervosa e anche felice.
+s All'improvviso piove molto.
+s Tutti sono preoccupati, ma lei sorride.
+s «La pioggia porta fortuna», dice la nonna.
+# 31
+T «Bisogna» + infinitivo = hay que: «bisogna provare». No cambia según la persona.
+1 la squadra|La mia squadra è forte
+2 vincere|Abbiamo [vinto] la partita
+3 la partita|La partita comincia alle sei
+4 la palla/il pallone|La palla è rossa
+5 il giocatore|Il giocatore è molto veloce
+6 allenarsi|Mi [alleno] due volte alla settimana
+7 la palestra|La palestra è aperta
+8 la piscina|La piscina è profonda
+9 il tennis|Gioco a tennis
+10 la pallacanestro/il basket|La pallacanestro è divertente
+11 saltare|Il gatto [salta] sul tavolo
+12 salire|[Saliamo] sulla montagna
+13 scendere|[Scendo] le scale
+14 la corsa/la gara|La corsa è domenica
+15 il premio|Lei ha vinto un premio
+16 l'esercizio (m)|L'esercizio è sano
+17 l'energia (f)|Oggi non ho energia
+18 la dieta|La sua dieta è molto sana
+19 l'abitudine (f)|Leggere è una buona abitudine
+20 evitare|[Evito] lo zucchero
+21 provare/cercare di|[Provo] a dormire di più
+22 migliorare|Voglio migliorare il mio spagnolo
+23 debole|Oggi mi sento debole
+24 il campione|È il campione del mondo
+25 Fai sport?/Pratichi qualche sport?/Fai qualche sport?
+26 Gioco a calcio il sabato/Il sabato gioco a calcio
+27 Chi ha vinto?
+28 Bisogna provare/Bisogna provarci
+29 Forza!/Coraggio!/Dai!
+30 Sono in forma
+S La corsa
+s Leo vuole vincere la corsa di domenica.
+s Si allena ogni giorno e mangia molto sano.
+s Domenica corre veloce, ma cade.
+s Una bambina aiuta Leo e corrono insieme.
+s Leo non vince, ma è orgoglioso.
+# 32
+T «Stare per» + infinitivo = estar a punto de: «sto per uscire». «Stare» + gerundio = estar haciendo: «sto pulendo».
+1 pulire|[Pulisco] la cucina
+2 riordinare/mettere in ordine|[Riordino] la mia camera
+3 la lavatrice|La lavatrice è rotta
+4 la scatola|La scatola è vuota
+5 lo specchio|Lo specchio è grande
+6 la lampada|La lampada è nuova
+7 l'armadio (m)|I vestiti sono nell'armadio
+8 il cuscino|Il cuscino è morbido
+9 lo zaino|Il mio zaino è pesante
+10 le forbici|Dove sono le forbici?
+11 la tazza|Una tazza di caffè
+12 riparare/aggiustare|Mio padre [ripara] la macchina
+13 mettere|[Metto] il libro sul tavolo
+14 togliere|[Tolgo] la sedia
+15 buttare/buttare via|Ho [buttato] le scarpe vecchie
+16 conservare/tenere|[Conservo] le foto
+17 traslocare|[Traslochiamo] domani
+18 affittare|[Affittiamo] un appartamento
+19 l'affitto (m)|L'affitto è caro
+20 il mobile|È un mobile antico
+21 il soffitto|Il soffitto è bianco
+22 comodo|Il divano è comodo
+23 asciutto/secco|L'asciugamano è asciutto
+24 bagnato|Il cane è bagnato
+25 È rotto/È rotta
+26 Mi aiuti a pulire?
+27 Bisogna portare fuori la spazzatura/Bisogna buttare la spazzatura
+28 Quant'è l'affitto?/Quanto costa l'affitto?
+29 Fai come a casa tua/Fai come se fossi a casa tua
+30 Presto mi trasferisco/Traslocherò presto/Mi trasferirò presto
+S Il trasloco
+s Oggi Ana e Leo traslocano.
+s Ci sono scatole in tutte le stanze.
+s La lavatrice è molto pesante e la scala è stretta.
+s Leo mette lo specchio in macchina, ma lo rompe.
+s La sera sono stanchi e contenti nella loro casa nuova.
+# 33
+T «Ne» sustituye a una cantidad: «ne voglio due» = quiero dos (de esos). «Ci» sustituye a un lugar: «ci vado» = voy allí.
+1 risparmiare|[Risparmio] soldi per il viaggio
+2 spendere|Ho [speso] troppi soldi
+3 prestare|Gli ho [prestato] la mia macchina
+4 restituire|Ho [restituito] il libro
+5 la moneta|Ho trovato una moneta
+6 la banconota|Una banconota da dieci euro
+7 il bancomat|Il bancomat non funziona
+8 il conto bancario|Ho un conto bancario
+9 la bolletta/la fattura|La bolletta è alta
+10 lo stipendio|Il mio stipendio è buono
+11 la tassa|La tassa è alta
+12 lo sconto|C'è uno sconto oggi
+13 l'offerta (f)|È una buona offerta
+14 cambiare|Voglio cambiare dei soldi
+15 firmare|[Firmi] qui, per favore
+16 il cliente|Il cliente aspetta
+17 l'assicurazione (f)|L'assicurazione è cara
+18 rubare|Hanno [rubato] la mia bicicletta
+19 il ladro|Il ladro è corso via
+20 totale|Il prezzo totale è alto
+21 valere|L'orologio [vale] molti soldi
+22 il debito|Il debito è grande
+23 il resto|Ecco il suo resto
+24 pubblico|È un parco pubblico
+25 Dove c'è un bancomat?/Dov'è un bancomat?
+26 C'è uno sconto per studenti?/C'è uno sconto per gli studenti?
+27 Voglio cambiare dei soldi/Vorrei cambiare dei soldi
+28 Firmi qui, per favore
+29 Mi presti dieci euro?/Puoi prestarmi dieci euro?
+30 Tenga il resto
+S La bicicletta
+s Leo ha risparmiato soldi per un anno.
+s Finalmente ha comprato una bicicletta cara.
+s Due giorni dopo, un ladro ha rubato la bicicletta.
+s Leo ha chiamato la polizia e l'assicurazione.
+s Ana gli ha prestato la sua vecchia bicicletta.
+# 34
+T «Tener razón» es «avere ragione» y «estar equivocado», «avere torto» o «sbagliarsi».
+1 l'esempio (m)|È un buon esempio
+2 l'opinione (f)|È la mia opinione
+3 per esempio/ad esempio|Mi piace la frutta, per esempio le mele
+4 certo/certamente|Certo che posso
+5 spiegare|L'insegnante [spiega] la parola
+6 mostrare/far vedere|Gli [mostro] la foto
+7 promettere|[Prometto] di chiamare domani
+8 litigare|I miei vicini [litigano] spesso
+9 essere d'accordo|[Sono d'accordo] con te
+10 avere ragione|[Hai ragione]
+11 avere torto/sbagliarsi|[Hai torto]
+12 se|Se piove, resto a casa
+13 anche se|Esco anche se piove
+14 quindi/così|Sono stanco, quindi dormo
+15 inoltre|È economico e inoltre è buono
+16 su|Un libro [sugli] animali
+17 il tema/l'argomento|Il tema è interessante
+18 la ragione/il motivo|Qual è la ragione?
+19 il consiglio|È un buon consiglio
+20 la barzelletta|La barzelletta è vecchia
+21 ad alta voce|Leggo ad alta voce
+22 silenzioso|Il bambino è silenzioso
+23 attenzione/attento|[Attenti] al cane
+24 il favore|Posso chiederti un favore?
+25 Che cosa ne pensi?/Cosa ne pensi?/Che ne pensi?/Cosa pensi?
+26 Credo di sì/Penso di sì
+27 Credo di no/Penso di no
+28 Hai ragione/Ha ragione
+29 Puoi spiegarmelo?/Me lo puoi spiegare?
+30 Cambiamo argomento/Cambiamo discorso
+S Il consiglio
+s Leo ha litigato con il suo capo.
+s Chiede consiglio ad Ana.
+s «Credo che il tuo capo abbia ragione», dice lei.
+s Leo non è d'accordo, ma ci pensa.
+s Il giorno dopo parla con il suo capo e va tutto bene.
+# 35
+T El futuro: «parlerò, parlerai, parlerà». Irregulares muy usados: «sarò» (seré), «avrò» (tendré), «andrò» (iré).
+1 il futuro|Il futuro è importante
+2 il corso|Il corso comincia in autunno
+3 superare/passare|Ho [superato] l'esame
+4 bocciare/non passare|L'hanno [bocciato] all'esame
+5 il voto|Ho un buon voto
+6 i compiti|I compiti sono difficili
+7 la materia|La storia è la mia materia preferita
+8 la matematica|La matematica è difficile
+9 la scienza|La scienza è interessante
+10 l'arte (f)|Mi piace l'arte
+11 il dizionario|Cerco la parola nel dizionario
+12 la lezione|La lezione è corta
+13 praticare/esercitarsi|Mi [esercito] ogni giorno
+14 ripetere|[Ripeto] la frase
+15 tradurre|[Traduco] una lettera
+16 la meta/l'obiettivo|La mia meta è parlare bene
+17 l'opportunità (f)/l'occasione|È una buona opportunità
+18 decidere|Ho [deciso] di viaggiare da solo
+19 cambiare idea|Ho [cambiato idea]
+20 diventare|Voglio diventare medico
+21 raggiungere|Abbiamo [raggiunto] la nostra meta
+22 può darsi/forse|[Può darsi] che domani piova|Ojo: «possibilmente» significa «si es posible».
+23 spero che/speriamo che|Spero che ci sia il sole
+24 il successo|La festa è stata un successo
+25 Che cosa vuoi diventare?/Cosa vuoi diventare?/Cosa vuoi fare da grande?
+26 Studierò medicina/Voglio studiare medicina
+27 Un giorno vivrò all'estero
+28 Ce l'ho fatta!
+29 Non ho ancora deciso/Non l'ho ancora deciso
+30 Lo farò domani/Lo faccio domani
+S La decisione di Ana
+s Ana deve decidere il suo futuro.
+s Ha superato tutti gli esami con buoni voti.
+s Può lavorare qui o studiare all'estero.
+s Leo sarà triste, ma dice: «È una grande opportunità».
+s Ana decide di studiare un anno in Italia.
+# 36
+T Los meses van en minúscula y con «a» o «in»: «a maggio», «in maggio».
+1 il Natale|Il Natale è a dicembre
+2 il Capodanno|Festeggiamo il Capodanno insieme
+3 festeggiare/celebrare|[Festeggiamo] il mio compleanno
+4 la tradizione|È una tradizione antica
+5 la cultura|Mi interessa la cultura
+6 gennaio|Gennaio è molto freddo
+7 febbraio|Febbraio è corto
+8 marzo|A marzo comincia la primavera
+9 aprile|Ad aprile piove molto
+10 maggio|Maggio è bello
+11 giugno|Viaggio a giugno
+12 luglio|A luglio fa caldo
+13 agosto|Ad agosto sono in vacanza
+14 settembre|La scuola comincia a settembre
+15 ottobre|Sono nato a ottobre
+16 novembre|Novembre è grigio
+17 dicembre|A dicembre fa freddo
+18 l'invitato (m)|L'invitato porta il vino
+19 la torta|La torta è dolce
+20 la candela|La candela è rossa
+21 il palloncino|Il bambino vuole un palloncino
+22 decorare|[Decoriamo] la casa
+23 augurare|Ti [auguro] buona fortuna
+24 la generazione|La mia generazione è diversa
+25 Buon Natale!
+26 Buon anno!/Felice anno nuovo!
+27 Quand'è il tuo compleanno?/Quando è il tuo compleanno?
+28 Grazie per l'invito/Grazie dell'invito
+29 Salute!/Cin cin!
+30 È una tradizione di qui/È una tradizione locale
+S Capodanno in Italia
+s Ana festeggia il Capodanno in Italia.
+s I suoi amici decorano la casa e fanno una torta.
+s A mezzanotte tutti festeggiano in strada.
+s È una tradizione indossare qualcosa di rosso.
+s Ana chiama Leo e dice: «Buon anno!».

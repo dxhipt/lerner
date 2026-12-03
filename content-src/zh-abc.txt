@@ -1,0 +1,53 @@
+T El chino no tiene alfabeto: cada carácter es una sílaba con significado. El pinyin la escribe con nuestras letras, y la tilde indica el tono. Cambiar el tono cambia la palabra.
+# Los cuatro tonos
+妈|mā|Primer tono: alto y plano, como una nota sostenida.|妈妈 (māma): mamá
+麻|má|Segundo tono: sube, como al preguntar «¿sí?».|麻烦 (máfan): molestia
+马|mǎ|Tercer tono: baja y vuelve a subir.|马 (mǎ): caballo
+骂|mà|Cuarto tono: cae de golpe, como una orden.|骂 (mà): regañar
+吗|ma|Tono neutro: corto y sin fuerza. Convierte la frase en pregunta.|你好吗？ (nǐ hǎo ma?): ¿cómo estás?
+# Sonidos del pinyin: aire y silbidos
+八|bā|La «b» es una «p» española, sin aire.|八 (bā): ocho
+怕|pà|La «p» lleva un soplo de aire.|怕 (pà): tener miedo
+大|dà|La «d» es una «t» española, sin aire.|大 (dà): grande
+他|tā|La «t» lleva un soplo de aire.|他 (tā): él
+高|gāo|La «g» es una «k» suave, sin aire.|高 (gāo): alto
+看|kàn|La «k» lleva un soplo de aire.|看 (kàn): mirar
+# Sonidos del pinyin: j, q, x
+家|jiā|La «j» es una «ch» suave con la lengua delante.|家 (jiā): casa, familia
+七|qī|La «q» es una «ch» con aire y sonrisa.|七 (qī): siete
+小|xiǎo|La «x» es una «sh» suave con sonrisa.|小 (xiǎo): pequeño
+女|nǚ|La «ü»: pon labios de «u» y di «i».|女 (nǚ): mujer
+# Sonidos del pinyin: zh, ch, sh, r
+中|zhōng|«zh»: una «ch» con la lengua hacia atrás.|中国 (Zhōngguó): China
+吃|chī|«ch» con la lengua atrás y aire. La «i» casi no suena.|吃 (chī): comer
+水|shuǐ|«sh» con la lengua hacia atrás.|水 (shuǐ): agua
+热|rè|La «r»: como «sh», pero vibrando la voz.|热 (rè): caliente
+# Sonidos del pinyin: z, c, s
+早|zǎo|La «z» suena «ts», sin aire.|早上 (zǎoshang): mañana
+菜|cài|La «c» suena «ts» con aire. Nunca «k».|菜 (cài): plato, verdura
+三|sān|Como la «s».|三 (sān): tres
+# Primeros caracteres: números
+一|yī|Uno. Un trazo.|一月 (yīyuè): enero
+二|èr|Dos. Dos trazos.|二月 (èryuè): febrero
+四|sì|Cuatro.|四月 (sìyuè): abril
+五|wǔ|Cinco.|五月 (wǔyuè): mayo
+六|liù|Seis.|六月 (liùyuè): junio
+九|jiǔ|Nueve.|九月 (jiǔyuè): septiembre
+十|shí|Diez. Once es 十一: diez y uno.|十月 (shíyuè): octubre
+# Primeros caracteres: dibujos
+人|rén|Persona: dos piernas que andan.|好人 (hǎorén): buena persona
+口|kǒu|Boca: una boca abierta.|人口 (rénkǒu): población
+日|rì|Sol, día: un sol cuadrado.|生日 (shēngrì): cumpleaños
+月|yuè|Luna, mes: una luna creciente.|月亮 (yuèliang): luna
+山|shān|Montaña: tres picos.|火山 (huǒshān): volcán
+木|mù|Madera: un árbol con raíces.|木头 (mùtou): madera
+火|huǒ|Fuego: llamas.|火车 (huǒchē): tren, «coche de fuego»
+# Primeros caracteres: combinaciones
+好|hǎo|Bueno: 女 (mujer) + 子 (niño).|你好 (nǐ hǎo): hola
+明|míng|Claro: 日 (sol) + 月 (luna).|明天 (míngtiān): mañana
+林|lín|Bosque: dos árboles.|森林 (sēnlín): bosque
+休|xiū|Descansar: 人 (persona) junto a 木 (árbol).|休息 (xiūxi): descansar
+你|nǐ|Tú: a la izquierda, 亻, la persona.|你们 (nǐmen): vosotros
+我|wǒ|Yo.|我们 (wǒmen): nosotros
+是|shì|Ser.|不是 (bú shì): no ser
+不|bù|No.|不好 (bù hǎo): mal

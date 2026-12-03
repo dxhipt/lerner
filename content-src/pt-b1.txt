@@ -1,0 +1,532 @@
+# 37
+T «Acho que» va con indicativo: «acho que é caro». En negativo cambia a subjuntivo: «não acho que seja caro».
+1 achar/opinar|[Acho] que é caro demais
+2 na minha opinião|Na minha opinião, é uma boa ideia
+3 a vantagem|A vantagem é o preço
+4 a desvantagem|A desvantagem é o barulho
+5 o fato|É um fato conhecido
+6 no entanto/porém|É caro; no entanto, compro
+7 por isso|Chove, por isso fico em casa
+8 por um lado|Por um lado é barato, mas é pequeno
+9 pelo menos/ao menos|Pelo menos temos tempo
+10 em geral|Em geral estou contente
+11 especialmente/principalmente|Gosto de fruta, especialmente maçãs
+12 o ponto de vista|Entendo seu ponto de vista
+13 criticar|Ele sempre [critica] seu chefe
+14 convencer|Ela me [convenceu]
+15 duvidar|[Duvido] da história dele
+16 claro|A resposta é [clara]
+17 necessário|Não é necessário
+18 útil|O dicionário é útil
+19 inútil|A discussão é inútil
+20 a discussão|A discussão foi longa
+21 aceitar|[Aceito] sua ideia
+22 recusar/rejeitar|[Recusaram] a oferta
+23 objetivo|Um jornal deve ser objetivo
+24 o argumento|É um bom argumento
+25 Do meu ponto de vista
+26 Não tenho certeza/Não estou certo
+27 Concordo totalmente/Estou totalmente de acordo/Concordo plenamente
+28 Não faz sentido/Isso não faz sentido
+29 O que você acha disso?/O que acha disso?
+30 Por um lado sim, por outro não
+S Cidade ou interior?
+s A Ana e o Leo discutem: é melhor a cidade ou o [interior=pueblo, zona rural]?
+s Na opinião do Leo, a cidade tem mais vantagens.
+s A Ana diz que o interior é mais saudável e tranquilo.
+s No final, nenhum convence o outro.
+s No entanto, concordam em uma coisa: vivem bem juntos.
+# 38
+T «Tenho trabalhado» no es «he trabajado» sino «vengo trabajando últimamente». Para lo demás, el pasado simple.
+1 a entrevista|A entrevista é amanhã
+2 a vaga/o cargo|A vaga é interessante
+3 se candidatar a/solicitar|[Me candidatei à] vaga
+4 o contrato|Assinei o contrato
+5 o currículo|Enviei meu currículo
+6 a habilidade|É uma habilidade útil
+7 a responsabilidade|Tenho muita responsabilidade
+8 o funcionário/o empregado|O funcionário chegou atrasado
+9 contratar|[Contrataram] meu irmão
+10 demitir/despedir|[Demitiram] dez pessoas
+11 o desemprego|O desemprego é um problema
+12 o projeto|O projeto é importante
+13 o sucesso profissional|O sucesso profissional dela é grande
+14 a tarefa|A tarefa é difícil
+15 organizar|[Organizo] as reuniões
+16 o horário|Meu horário é bom
+17 o tempo integral|Trabalho em tempo integral
+18 a formação/o treinamento|A formação dura um ano
+19 a profissão|É uma profissão interessante
+20 o engenheiro|Minha irmã é [engenheira]
+21 o advogado|Preciso de um advogado
+22 o cozinheiro|O cozinheiro é famoso
+23 pontual|Sempre sou pontual
+24 o benefício|O carro é um benefício
+25 Tenho três anos de experiência
+26 Por que o senhor quer trabalhar aqui?/Por que você quer trabalhar aqui?/Por que quer trabalhar aqui?
+27 Quando pode começar?/Quando você pode começar?
+28 Trabalho bem em equipe/Eu trabalho bem em equipe
+29 Estou procurando trabalho/Estou procurando emprego/Estou à procura de emprego
+30 Vamos ligar em breve/Ligaremos em breve/Vamos ligar para você em breve
+S A entrevista
+s O Leo tem uma entrevista em uma empresa grande.
+s Está nervoso, mas chega pontual.
+s «Por que você quer esta vaga?», pergunta a chefe.
+s «Porque gosto de organizar projetos», responde o Leo.
+s Uma semana depois, assina o contrato.
+# 39
+T Las palabras en -ción son -ção («poluição», «solução») y siempre femeninas. Plural: «soluções».
+1 o meio ambiente|Protegemos o meio ambiente
+2 o clima|O clima é seco aqui
+3 a mudança climática|A mudança climática é perigosa
+4 a poluição|A poluição é um problema grave
+5 proteger|Queremos proteger a floresta
+6 destruir|O fogo [destruiu] a casa
+7 reciclar|[Reciclamos] o papel
+8 o plástico|A garrafa é de plástico
+9 o vidro|A mesa é de vidro
+10 a eletricidade|A eletricidade é cara
+11 a temperatura|A temperatura está alta hoje
+12 a tempestade|A tempestade chegou à noite
+13 a enchente/a inundação|A enchente destruiu a ponte
+14 a seca|A seca durou dois anos
+15 o planeta|Só temos um planeta
+16 a espécie|É uma espécie rara
+17 reduzir|Devemos reduzir o lixo
+18 aumentar|Os preços [aumentam]
+19 desperdiçar|Não devemos desperdiçar água
+20 a solução|Procuramos uma solução
+21 a causa|A causa é clara
+22 a consequência|É uma consequência grave
+23 o combustível|O combustível é caro
+24 natural|É um produto natural
+25 É preciso proteger a natureza/Temos que proteger a natureza
+26 Usamos plástico demais/Usamos muito plástico
+27 Devemos mudar alguma coisa/Precisamos mudar alguma coisa/Devemos mudar algo
+28 A água é vida/Água é vida
+29 Cada pequeno passo conta
+30 Vou de bicicleta para poluir menos/Ando de bicicleta para poluir menos
+S O rio limpo
+s O rio da vila estava cheio de plástico.
+s A poluição era um problema grave para os animais.
+s A Ana organizou um grupo de cinquenta vizinhos.
+s Todo sábado limpavam uma parte do rio.
+s Hoje a água está limpa e há peixes outra vez.
+# 40
+T Dos pasados, como en español: «falava» (hablaba) describe; «falou» (habló) cuenta lo que ocurrió.
+1 a sociedade|A sociedade muda rápido
+2 o governo|O governo tem um plano
+3 o presidente|O presidente falou ontem
+4 a lei|A nova lei é importante
+5 o direito|É nosso direito
+6 votar|[Votei] no domingo
+7 as eleições/a eleição|As eleições são em maio
+8 o cidadão|Cada cidadão pode votar
+9 a política|A política não me interessa
+10 a economia|A economia está melhor
+11 a liberdade|A liberdade é um direito
+12 a paz|Queremos a paz
+13 a violência|Odeio a violência
+14 a pobreza|A pobreza é um problema grave
+15 a igualdade|Lutamos pela igualdade
+16 lutar|Ela [luta] por seus direitos
+17 a manifestação/o protesto|A manifestação foi tranquila
+18 o jornalista|O jornalista faz muitas perguntas
+19 o crime|O crime foi no parque
+20 a prisão/a cadeia|O ladrão está na prisão
+21 a vítima|A vítima está no hospital
+22 a testemunha|A testemunha viu o acidente
+23 a pesquisa|A pesquisa é interessante
+24 estrangeiro|Aprendo uma língua [estrangeira]
+25 Você ouviu as notícias?/Ouviu as notícias?/Você viu as notícias?
+26 Li no jornal/Eu li no jornal
+27 É um assunto complicado/É um tema complicado
+28 Todos têm os mesmos direitos
+29 Em quem você vai votar?/Em quem vai votar?
+30 A situação está melhorando
+S A jornalista
+s A Ana trabalha agora para um jornal pequeno.
+s Escreve sobre uma nova lei do governo.
+s Fala com vizinhos, estudantes e um advogado.
+s Alguns são a favor e outros são contra.
+s Seu artigo é objetivo e muita gente o lê.
+# 41
+T «Adorar» es encantar: «adoro ler» = me encanta leer. No lleva «de», a diferencia de «gostar de».
+1 o romance|O romance é muito longo
+2 o escritor|O escritor mora em uma ilha
+3 o autor|Quem é o autor?
+4 o personagem|É um personagem divertido
+5 o ator|O ator é bonito
+6 o diretor|O diretor é jovem
+7 a cena|A cena é triste
+8 o final/o fim|Não gosto do final
+9 o quadro|O quadro é muito caro
+10 o pintor|O pintor usa muitas cores
+11 pintar|[Pinto] a parede
+12 desenhar|Minha filha [desenha] um cavalo
+13 a exposição|A exposição abre hoje
+14 o público|O público está contente
+15 o palco|A cantora está no palco
+16 o poema|O poema é curto
+17 o conto/a história|Leio um conto para meu filho
+18 o título|O título é estranho
+19 a peça de teatro/a peça|A peça de teatro dura duas horas
+20 o sucesso de vendas/o best-seller|O romance dela é um sucesso de vendas
+21 emocionante|O jogo foi emocionante
+22 conhecido|É um ator conhecido
+23 recomendar|[Recomendo] este livro
+24 descrever|[Descreva] a pessoa
+25 É sobre o quê?/Do que se trata?/Sobre o que é?
+26 É sobre uma família/Trata de uma família
+27 Eu te recomendo/Recomendo para você/Eu recomendo
+28 O final me surpreendeu
+29 Adoro ler/Eu adoro ler/Amo ler
+30 É baseada em uma história real/É baseado em uma história real/É baseada em fatos reais
+S O quadro esquecido
+s O Leo encontrou um quadro velho na casa da sua avó.
+s Mostrava um lago com uma lua grande.
+s Um pintor conhecido viu o quadro e sorriu.
+s «Eu pintei isto há cinquenta anos», disse.
+s «Foi um presente para sua avó».
+# 42
+T «Conseguir» + infinitivo = lograr, poder: «não consigo abrir» = no consigo abrirlo.
+1 a tecnologia|A tecnologia muda rápido
+2 a máquina|A máquina faz café
+3 o robô|O robô limpa o chão
+4 inventar|Quem [inventou] o telefone?
+5 descobrir|[Descobriram] um planeta novo
+6 pesquisar/investigar|Ela [pesquisa] o clima
+7 o cientista|O cientista tem uma ideia
+8 o experimento/a experiência|O experimento funcionou
+9 o resultado|O resultado é bom
+10 o espaço|O robô está no espaço
+11 o foguete|O foguete sai amanhã
+12 os dados|Os dados estão no computador
+13 a rede|A rede não funciona hoje
+14 a ferramenta|É uma ferramenta útil
+15 o botão|O botão vermelho é para desligar
+16 a pilha|O rádio precisa de uma pilha
+17 automático|A porta é [automática]
+18 desenvolver|[Desenvolvemos] um aplicativo
+19 o método|O método é simples
+20 simples|A solução é simples
+21 complicado|A máquina é [complicada]
+22 medir|[Meço] a mesa
+23 comparar|[Comparo] os preços
+24 a inteligência|A inteligência não é tudo
+25 Como funciona?
+26 Aperte este botão/Aperta este botão/Aperte esse botão
+27 Parou de funcionar
+28 É preciso atualizar/Tem que atualizar
+29 A tecnologia nos ajuda
+30 Não me lembro da senha/Não lembro a senha/Não lembro da senha
+S O robô de cozinha
+s O Leo comprou uma máquina que cozinha sozinha.
+s Leu as [instruções=instrucciones], mas eram complicadas.
+s Apertou o botão errado e a máquina começou a falar chinês.
+s A Ana pesquisou o problema e encontrou a solução em dois minutos.
+s «A tecnologia é simples», disse, «se você lê até o final».
+# 43
+T «Namorado/a» es novio/a. «Noivo/a» es prometido/a. «Namorar» = salir con alguien.
+1 a relação/o relacionamento|A relação deles é boa
+2 a amizade|A amizade é importante
+3 confiar|[Confio] em você
+4 a confiança|A confiança é necessária
+5 respeitar|[Respeito] sua opinião
+6 perdoar|Ela me [perdoou]
+7 pedir desculpas/se desculpar|[Pedi desculpas] à minha mãe
+8 o segredo|É um segredo
+9 mentir|Ele nunca [mente]
+10 o namorado|O namorado dela é simpático
+11 a namorada|Minha namorada mora em Paris
+12 se apaixonar|[Me apaixonei] no verão
+13 se separar|Meus pais [se separaram]
+14 o divórcio|O divórcio foi difícil
+15 apoiar|Minha família me [apoia]
+16 sentir falta de/ter saudade de|[Sinto falta da] minha família
+17 o colega de apartamento|Meu colega de apartamento cozinha bem
+18 o parente|Visitamos um parente
+19 o primo|Meu primo mora no norte
+20 o tio|Meu tio tem uma fazenda
+21 a tia|Minha tia é enfermeira
+22 o sobrinho|Meu sobrinho tem dois anos
+23 honesto|É um homem honesto
+24 paciente|O professor é paciente
+25 Nós nos damos bem/A gente se dá bem/Nos damos bem
+26 Você pode confiar em mim/Pode confiar em mim
+27 Sinto muito/Me desculpe/Desculpa mesmo
+28 Não foi minha culpa/Não foi culpa minha/A culpa não foi minha
+29 Você me perdoa?/Me perdoa?
+30 Nós nos conhecemos há anos/A gente se conhece há anos/Nos conhecemos há anos
+S Um segredo
+s O primo do Leo contou um segredo a ele.
+s O Leo, sem pensar, contou tudo para a Ana.
+s O primo perdeu a confiança nele.
+s O Leo pediu desculpas e prometeu não mentir nunca.
+s Um mês depois, seu primo o perdoou.
+# 44
+T «Deve haver» = debe de haber. «Deve ser» = debe de ser: «Deve ser um erro».
+1 resolver/solucionar|[Resolvemos] o problema
+2 a situação|A situação é difícil
+3 a dificuldade|É uma dificuldade pequena
+4 reclamar|O cliente [reclama]
+5 a reclamação/a queixa|Tenho uma reclamação
+6 o atraso|O atraso é de uma hora
+7 cancelar|[Cancelaram] o voo
+8 a bagagem|Minha bagagem não chegou
+9 a culpa|É minha culpa
+10 o perigo|Não há perigo
+11 a emergência|É uma emergência
+12 urgente|É uma mensagem urgente
+13 impossível|É impossível hoje
+14 a possibilidade|Há outra possibilidade
+15 a tentativa|É minha segunda tentativa
+16 fracassar|O plano [fracassou]
+17 substituir/trocar|[Substituí] a bateria
+18 avisar|Me [avise] amanhã
+19 a permissão/a autorização|Tenho permissão de trabalho
+20 proibido|É proibido fumar
+21 permitido|É permitido nadar aqui
+22 a regra|A regra é simples
+23 a multa|Paguei uma multa
+24 a paciência|Não tenho paciência
+25 Quero fazer uma reclamação/Gostaria de fazer uma reclamação
+26 Deve haver um erro/Deve ter um erro/Deve ser um erro
+27 O que podemos fazer?/O que a gente pode fazer?
+28 Não é tão grave
+29 É urgente
+30 Vamos encontrar uma solução/Vamos achar uma solução
+S O voo cancelado
+s Cancelaram o voo da Ana por causa de uma tempestade.
+s Além disso, sua bagagem estava em outro aeroporto.
+s Muitos clientes reclamaram em voz alta.
+s A Ana esperou com paciência e falou com uma funcionária.
+s Meia hora depois, tinha um voo novo e um hotel grátis.
+# 45
+T «Demorar» = tardar: «Quanto tempo demora?». «Dirigir» es conducir un coche.
+1 o viajante|O viajante está cansado
+2 a aventura|Foi uma grande aventura
+3 o destino|Nosso destino é uma ilha
+4 a costa/o litoral|A costa é muito bonita
+5 o vale|A vila fica em um vale
+6 o deserto|O deserto é seco
+7 a selva|A selva é perigosa
+8 o porto|O barco está no porto
+9 a rodovia/a estrada|A rodovia está fechada
+10 o posto de gasolina|Procuro um posto de gasolina
+11 dirigir|[Dirijo] até o trabalho
+12 o motorista|O motorista é gentil
+13 a carteira de motorista|Tenho carteira de motorista
+14 estacionar|Não se pode estacionar aqui
+15 a roda|A roda está quebrada
+16 o passageiro|Cada passageiro tem uma passagem
+17 se atrasar/atrasar|O trem [se atrasa]
+18 a alfândega|Esperamos na alfândega
+19 o visto|Preciso de um visto
+20 a embaixada|A embaixada fica no centro
+21 a moeda|A moeda do país é o euro
+22 o costume|É um costume estranho
+23 explorar|[Exploramos] a selva
+24 se perder|[Nos perdemos] na floresta
+25 Onde posso estacionar?
+26 O pneu furou/Furou um pneu/Meu pneu furou
+27 Preciso de um visto?/Preciso de visto?
+28 Encha o tanque, por favor/Pode encher o tanque, por favor/Complete o tanque, por favor
+29 Quanto tempo demora?/Quanto tempo leva?/Quanto demora?
+30 Viajar abre a mente
+S Perdidos no vale
+s A Ana e o Leo alugaram um carro para explorar a costa.
+s Eles se perderam em um vale sem conexão.
+s Além disso, uma roda quebrou à noite.
+s Um motorista de [caminhão=camión] os ajudou e os convidou para jantar.
+s Foi a melhor aventura da viagem.
+# 46
+T «Perceber» = darse cuenta: «percebi o erro». «Reparar» también: «reparei que estava triste».
+1 a mente|A mente precisa descansar
+2 a memória|Tenho memória ruim
+3 a atenção|Preciso da sua atenção
+4 se concentrar|Não consigo [me concentrar]
+5 o estresse|O estresse faz mal à saúde
+6 relaxar|[Relaxo] com música
+7 se acostumar com|[Me acostumei com] o barulho
+8 o comportamento|O comportamento dele é estranho
+9 a personalidade|Ela tem uma personalidade forte
+10 a atitude|Ele tem uma boa atitude
+11 corajoso|A menina é [corajosa]
+12 preguiçoso|Meu gato é preguiçoso
+13 trabalhador|Meu pai é muito trabalhador
+14 egoísta|Não seja egoísta
+15 generoso|Minha avó é [generosa]
+16 curioso|O gato é curioso
+17 educado|O garçom é educado
+18 grosseiro/mal-educado|O cliente foi grosseiro
+19 perceber/se dar conta de|[Percebi] o erro
+20 imaginar|[Imagino] uma casa na praia
+21 sonhar|[Sonhei] com meu avô
+22 o pensamento|É um pensamento bonito
+23 a decisão|É uma decisão difícil
+24 a vontade/a força de vontade|Ela tem uma vontade forte
+25 Estou sob muito estresse/Estou muito estressado/Estou muito estressada
+26 Preciso de um descanso/Preciso de uma pausa
+27 Percebi uma coisa/Eu percebi uma coisa/Me dei conta de uma coisa
+28 Não me importo/Não me importa/Não ligo
+29 Não tenha pressa/Leve o tempo que precisar/Sem pressa
+30 Confie em você mesmo/Confie em si mesmo/Confie em você mesma
+S Aprender a parar
+s O Leo trabalhava demais e não conseguia se concentrar.
+s Tinha memória ruim e dormia pouco por causa do estresse.
+s A Ana percebeu e deu um conselho a ele.
+s «Caminhe meia hora todo dia, sem celular».
+s No começo foi difícil, mas agora o Leo se sente melhor.
+# 47
+T La pasiva con «foi» es muy común: «foi construído» = fue construido, se construyó.
+1 o século|A ponte é do século passado
+2 o rei|O rei morava no castelo
+3 a rainha|A rainha era inteligente
+4 o povo|O povo queria liberdade
+5 o soldado|O soldado voltou para casa
+6 o inimigo|Meu inimigo agora é meu amigo
+7 a batalha|A batalha durou três dias
+8 a revolução|A revolução mudou o país
+9 a independência|Comemoramos a independência
+10 a religião|A religião é importante para ela
+11 o deus|Era o deus do mar
+12 o monumento|O monumento fica na praça
+13 construir|[Construíram] uma igreja
+14 fundar|O rei [fundou] a cidade
+15 a época|Foi uma época difícil
+16 a origem|A origem da palavra é antiga
+17 existir|O castelo ainda [existe]
+18 desaparecer/sumir|Meu gato [desapareceu]
+19 aparecer|De repente [apareceu] um urso
+20 a descoberta|Foi uma descoberta importante
+21 o continente|A África é um continente
+22 a população|A população aumenta
+23 mundial|É um problema mundial
+24 o herói|O soldado é um herói
+25 Quando foi construído?/Quando foi construída?
+26 Foi construído há cem anos/Foi construída há cem anos
+27 Naquela época
+28 Tem uma história interessante
+29 Foi há séculos/Foi séculos atrás
+30 É preciso aprender com o passado/Temos que aprender com o passado
+S A rainha e a ponte
+s Há séculos, um rio separava dois povos inimigos.
+s Todo ano havia uma batalha.
+s A rainha decidiu construir uma ponte em vez de castelos.
+s As pessoas começaram a vender, conversar e se casar.
+s A ponte ainda existe e é um [símbolo=símbolo] de paz.
+# 48
+T El trato formal es «o senhor / a senhora»: «O senhor pode assinar aqui?».
+1 o formulário|O formulário é longo
+2 preencher|[Preencho] o formulário
+3 o documento|O documento está na mesa
+4 a carteira de identidade/o RG|Minha carteira de identidade é nova
+5 o sobrenome|Meu sobrenome é López
+6 a data|Qual é a data de hoje?
+7 a assinatura|Falta sua assinatura
+8 o atestado/o certificado|Preciso de um atestado médico
+9 a cópia|Preciso de uma cópia
+10 imprimir|[Imprimi] o documento
+11 o prazo|O prazo termina amanhã
+12 o pacote/a encomenda|O pacote chegou ontem
+13 o selo|Compro um selo
+14 o envelope|O envelope está vazio
+15 o proprietário/o dono|O proprietário mora no exterior
+16 o conserto/a reparação|O conserto é caro
+17 o empréstimo|Pedimos um empréstimo
+18 o recibo|Guardo o recibo
+19 disponível|O quarto está disponível
+20 válido|Meu passaporte é válido
+21 obrigatório|O seguro é obrigatório
+22 a solicitação/o pedido|Enviei a solicitação ontem
+23 a informação|Preciso de mais [informações]
+24 a fila|A fila é muito longa
+25 De quais documentos preciso?/Que documentos preciso?/Quais documentos são necessários?
+26 Preencha este formulário
+27 Pode me dar uma cópia?/Você pode me dar uma cópia?
+28 Onde tenho que assinar?/Onde devo assinar?/Onde eu assino?
+29 Gostaria de marcar um horário/Queria marcar um horário/Eu gostaria de marcar um horário
+30 Meu passaporte venceu/Meu passaporte expirou/Meu passaporte está vencido
+S Um dia de fila
+s O Leo precisava de um certificado para o novo apartamento.
+s Esperou duas horas em uma fila longuíssima.
+s «Falta uma cópia do seu passaporte», disse a funcionária.
+s O Leo voltou para casa, imprimiu a cópia e esperou outra vez.
+s Quando chegou sua [vez=turno], o escritório já estava fechado.
+# 49
+T «Apesar de» va con infinitivo o nombre: «apesar da chuva», «apesar de chover».
+1 na verdade/na realidade|Na verdade, não é tão caro
+2 de fato|De fato, moro muito perto
+3 infelizmente|Infelizmente, não tenho tempo
+4 por sorte/felizmente|Por sorte, o trem chegou atrasado
+5 apesar de|Saímos [apesar da] chuva
+6 em vez de/em lugar de|Bebo chá em vez de café
+7 enquanto|Cozinho enquanto escuto o rádio
+8 até|Trabalho até as seis
+9 desde|Moro aqui desde janeiro
+10 exceto/menos|Todos vieram, exceto o Leo
+11 segundo/de acordo com|Segundo o jornal, amanhã chove
+12 tanto|Não trabalhe tanto
+13 mal/quase não|Mal durmo
+14 de qualquer forma/de qualquer jeito|De qualquer forma, obrigado
+15 no começo/no início|No começo foi difícil
+16 no final/no fim|No final ganhamos
+17 enquanto isso|Enquanto isso, preparo o jantar
+18 provavelmente|Provavelmente ele chega amanhã
+19 obviamente|Obviamente, ele está cansado
+20 exatamente|São exatamente três horas
+21 completamente/totalmente|Estou completamente certo
+22 recentemente|Recentemente compramos um carro
+23 de propósito|Ele fez de propósito
+24 qualquer um/qualquer pessoa|Qualquer um pode fazer isso
+25 A propósito/Por falar nisso/Aliás
+26 Antes tarde do que nunca
+27 Em outras palavras
+28 Isso depende do tempo/Depende do tempo
+29 Que eu saiba, não
+30 Aconteça o que acontecer/Haja o que houver
+S Antes tarde do que nunca
+s O avô da Ana sempre quis aprender a nadar.
+s Infelizmente, nunca teve tempo.
+s Apesar dos seus oitenta anos, começou um curso.
+s No começo mal conseguia respirar na água.
+s No final atravessou a piscina, e todos comemoraram.
+# 50
+T Para soñar: «Se eu pudesse, viajaria». En el habla, «viajaria» se vuelve a menudo «viajava» o «ia viajar».
+1 o sonho|Meu sonho é viajar
+2 realizar|[Realizei] meu sonho
+3 a esperança|Ainda há esperança
+4 a mudança|A mudança é boa
+5 o passo|É um passo importante
+6 o risco|O risco é grande
+7 arriscar|Não quero arriscar meu dinheiro
+8 a aposentadoria|A aposentadoria está longe
+9 o negócio|Abriram um negócio
+10 o investimento|É um bom investimento
+11 criar|Criar filhos é difícil
+12 a felicidade|O dinheiro não é a felicidade
+13 o esforço|O esforço vale a pena
+14 o obstáculo|É só um obstáculo
+15 superar|[Superei] meu medo
+16 desistir/se render|Não quero desistir
+17 conseguir|[Consegui] a vaga
+18 o objetivo|Nosso objetivo é claro
+19 a idade adulta/a vida adulta|A idade adulta traz responsabilidade
+20 o caminho|Cada pessoa procura seu caminho
+21 grato/agradecido|Sou grato por tudo
+22 o orgulho|Ele sente orgulho da filha
+23 a aventura de viver|A aventura de viver começa hoje
+24 para sempre|Quero morar aqui para sempre
+25 Meu sonho é abrir um restaurante
+26 Não desista/Não desiste
+27 Se eu pudesse, viajaria pelo mundo/Se pudesse, viajaria pelo mundo
+28 Tudo é possível
+29 Valeu a pena
+30 Onde você se vê em dez anos?/Onde você se vê daqui a dez anos?
+S Dez anos depois
+s Há dez anos, a Ana e o Leo tinham um sonho.
+s Queriam abrir um pequeno hotel perto do mar.
+s Houve obstáculos, dívidas e muitas noites sem dormir.
+s Mas nunca desistiram, e hoje o hotel está cheio.
+s «Valeu a pena», diz a Ana, e o Leo sorri.

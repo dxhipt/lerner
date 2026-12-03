@@ -1,0 +1,861 @@
+# 1
+T Como en español, el sujeto se puede omitir: «sono Ana». «Ciao» sirve para hola y para adiós, entre amigos.
+1 ciao|Ciao, Ana
+2 arrivederci/ciao|Arrivederci, Leo
+3 sì|Sì, grazie
+4 no|No, grazie
+5 grazie|Grazie mille
+6 per favore/per piacere|Un caffè, per favore
+7 scusa/scusi|Scusa, non capisco
+8 io|Io sono Ana
+9 tu|E tu?
+10 lui|Lui è Leo
+11 lei|Lei è Ana
+12 essere|[Sono] spagnolo
+13 il nome|Il mio nome è Leo
+14 bene|Sto bene
+15 male|Sto male
+16 molto|Molto bene, grazie
+17 e|Ana e Leo
+18 il signore/signor|Buongiorno, [signor] López
+19 la signora|Buongiorno, signora López
+20 l'amico (m)|Leo è un mio amico
+21 il mio|Il mio amico è spagnolo
+22 di|Sono di Madrid
+23 qui/qua|Sono qui
+24 oggi|Oggi sto bene
+25 Buongiorno
+26 Buon pomeriggio/Buonasera
+27 Buonanotte
+28 Come stai?/Come va?/Come sta?
+29 Come ti chiami?/Come si chiama?
+30 Piacere/Piacere di conoscerti
+S Due amici
+s Ciao, sono Ana.
+s Sono spagnola.
+s Lui è Leo.
+s Leo è un mio amico.
+s Oggi stiamo molto bene.
+# 2
+T El plural cambia la vocal final: «ragazzo → ragazzi», «ragazza → ragazze». No se añade -s.
+1 noi|Noi siamo amici
+2 loro|Loro sono di qui
+3 l'uomo (m)|L'uomo è alto
+4 la donna|La donna è giovane
+5 il bambino|Il bambino è piccolo
+6 la bambina|La bambina è piccola
+7 la persona|È una brava persona
+8 vivere/abitare|[Vivo] a Madrid
+9 a/in|Sono a Madrid
+10 parlare|[Parlo] spagnolo
+11 la lingua|È una lingua facile
+12 un po'|Parlo un po'
+13 il paese|È un paese grande
+14 la città|È una bella città
+15 grande|La città è grande
+16 piccolo|Il paese è piccolo
+17 nuovo|Il mio amico è nuovo qui
+18 anche|Anche io
+19 ma/però|È piccolo, ma bello
+20 giovane|Il mio amico è giovane
+21 vecchio|L'uomo è vecchio
+22 il tuo|È il tuo amico?
+23 bello|Il paese è bello
+24 lo studente|Sono uno studente
+25 Di dove sei?/Da dove vieni?
+26 Sono spagnolo/Sono spagnola/Vengo dalla Spagna
+27 Parli spagnolo?/Parla spagnolo?
+28 Non capisco
+29 Dove vivi?/Dove abiti?
+30 Sto imparando
+S La nuova studentessa
+s Ana è una nuova [studentessa=alumna].
+s Vive in una città grande.
+s Parla spagnolo e un po' di inglese.
+s La città è vecchia, ma bella.
+s Anche Leo vive qui.
+# 3
+T «Hay» es «c'è» (uno) o «ci sono» (varios): «c'è un bambino», «ci sono due bambini».
+1 uno|Uno, per favore
+2 due|Due caffè, per favore
+3 tre|Ho tre amici
+4 quattro|Siamo quattro persone
+5 cinque|Ho cinque euro
+6 sei|Il bambino ha sei anni
+7 sette|Sette giorni
+8 otto|La bambina ha otto anni
+9 nove|Nove persone sono qui
+10 dieci|Ho dieci euro
+11 undici|Undici studenti
+12 dodici|Dodici mesi
+13 venti|Ho venti anni
+14 cento|Cento persone vivono qui
+15 mille|Mille grazie
+16 avere|[Ho] due amici
+17 l'anno (m)|Vivo qui da un anno
+18 il numero|È un numero grande
+19 il telefono|Ho un telefono nuovo
+20 quanti|[Quante] persone ci sono qui?
+21 più/in più|Uno in più, per favore
+22 meno|Cinque meno due
+23 ci sono/c'è|Ci sono due bambini qui
+24 zero|Ho zero euro
+25 Quanti anni hai?/Quanti anni ha?
+26 Ho trent'anni/Ho trenta anni
+27 Qual è il tuo numero di telefono?
+28 Quant'è?/Quanto è?/Quanto fa?
+29 Più piano, per favore/Più lentamente, per favore
+30 Puoi ripetere?/Può ripetere?
+S Il telefono
+s Leo ha un telefono nuovo.
+s Ha venti anni.
+s Ana ha tre amici qui.
+s Oggi ci sono quattro persone.
+s Uno in più e siamo cinque.
+# 4
+T El posesivo lleva artículo («la mia casa»), salvo con un familiar en singular: «mia madre», «mio fratello».
+1 la famiglia|La mia famiglia è grande
+2 la madre/la mamma|Mia madre è di qui
+3 il padre/il papà|Mio padre è alto
+4 il fratello|Ho un fratello
+5 la sorella|Mia sorella è giovane
+6 il figlio|Hanno un figlio
+7 la figlia|Mia figlia ha tre anni
+8 i genitori|I miei genitori vivono a Madrid
+9 il nonno|Mio nonno è vecchio
+10 la nonna|Mia nonna vive qui
+11 il marito|Suo marito è italiano
+12 la moglie|Mia moglie parla inglese
+13 il neonato/il bebè|Il neonato è piccolo
+14 il cane|Abbiamo un cane
+15 il gatto|Il gatto è piccolo
+16 la casa|La casa è grande
+17 nostro|La [nostra] casa è piccola
+18 suo|Suo fratello è alto
+19 sua/suo|Sua madre è giovane
+20 con|Vivo con la mia famiglia
+21 alto|Mio fratello è alto
+22 amare/voler bene a|[Amo] la mia famiglia
+23 chi|Chi è lui?
+24 questo|Questo cane è vecchio
+25 Hai fratelli?/Hai fratelli o sorelle?
+26 Questa è la mia famiglia
+27 Sono sposato/Sono sposata
+28 Non ho figli
+29 Chi è?
+30 Ti amo/Ti voglio bene
+S La mia famiglia
+s Questa è la mia famiglia.
+s Mia madre e mio padre vivono in una casa grande.
+s Ho un fratello e una sorella.
+s Il nostro cane è vecchio.
+s Il gatto è molto piccolo.
+# 5
+T «Me gusta» es «mi piace», y con plurales «mi piacciono»: «mi piace il caffè», «mi piacciono le mele».
+1 l'acqua (f)|Acqua, per favore
+2 il pane|Il pane è buono
+3 il caffè|Bevo caffè
+4 il tè|Il tè è caldo
+5 il latte|Caffè con latte
+6 la mela|Mangio una mela
+7 il formaggio|Pane con formaggio
+8 l'uovo (m)|Mangio due [uova]
+9 la carne|Non mangio carne
+10 il pesce|Il pesce è buono
+11 il riso|Riso con pollo
+12 la frutta|Mangio molta frutta
+13 la verdura|La verdura è buona
+14 il pollo|Il pollo è caldo
+15 la birra|Una birra, per favore
+16 il vino|Il vino è italiano
+17 mangiare|[Mangiamo] pane
+18 bere|[Bevo] acqua
+19 buono|Il caffè è buono
+20 caldo|L'acqua è [calda]
+21 freddo|Il tè è freddo
+22 lo zucchero|Caffè senza zucchero
+23 senza|Acqua senza gas
+24 molto|Mangio [molto] pane
+25 Ho fame
+26 Ho sete
+27 Mi piace il caffè
+28 Non mi piace la carne
+29 È molto buono!/È buonissimo!
+30 Vuoi un caffè?/Vuole un caffè?
+S La colazione
+s Ana ha fame.
+s Mangia pane con formaggio e una mela.
+s Beve un caffè con latte, senza zucchero.
+s Leo non beve caffè.
+s Beve tè, ma il tè è freddo.
+# 6
+T Para pedir con educación usa «vorrei» (quisiera) en lugar de «voglio» (quiero).
+1 il ristorante|Il ristorante è nuovo
+2 il tavolo|Un tavolo per due
+3 il menù|Il menù, per favore
+4 il conto|Il conto, per favore
+5 il cameriere|Il cameriere è simpatico
+6 volere|[Voglio] un caffè
+7 ordinare|[Ordiniamo] due caffè
+8 pagare|[Pago] io
+9 la colazione|La colazione è buona
+10 il pranzo|Il pranzo è caldo
+11 la cena|La cena è sul tavolo
+12 la zuppa|La zuppa è calda
+13 l'insalata (f)|Voglio un'insalata
+14 il dolce/il dessert|Voglio un dolce
+15 il gelato|Il gelato è freddo
+16 il bicchiere|Un bicchiere d'acqua
+17 la bottiglia|Una bottiglia di vino
+18 il piatto|Il piatto è caldo
+19 la forchetta|Ho bisogno di una forchetta
+20 il coltello|Il coltello è grande
+21 il sale|Il sale, per favore
+22 per|Il caffè è per me
+23 o|Tè o caffè?
+24 la patata|Pesce con [patate]
+25 Un tavolo per due, per favore
+26 Che cosa consiglia?/Cosa consiglia?/Che cosa mi consiglia?
+27 Vorrei un'insalata
+28 Il conto, per favore
+29 Sono vegetariano/Sono vegetariana
+30 Buon appetito!
+S La cena
+s Ana e Leo sono in un ristorante.
+s Il cameriere ha il menù.
+s Ana vuole un'insalata e acqua.
+s Leo ordina pesce con patate.
+s Il dolce è un gelato per due.
+# 7
+T «Lo» se usa delante de s + consonante y z: «lo zucchero», «lo studente». En plural, «gli».
+1 il negozio|Il negozio è piccolo
+2 i soldi/il denaro|Non ho soldi
+3 il prezzo|Il prezzo è buono
+4 comprare|[Compro] pane
+5 vendere|Qui [vendono] frutta
+6 caro|È molto caro
+7 economico|Il pane è economico
+8 costare|[Costa] dieci euro
+9 aperto|Il negozio è aperto
+10 chiuso|Il ristorante è chiuso
+11 il mercato|Il mercato è grande
+12 il supermercato|Il supermercato è aperto
+13 la busta/il sacchetto|Ho bisogno di una busta
+14 la carta|Pago con la carta
+15 i contanti|Non ho contanti
+16 avere bisogno di|[Ho bisogno di] aiuto
+17 cercare|[Cerco] un supermercato
+18 la cosa|Compro molte [cose]
+19 qualcosa|Voglio qualcosa di freddo
+20 niente/nulla|Non voglio niente
+21 tutto|Tutto è economico qui
+22 un altro|Voglio un altro caffè
+23 troppo|È troppo caro
+24 il libro|Compro un libro
+25 Quanto costa?
+26 È troppo caro/È troppo cara
+27 Sto solo guardando/Do solo un'occhiata
+28 Lo prendo/La prendo
+29 Posso pagare con la carta?/Posso pagare con carta?
+30 Ha qualcosa di più economico?/Ha qualcosa di meno caro?
+S Al mercato
+s Oggi Ana fa la [spesa=compra] al mercato.
+s Ha bisogno di frutta e formaggio.
+s Il formaggio è caro, ma molto buono.
+s Paga con la carta.
+s Leo cerca un libro economico.
+# 8
+T Las preposiciones se unen al artículo: «a + il = al», «di + il = del», «su + il = sul», «in + la = nella».
+1 la strada/la via|La strada è lunga
+2 sinistra|L'hotel è a sinistra
+3 destra|Il negozio è a destra
+4 dritto/diritto|Vada dritto
+5 vicino|La banca è [vicina]
+6 lontano|Il mercato è lontano
+7 dove|[Dov'è] l'hotel?
+8 là/lì|Il ristorante è là
+9 la banca|La banca è chiusa
+10 l'ospedale (m)|L'ospedale è lontano
+11 la scuola|La scuola è vicina
+12 il parco|Il parco è bello
+13 la piazza|La piazza è vecchia
+14 la chiesa|La chiesa è molto vecchia
+15 il museo|Il museo è aperto
+16 il bagno|Dov'è il bagno?
+17 la mappa/la cartina|Ho bisogno di una mappa
+18 andare|[Vado] al parco
+19 venire|[Viene] da scuola
+20 tra/fra|È tra la banca e il negozio
+21 davanti a|Sono [davanti alla] chiesa
+22 dietro|Il parco è dietro il museo
+23 lungo|È una strada [lunga]
+24 il ponte|Il ponte è lungo
+25 Dov'è il bagno?
+26 Mi sono perso/Mi sono persa
+27 È lontano?
+28 È a destra/È sulla destra
+29 Come arrivo al museo?/Come si arriva al museo?
+30 Può aiutarmi?/Mi può aiutare?
+S Dov'è il museo?
+s Leo cerca il museo.
+s Ha una mappa, ma si è perso.
+s Una donna parla con lui.
+s Il museo è vicino, dietro la chiesa.
+s Oggi il museo è chiuso.
+# 9
+T Para medios de transporte, «in»: «in treno, in macchina». A pie: «a piedi».
+1 il treno|Il treno è veloce
+2 l'autobus (m)|L'autobus è qui
+3 la macchina/l'auto|Ho una macchina vecchia
+4 l'aereo (m)|L'aereo è grande
+5 la bicicletta/la bici|Vado in bicicletta
+6 il taxi|Ho bisogno di un taxi
+7 la metropolitana/la metro|La metropolitana è vicina
+8 la nave/la barca|La nave è lenta
+9 la stazione|La stazione è lontana
+10 l'aeroporto (m)|Vado all'aeroporto
+11 il biglietto|Compro un biglietto
+12 la fermata|La fermata è vicina
+13 veloce|La macchina è veloce
+14 lento|L'autobus è lento
+15 il viaggio|Il viaggio è lungo
+16 viaggiare|[Viaggio] con la mia famiglia
+17 la valigia|La mia valigia è piccola
+18 il passaporto|Ho bisogno del mio passaporto
+19 prendere|[Prendo] l'autobus
+20 aspettare|[Aspetto] il treno
+21 arrivare|Il treno [arriva] oggi
+22 partire|Il treno [parte] adesso
+23 adesso/ora|Adesso sono alla stazione
+24 in ritardo|Il treno è in ritardo
+25 Un biglietto, per favore
+26 A che ora parte il treno?
+27 All'aeroporto, per favore
+28 Dov'è la fermata?
+29 Si fermi qui, per favore
+30 Buon viaggio!
+S Il treno di Leo
+s Leo viaggia oggi.
+s Ha una valigia piccola e il suo passaporto.
+s Aspetta il treno alla stazione.
+s Il treno arriva in ritardo.
+s Adesso Leo prende un taxi.
+# 10
+T La hora va en plural con «sono»: «sono le tre». Solo la una es singular: «è l'una».
+1 il giorno|È un buon giorno
+2 la notte|La notte è lunga
+3 la mattina/il mattino|Bevo caffè la mattina
+4 il pomeriggio|Il pomeriggio vado al parco
+5 l'ora (f)|Aspetto un'ora
+6 il minuto|Altri cinque [minuti]
+7 la settimana|La settimana ha sette giorni
+8 il mese|Vivo qui da un mese
+9 domani|Domani vado a scuola
+10 ieri|Ieri era lunedì
+11 lunedì|Oggi è lunedì
+12 martedì|Domani è martedì
+13 mercoledì|Mercoledì vado al mercato
+14 giovedì|Giovedì è chiuso
+15 venerdì|Oggi è venerdì
+16 sabato|Sabato viaggiamo
+17 domenica|Domenica è chiuso
+18 quando|Quando arriva il treno?
+19 sempre|Bevo sempre caffè
+20 mai|Non bevo mai vino
+21 presto|È molto presto
+22 dopo/poi|Dopo vado a casa
+23 prima|Prima vivevo qui
+24 il fine settimana/il weekend|Il fine settimana vado al parco
+25 Che ore sono?/Che ora è?
+26 Sono le tre
+27 A domani
+28 A dopo/A più tardi/Ci vediamo
+29 Che giorno è oggi?
+30 A che ora apre?
+S Il fine settimana
+s Oggi è venerdì.
+s Domani Ana va al mercato, presto.
+s Il pomeriggio va al parco con Leo.
+s La domenica i negozi sono chiusi.
+s Ana mangia sempre con la sua famiglia.
+# 11
+T Los nombres en -e pueden ser masculinos o femeninos: «il giardino» es fácil, pero «la luce», «il ponte» hay que aprenderlos con su artículo.
+1 la stanza|La stanza è grande
+2 la cucina|Mia madre è in cucina
+3 la camera da letto|La camera da letto è piccola
+4 il letto|Il letto è nuovo
+5 la sedia|La sedia è vecchia
+6 la porta|La porta è aperta
+7 la finestra|La finestra è chiusa
+8 la chiave|Cerco la mia chiave
+9 l'appartamento (m)|Vivo in un appartamento
+10 il giardino|Il gatto è in giardino
+11 la doccia|La doccia è fredda
+12 la luce|La luce è buona qui
+13 il pavimento|Il cane è sul pavimento
+14 il muro/la parete|Il muro è bianco
+15 la televisione/la tv|La televisione è grande
+16 il computer|Il mio computer è nuovo
+17 aprire|[Apro] la porta
+18 chiudere|[Chiudo] la finestra
+19 su/sopra|Il libro è [sul] tavolo
+20 sotto|Il gatto è sotto il letto
+21 pulito|La cucina è [pulita]
+22 sporco|Il pavimento è sporco
+23 la foto|È una foto della mia famiglia
+24 il divano|Il cane è sul divano
+25 Sono a casa
+26 Dove sono le mie chiavi?
+27 Apri la finestra, per favore/Apra la finestra, per favore
+28 Entra, per favore/Entri, per favore/Prego, entra
+29 Vivo da solo/Vivo da sola/Abito da solo
+30 Benvenuto!/Benvenuta!
+S Le chiavi di Leo
+s Leo cerca le sue chiavi.
+s Non sono sul tavolo.
+s Non sono in cucina.
+s Il gatto è sotto il letto.
+s Anche le chiavi sono lì!
+# 12
+T Los reflexivos llevan «mi, ti, si» delante: «mi alzo, ti alzi, si alza».
+1 svegliarsi|Mi [sveglio] presto
+2 alzarsi|Mi [alzo] alle sette
+3 dormire|Il neonato [dorme]
+4 lavorare|[Lavoro] in un ospedale
+5 studiare|[Studio] inglese
+6 fare|Che cosa [fai] oggi?
+7 cucinare|Mio padre [cucina] bene
+8 leggere|[Leggo] un libro
+9 scrivere|[Scrivo] una lettera
+10 ascoltare|[Ascolto] musica
+11 guardare|[Guardo] la televisione
+12 lavare|[Lavo] la macchina
+13 cominciare/iniziare|La scuola [comincia] alle otto
+14 finire|Il film [finisce] tardi
+15 il lavoro|Vado al lavoro
+16 ogni|Studio ogni giorno
+17 spesso|Mangio spesso pesce
+18 a volte/qualche volta|A volte bevo vino
+19 stanco|Oggi sono stanco
+20 i vestiti|Lavo i vestiti
+21 la musica|La musica è bella
+22 la lettera|La lettera è per te
+23 il film|Il film è lungo
+24 normalmente/di solito|Normalmente mangio a casa
+25 Mi alzo alle sette
+26 Che cosa fai oggi?/Cosa fai oggi?/Che fai oggi?
+27 Sono stanco/Sono stanca
+28 Vado al lavoro/Vado a lavorare
+29 Devo andare
+30 Dormi bene
+S Una giornata di Ana
+s Ana si alza alle sette.
+s Beve un caffè e legge un po'.
+s Poi va al lavoro in bicicletta.
+s Il pomeriggio studia lingue.
+s La sera è stanca e dorme bene.
+# 13
+T Colores como «blu», «rosa» o «viola» no cambian nunca. Los demás concuerdan: «rosso, rossa, rossi, rosse».
+1 rosso|La macchina è [rossa]
+2 blu/azzurro|La porta è blu
+3 verde|Il parco è verde
+4 giallo|L'autobus è giallo
+5 nero|Il gatto è nero
+6 bianco|La casa è [bianca]
+7 marrone|Il cane è marrone
+8 grigio|Il muro è grigio
+9 il colore|È un bel colore
+10 la camicia|La camicia è bianca
+11 la maglietta|La maglietta è economica
+12 i pantaloni|I pantaloni sono lunghi
+13 la scarpa|La scarpa è nera
+14 il vestito|Il vestito è rosso
+15 la gonna|La gonna è verde
+16 il cappotto|Il cappotto è caro
+17 il cappello|Il cappello è vecchio
+18 indossare/portare|Lei [indossa] un vestito rosso
+19 la taglia|Che taglia è?
+20 corto|La gonna è [corta]
+21 gli occhiali|Cerco i miei occhiali
+22 l'orologio (m)|L'orologio è caro
+23 la borsa|La borsa è marrone
+24 che cosa/cosa/che|[Che cos']è questo?
+25 Posso provarlo?/Posso provarla?
+26 Ce l'ha in nero?/Lo ha in nero?
+27 È troppo grande
+28 Di che colore è?
+29 Ti sta bene/Le sta bene
+30 Il mio colore preferito è il blu/Il mio colore preferito è blu
+S Il vestito
+s Ana cerca un vestito.
+s Il vestito rosso è bello, ma molto caro.
+s Il vestito verde è troppo corto.
+s Quello blu è economico e bello.
+s Ana compra il vestito blu.
+# 14
+T El tiempo se dice con «fa»: «fa caldo, fa freddo». La persona usa «avere»: «ho freddo».
+1 il sole|Il sole è caldo
+2 la pioggia|La pioggia è fredda
+3 la neve|La neve è bianca
+4 il vento|Il vento è forte
+5 la nuvola|La nuvola è grigia
+6 il cielo|Il cielo è blu
+7 l'estate (f)|L'estate è calda
+8 l'inverno (m)|L'inverno è freddo
+9 la primavera|La primavera è bella
+10 l'autunno (m)|L'autunno arriva presto
+11 l'ombrello (m)|Ho bisogno di un ombrello
+12 forte|La pioggia è forte
+13 il mare|Il mare è blu
+14 la spiaggia|La spiaggia è vicina
+15 la montagna|La montagna è alta
+16 il fiume|Il fiume è lungo
+17 l'albero (m)|L'albero è vecchio
+18 il fiore|Il fiore è giallo
+19 presto/fra poco|Il treno arriva presto
+20 forse|Forse domani
+21 quando|Leggo quando ho tempo
+22 il tempo|Non ho tempo
+23 perché|Bevo acqua perché ho sete
+24 l'animale (m)|Il gatto è un animale
+25 Oggi fa caldo
+26 Fa freddo
+27 Sta piovendo/Piove
+28 Che tempo fa?/Com'è il tempo?
+29 Fa bel tempo/Il tempo è bello
+30 Ho freddo
+S In spiaggia
+s È estate e fa caldo.
+s Ana e Leo vanno in spiaggia.
+s Il mare è blu e anche il cielo.
+s Il pomeriggio arriva una nuvola grigia.
+s Ana ha un ombrello, ma Leo no.
+# 15
+T «Jugar» es «giocare» («giocare a calcio»), pero tocar un instrumento es «suonare»: «suonare la chitarra».
+1 il gioco|Il gioco è facile
+2 giocare|I bambini [giocano] nel parco
+3 il calcio|Gioco a calcio
+4 lo sport|Il calcio è uno sport
+5 nuotare|[Nuoto] nel mare
+6 correre|[Corro] ogni mattina
+7 camminare|[Camminiamo] nel parco
+8 ballare|Lei [balla] bene
+9 cantare|Mia sorella [canta]
+10 il cinema|Andiamo al cinema
+11 la festa|La festa è oggi
+12 divertente|Il gioco è divertente
+13 noioso|Il film è noioso
+14 interessante|Il libro è interessante
+15 piacere|Mi [piace] la musica
+16 preferire|[Preferisco] il tè
+17 potere/sapere|[Posso] nuotare
+18 la chitarra|La chitarra è vecchia
+19 la canzone|La canzone è bella
+20 insieme|Mangiamo insieme
+21 da solo|Viaggio da solo
+22 facile|Il gioco è facile
+23 difficile|Il libro è difficile
+24 felice|Il bambino è felice
+25 Che cosa ti piace fare?/Cosa ti piace fare?
+26 Mi piace viaggiare
+27 Vuoi andare al cinema?
+28 Che bella idea!/Che buona idea!/Buona idea!
+29 Andiamo!
+30 Mi dispiace, non posso
+S La festa
+s Oggi c'è una festa a casa di Leo.
+s La musica è bella e Ana balla.
+s Leo preferisce cantare.
+s Canta una canzone vecchia e divertente.
+s Tutti sono felici.
+# 16
+T Para «no funciona» basta «non» delante del verbo: «non funziona», «non è incluso», «non c'è».
+1 l'hotel (m)/l'albergo|L'hotel è vicino
+2 la prenotazione|Ho una prenotazione
+3 la reception|La reception è aperta
+4 l'ospite (m)|L'ospite è stanco
+5 l'ascensore (m)|L'ascensore è lento
+6 la scala/le scale|La scala è lunga
+7 il piano|La camera è al secondo piano
+8 l'asciugamano (m)|Ho bisogno di un asciugamano
+9 il sapone|Non c'è sapone
+10 la coperta|La coperta è pulita
+11 la password|La password è lunga
+12 il problema|Ho un problema
+13 funzionare|La doccia non [funziona]
+14 restare/rimanere|[Resto] tre notti
+15 lasciare|[Lascio] la valigia qui
+16 primo|È il primo giorno
+17 secondo|È il secondo giorno
+18 ultimo|È l'ultimo treno
+19 tranquillo|La camera è [tranquilla]
+20 rumoroso|La strada è [rumorosa]
+21 gratis/gratuito|La colazione è gratis
+22 incluso/compreso|La colazione è [inclusa]
+23 la vista|La vista è bella
+24 rotto|L'ascensore è rotto
+25 Ho una prenotazione
+26 Ha una camera libera?/Avete una camera libera?
+27 Per due notti
+28 La colazione è inclusa?/È inclusa la colazione?/La colazione è compresa?
+29 Qual è la password del wifi?
+30 La doccia non funziona
+S Un hotel tranquillo
+s Ana arriva all'hotel di notte.
+s Ha una prenotazione per due notti.
+s L'ascensore è rotto e la valigia è grande.
+s La camera è piccola, ma tranquilla.
+s La vista è molto bella.
+# 17
+T Algunas partes del cuerpo cambian de género en plural: «il braccio → le braccia», «il dito → le dita».
+1 il corpo|Il corpo ha bisogno di acqua
+2 la testa|La sua testa è grande
+3 l'occhio (m)|Il gatto ha un occhio azzurro
+4 l'orecchio (m)|Il cane ha un orecchio bianco
+5 il naso|Il suo naso è piccolo
+6 la bocca|Apri la bocca
+7 il dente|Il neonato ha un dente
+8 la mano|La mia mano è fredda
+9 il piede|Il suo piede è grande
+10 la gamba|La mia gamba è stanca
+11 il braccio|Il suo braccio è forte
+12 la schiena|La sua schiena è forte
+13 lo stomaco|Ho mal di stomaco|«Ho mal di…» = me duele…
+14 il cuore|Ha un buon cuore
+15 i capelli|I suoi capelli sono lunghi
+16 il medico/il dottore|Ho bisogno di un medico
+17 la farmacia|La farmacia è aperta
+18 la medicina|La medicina è cara
+19 malato|Il bambino è malato
+20 il dolore|Il dolore è forte
+21 la febbre|Ho la febbre
+22 l'aiuto (m)|Ho bisogno di aiuto
+23 sano|La frutta è [sana]
+24 prendere|[Prendo] la medicina ogni giorno
+25 Mi fa male la testa/Ho mal di testa
+26 Non mi sento bene
+27 Ho bisogno di un medico/Ho bisogno di un dottore
+28 Dove c'è una farmacia?/Dov'è una farmacia?
+29 Sono allergico alle uova/Sono allergica alle uova
+30 Guarisci presto!/Buona guarigione!
+S Leo è malato
+s Oggi Leo non va al lavoro.
+s È malato e ha la febbre.
+s Ana va in farmacia.
+s Compra una medicina e fa una zuppa calda.
+s La sera Leo sta meglio.
+# 18
+T «Sapere» es saber algo («non lo so»); «conoscere», conocer a alguien o un lugar («conosco tua sorella»).
+1 l'insegnante (m)/il professore|L'insegnante è simpatico
+2 la lezione/la classe|La lezione comincia adesso
+3 l'ufficio (m)|L'ufficio è vicino
+4 l'azienda (f)|L'azienda è grande
+5 il capo|Il mio capo è giovane
+6 il collega|Il mio collega è simpatico
+7 la riunione|La riunione è lunga
+8 la domanda|Ho una domanda
+9 la risposta|La risposta è facile
+10 la parola|È una parola difficile
+11 la frase|La frase è corta
+12 la carta|La [carta] è bianca
+13 la penna|Ho bisogno di una penna
+14 l'esame (m)|L'esame è domani
+15 imparare|[Imparo] una lingua
+16 capire|[Capisco] la domanda
+17 sapere|Non lo [so]
+18 chiedere|[Chiedo] all'insegnante
+19 rispondere|Lei [risponde] subito
+20 aiutare|[Aiuto] mia madre
+21 simpatico|Il mio capo è simpatico
+22 importante|La riunione è importante
+23 occupato/impegnato|Oggi sono occupato
+24 l'errore (m)|C'è un errore qui
+25 Che lavoro fai?/Che lavoro fa?
+26 Sono insegnante/Sono un insegnante/Sono professore
+27 Ho una domanda
+28 Che cosa significa questa parola?/Cosa significa questa parola?/Cosa vuol dire questa parola?
+29 Come si dice «grazie»?
+30 Non lo so/Non so
+S L'esame
+s Domani Ana ha un esame importante.
+s Studia a casa ed è stanca.
+s Non capisce una parola.
+s Chiede a Leo, ma lui non lo sa.
+s L'insegnante è simpatico e aiuta Ana.
+# 19
+T «La gente» es singular, como en español: «la gente è simpatica».
+1 la gente|La gente è simpatica qui
+2 il vicino|Il mio vicino è rumoroso
+3 bello|Tuo fratello è [bello]
+4 brutto|Il cane è brutto, ma simpatico
+5 magro|Il gatto è magro
+6 triste|La bambina è triste
+7 arrabbiato|Il mio capo è arrabbiato
+8 gentile|La vicina è gentile
+9 intelligente|È una bambina intelligente
+10 timido|Il bambino è timido
+11 ricco|L'uomo è ricco
+12 povero|La famiglia è [povera]
+13 stesso|Viviamo nella [stessa] strada
+14 diverso/differente|Mio fratello è diverso
+15 conoscere|[Conosco] tua sorella
+16 incontrare/vedersi con|[Incontro] i miei amici oggi
+17 ridere|Il neonato [ride]
+18 piangere|Il bambino [piange]
+19 pensare|[Penso] a te
+20 credere|[Credo] al mio amico
+21 la vita|La vita è bella
+22 l'età (f)|Abbiamo la stessa età
+23 molti/tanti|Ho molti amici
+24 alcuni|[Alcuni] negozi sono aperti
+25 Com'è lui?/Com'è?
+26 È molto simpatico
+27 Stai bene?/Tutto bene?
+28 Non ti preoccupare/Non preoccuparti/Non si preoccupi
+29 Congratulazioni!/Complimenti!
+30 Buon compleanno!/Tanti auguri!
+S Il nuovo vicino
+s Ana ha un nuovo vicino.
+s È alto, giovane e un po' timido.
+s Ha un cane brutto, ma molto simpatico.
+s Oggi Ana parla con lui.
+s Hanno la stessa età e ridono molto.
+# 20
+T Para planes cercanos basta el presente: «domani vado dai miei genitori». «Da» + persona = a casa de.
+1 il piano|Ho un [piano]
+2 l'idea (f)|È una buona idea
+3 chiamare/telefonare a|[Chiamo] mia madre
+4 il messaggio|Scrivo un messaggio
+5 invitare|[Invito] i miei amici
+6 visitare|[Visitiamo] il museo
+7 portare|[Porto] il dolce
+8 dare|Gli [do] un libro
+9 ricevere|[Ricevo] una lettera
+10 il regalo|Il regalo è per te
+11 il compleanno|Oggi è il mio compleanno
+12 libero|Domani sono libero
+13 pronto|La cena è [pronta]
+14 dovere|[Devo] studiare oggi
+15 dimenticare|[Dimentico] spesso le chiavi
+16 ricordare|[Ricordo] il tuo nome
+17 il concerto|Il concerto comincia alle otto
+18 il biglietto|Ho due [biglietti]
+19 la prossima settimana/la settimana prossima|La prossima settimana viaggio
+20 stasera|Stasera andiamo al cinema
+21 già|Sono già qui
+22 ancora|Sono ancora a casa
+23 solo/solamente|Ho solo cinque minuti
+24 quasi|Sono quasi pronto
+25 Sei libero domani?/Sei libera domani?
+26 A che ora ci vediamo?
+27 Chiamami/Mi chiami
+28 Ci vediamo alle otto
+29 Vado a trovare i miei genitori/Vado dai miei genitori
+30 Sono in ritardo, scusa/Scusa, sono in ritardo/Sono in ritardo, mi dispiace
+S Il compleanno di Leo
+s Domani è il compleanno di Leo.
+s Ana ha un piano e chiama i suoi amici.
+s Ha due biglietti per un concerto.
+s Leo riceve il regalo ed è molto felice.
+s Il concerto comincia alle otto, ma Leo arriva in ritardo.
+# S
+1 Ciao/Salve/Buongiorno
+2 Arrivederci/Ciao
+3 Sì
+4 No
+5 Per favore/Per piacere
+6 Grazie
+7 Prego/Di niente
+8 Scusi/Mi scusi
+9 Non parlo bene questa lingua
+10 Parla inglese?
+11 Parla spagnolo?
+12 Non capisco niente/Non capisco nulla
+13 Può parlare più piano?/Può parlare più lentamente?
+14 Può scriverlo?/Me lo può scrivere?
+15 Può ripetere, per favore?/Può ripeterlo, per favore?
+16 Che cos'è questo?/Che cos'è?/Cos'è questo?
+17 Va bene
+18 Non c'è problema/Nessun problema
+19 Dov'è la stazione?
+20 Dov'è l'hotel?/Dov'è l'albergo?
+21 Dov'è l'aeroporto?
+22 Dove c'è un bancomat?/Dov'è un bancomat?
+23 Può mostrarmelo sulla mappa?/Me lo può mostrare sulla mappa?
+24 A sinistra
+25 A destra
+26 Sempre dritto/Dritto
+27 È vicino?
+28 Posso andare a piedi?/Ci posso andare a piedi?
+29 Mi sono perso/Mi sono persa
+30 Questo treno va in centro?
+31 Quanto costa il biglietto?
+32 Un biglietto andata e ritorno/Un biglietto di andata e ritorno
+33 Da che binario parte?/Da quale binario parte?
+34 Qual è la prossima fermata?
+35 Mi porti a questo indirizzo
+36 Può chiamare un taxi?/Mi può chiamare un taxi?
+37 Vorrei noleggiare una macchina/Voglio noleggiare una macchina/Vorrei noleggiare un'auto
+38 Ho perso il treno
+39 Un tavolo per due
+40 Avete un menù in inglese?/Ha un menù in inglese?
+41 Vorrei questo/Voglio questo
+42 Un'acqua, per favore/Dell'acqua, per favore
+43 Una birra, per favore
+44 Un caffellatte, per favore/Un caffè con latte, per favore
+45 Senza carne, per favore
+46 Contiene noci?/Ci sono noci?
+47 Sono allergico/Sono allergica
+48 È piccante?
+49 È delizioso/È buonissimo/È squisito
+50 Dove posso mangiare bene?/Dove si mangia bene?
+51 Il conto
+52 Da portare via/Da asporto
+53 Che prezzo ha?/Qual è il prezzo?
+54 Accettate carte?/Accettate la carta?/Posso pagare con carta?
+55 Ho solo contanti
+56 È molto caro/È molto cara
+57 Ha una taglia più grande?/Avete una taglia più grande?
+58 Ha una taglia più piccola?/Avete una taglia più piccola?
+59 Voglio comprare questo/Vorrei comprare questo
+60 Mi può dare lo scontrino?/Mi dà lo scontrino?/Posso avere lo scontrino?
+61 A che ora chiudete?/A che ora chiude?
+62 È aperto oggi?/Siete aperti oggi?
+63 Vorrei restituire questo/Voglio restituire questo
+64 Sto solo guardando, grazie/Do solo un'occhiata, grazie
+65 Ho prenotato una camera
+66 Ha camere libere?/Avete camere libere?
+67 Quanto costa a notte?/Quanto costa per notte?
+68 A che ora è la colazione?
+69 C'è il wifi?/C'è wifi?
+70 Posso lasciare la mia valigia qui?/Posso lasciare qui la valigia?
+71 La camera è sporca
+72 Non c'è acqua calda
+73 L'aria condizionata non funziona
+74 Ho perso la chiave
+75 A che ora bisogna lasciare la camera?/A che ora si deve lasciare la camera?
+76 Aiuto!
+77 Chiami la polizia!/Chiamate la polizia!
+78 Chiami un'ambulanza!/Chiamate un'ambulanza!
+79 È un'emergenza
+80 Mi hanno derubato/Mi hanno derubata/Sono stato derubato
+81 Ho perso il passaporto/Ho perso il mio passaporto
+82 Ho perso il telefono/Ho perso il mio telefono
+83 Sono malato/Sono malata/Sto male
+84 Mi fa male qui
+85 Ho bisogno di un ospedale
+86 Ho bisogno di questa medicina
+87 Attenzione!/Attento!
+88 Mi lasci in pace!/Lasciami in pace!
+89 Dov'è l'ambasciata?
+90 Come si chiama?/Come si chiama Lei?
+91 Mi chiamo Ana
+92 Piacere di conoscerla/Piacere
+93 Sono qui in vacanza
+94 È la mia prima volta qui/È la prima volta che vengo qui
+95 Mi piace molto questo paese/Questo paese mi piace molto
+96 Può farmi una foto?/Mi può fare una foto?
+97 Che cosa mi consiglia di visitare?/Cosa mi consiglia di visitare?
+98 Salute!/Cin cin!
+99 Buona fortuna
+100 A presto!
