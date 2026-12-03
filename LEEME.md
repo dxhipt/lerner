@@ -132,12 +132,15 @@ npm run build
 
 Si algo está mal, dice el idioma, la unidad y la palabra. Corregir una traducción no borra tu progreso. Cambiar el texto español de `base-*.txt` sí lo reinicia para esa palabra.
 
+Los consejos de pronunciación y las series recomendadas están en `src/lib/tips.ts`.
+
 ## Añadir un idioma
 
 1. Añade una línea en `src/lib/languages.ts` con su código, nombre, bandera y código de voz.
 2. Copia `content-src/it-a1.txt` con el código nuevo, por ejemplo `sv-a1.txt`, y traduce cada línea.
 3. Si tiene otro alfabeto, crea también `sv-abc.txt`. Usa `ru-abc.txt` como modelo.
-4. Ejecuta `npm run build`.
+4. Añade sus consejos de pronunciación en `src/lib/tips.ts`.
+5. Ejecuta `npm run build`.
 
 Puedes empezar solo con A1 y añadir `-a2` y `-b1` más adelante.
 

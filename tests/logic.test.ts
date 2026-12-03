@@ -2,6 +2,8 @@ import { describe, expect, it } from 'vitest'
 import { checkAnswer } from '../src/lib/answer'
 import { parseBackup } from '../src/lib/db'
 import { currentNode, lessonExercises, pathNodes, reviewExercises } from '../src/lib/exercises'
+import { LANGS } from '../src/lib/languages'
+import { TIPS } from '../src/lib/tips'
 import { endOfToday, schedule, status } from '../src/lib/srs'
 import { addDays, computeStreak } from '../src/lib/streak'
 import type { Pack } from '../src/lib/types'
@@ -89,6 +91,17 @@ describe('racha', () => {
     expect(computeStreak(['2026-03-28', '2026-03-29', '2026-03-30'], '2026-03-30').current).toBe(3)
   })
   it('sin actividad', () => expect(computeStreak([], T)).toMatchObject({ current: 0, record: 0, doneToday: false }))
+})
+
+describe('consejos de pronunciación', () => {
+  it('todos los idiomas tienen sonidos, trabalenguas y recomendaciones', () => {
+    for (const l of LANGS) {
+      const t = TIPS[l.code]
+      expect(t?.sounds.length, l.code).toBeGreaterThanOrEqual(5)
+      expect(t.media.length, l.code).toBeGreaterThanOrEqual(4)
+      if (l.script) for (const w of [t.twister, ...t.sounds.flatMap((s) => s.words)]) expect(w[2], w[0]).toBeTruthy()
+    }
+  })
 })
 
 describe('lecciones', () => {

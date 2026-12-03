@@ -12,6 +12,7 @@ export type View =
   | { name: 'survivalPractice'; category: number }
   | { name: 'words' }
   | { name: 'listen' }
+  | { name: 'tips' }
   | { name: 'reports' }
   | { name: 'addLang' }
 export type Tab = 'home' | 'practice' | 'progress' | 'settings'

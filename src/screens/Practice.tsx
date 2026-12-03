@@ -1,7 +1,7 @@
 import { useMemo, useState } from 'react'
 import { useLiveQuery } from 'dexie-react-hooks'
 import { Mascot } from '../components/Mascot'
-import { Button, Foreign, Icon, Page, SpeakButton } from '../components/ui'
+import { Button, Card, Foreign, Icon, Page, SpeakButton } from '../components/ui'
 import { useApp, type View } from '../lib/app'
 import { speak } from '../lib/audio'
 import { itemMap } from '../lib/content'
@@ -9,6 +9,7 @@ import { db } from '../lib/db'
 import { pathNodes } from '../lib/exercises'
 import { langInfo } from '../lib/languages'
 import { endOfToday, status } from '../lib/srs'
+import { HABITS, TIPS, type TipWord } from '../lib/tips'
 
 export function Practice() {
   const { open, code, pack } = useApp()
@@ -34,6 +35,7 @@ export function Practice() {
         {row('🧠', 'Mis palabras', `${cards.filter((c) => !c.id.startsWith('c-')).length} aprendidas`, { name: 'words' })}
         {row('💪', 'Palabras difíciles', hard ? `${hard} que se te ${hard === 1 ? 'resiste' : 'resisten'}` : 'Ninguna por ahora', { name: 'hard' })}
         {row('🎧', 'Solo escuchar', 'Manos libres, como un podcast', { name: 'listen' })}
+        {row('👄', 'Mejorar la pronunciación', 'Sonidos difíciles, series y música', { name: 'tips' })}
       </div>
       {abc && (
         <>
@@ -51,6 +53,63 @@ export function Practice() {
           </div>
         </>
       )}
+    </Page>
+  )
+}
+
+export function Tips() {
+  const { code, hideTr, close } = useApp()
+  const t = TIPS[code]
+  const name = langInfo(code).name.toLowerCase()
+  const word = ([text, es, tr]: TipWord) => (
+    <div key={text} className="flex items-center gap-3">
+      <SpeakButton text={text} lang={code} />
+      <span className="min-w-0 flex-1"><Foreign text={text} tr={tr} lang={code} hideTr={hideTr} className="text-left! text-lg font-black" trClass="text-sm" /><span className="block text-base text-soft">{es}</span></span>
+      <SpeakButton slow text={text} lang={code} />
+    </div>
+  )
+  const h2 = 'mt-7 mb-3 text-xl font-black'
+  return (
+    <Page title="Pronunciación" onBack={close}>
+      <p className="rounded-3xl bg-brand-soft p-4 text-lg text-brand-ink">💡 {t.key}</p>
+
+      <h2 className={h2}>👄 Sonidos difíciles en {name}</h2>
+      <div className="grid gap-3">
+        {t.sounds.map((x) => (
+          <Card key={x.title}>
+            <h3 className="text-lg font-black">{x.title}</h3>
+            <p className="mt-1 mb-3 text-base text-soft">{x.how}</p>
+            <div className="grid gap-2">{x.words.map(word)}</div>
+          </Card>
+        ))}
+      </div>
+
+      <h2 className={h2}>🌀 Trabalenguas</h2>
+      <Card>
+        <p className="mb-3 text-base text-soft">Primero despacio y bien. Luego, cada vez más rápido.</p>
+        {word(t.twister)}
+      </Card>
+
+      <h2 className={h2}>🍿 Qué ver y escuchar en {name}</h2>
+      <div className="grid gap-3">
+        {t.media.map((m) => (
+          <Card key={m.name} className="flex items-center gap-3">
+            <span className="text-3xl">{m.emoji}</span>
+            <span><span className="block text-lg font-black">{m.name}</span><span className="block text-base text-soft">{m.why}</span></span>
+          </Card>
+        ))}
+      </div>
+      <p className="mt-3 text-sm text-soft">Dónde verlas cambia según el país y la época. Comprueba que el audio esté en {name}.</p>
+
+      <h2 className={h2}>🦜 Trucos que funcionan</h2>
+      <div className="grid gap-3">
+        {HABITS.map((x) => (
+          <Card key={x.title}>
+            <h3 className="text-lg font-black">{x.emoji} {x.title}</h3>
+            <p className="mt-1 text-base text-soft">{x.text}</p>
+          </Card>
+        ))}
+      </div>
     </Page>
   )
 }

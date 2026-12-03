@@ -10,7 +10,7 @@ import { currentNode, pathNodes } from './lib/exercises'
 import type { Pack } from './lib/types'
 import { Home } from './screens/Home'
 import { Onboarding } from './screens/Onboarding'
-import { Practice, Survival, Words } from './screens/Practice'
+import { Practice, Survival, Words, Tips } from './screens/Practice'
 import { Progress } from './screens/Progress'
 import { Reports, SettingsScreen, useVoices, VoiceHelp } from './screens/Settings'
 import { Lesson, ListenMode, Review, StoryScreen } from './screens/Study'
@@ -98,6 +98,7 @@ function Overlay({ view, ctx, onAdded }: { view: View; ctx: AppCtx; onAdded: () 
     case 'survival': return <Survival />
     case 'words': return <Words />
     case 'listen': return <ListenMode />
+    case 'tips': return <Tips />
     case 'reports': return <Reports />
     case 'addLang': return <Onboarding first={false} have={ctx.langs.map((l) => l.code)} onDone={onAdded} onCancel={ctx.close} />
   }
